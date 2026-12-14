@@ -90,7 +90,8 @@
   </div>
 
   <div class="city-tabs">
-    <button class="city-tab active" data-city="seongsu">서울 성수</button>
+    <button class="city-tab active" data-city="total">전체통계</button>
+    <button class="city-tab" data-city="seongsu">서울 성수</button>
     <button class="city-tab" data-city="daegu">대구</button>
     <button class="city-tab" data-city="hongdae">홍대</button>
     <button class="city-tab" data-city="konkuk">건대</button>
@@ -99,8 +100,43 @@
     <button class="city-tab" data-city="anseong">안성</button>
   </div>
 
+  <!-- 전체통계 -->
+  <div class="section visible" id="city-total">
+    <div class="stats-grid">
+      <div class="stat-box"><div class="stat-label">전체 총비용</div><div class="stat-num hi">2,198<span class="stat-unit">만원</span></div></div>
+      <div class="stat-box"><div class="stat-label">전체 인원</div><div class="stat-num">46<span class="stat-unit">명</span></div></div>
+      <div class="stat-box"><div class="stat-label">지점 수</div><div class="stat-num">7<span class="stat-unit">개</span></div></div>
+      <div class="stat-box"><div class="stat-label">지점당 평균</div><div class="stat-num hi">314<span class="stat-unit">만원</span></div></div>
+    </div>
+    <p class="section-title">지점별 현황</p>
+    <div class="tbl-wrap"><table>
+      <thead><tr>
+        <th class="left">지점</th>
+        <th>인원</th>
+        <th>총비용</th>
+        <th>평균 CPV</th>
+        <th>평균 조회수</th>
+      </tr></thead>
+      <tbody>
+        <tr><td class="left" style="font-weight:700">서울 성수</td><td>9명</td><td>5,550,000</td><td>5.0원</td><td>233K</td></tr>
+        <tr><td class="left" style="font-weight:700">대구</td><td>6명</td><td>2,511,550</td><td>5.0원</td><td>95K</td></tr>
+        <tr><td class="left" style="font-weight:700">홍대</td><td>9명</td><td>3,930,000</td><td>3.6원</td><td>178K</td></tr>
+        <tr><td class="left" style="font-weight:700">건대</td><td>6명</td><td>2,300,000</td><td>5.9원</td><td>120K</td></tr>
+        <tr><td class="left" style="font-weight:700">명동</td><td>6명</td><td>3,060,000</td><td>2.9원</td><td>365K</td></tr>
+        <tr><td class="left" style="font-weight:700">안산</td><td>4명</td><td>2,230,000</td><td>5.2원</td><td>292K</td></tr>
+        <tr><td class="left" style="font-weight:700">안성</td><td>6명</td><td>2,400,000</td><td>5.5원</td><td>84K</td></tr>
+      </tbody>
+      <tfoot><tr>
+        <td class="left">합계</td>
+        <td>46명</td>
+        <td>21,981,550</td>
+        <td colspan="2"></td>
+      </tr></tfoot>
+    </table></div>
+  </div>
+
   <!-- 서울 성수 -->
-  <div class="section visible" id="city-seongsu">
+  <div class="section" id="city-seongsu">
     <div class="stats-grid">
       <div class="stat-box"><div class="stat-label">총비용</div><div class="stat-num hi">555<span class="stat-unit">만원</span></div></div>
       <div class="stat-box"><div class="stat-label">인원</div><div class="stat-num">9<span class="stat-unit">명</span></div></div>
