@@ -10,7 +10,6 @@
   body {
     font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
     background: #f7f7f7; color: #111;
-    min-height: 100vh;
     display: flex; flex-direction: column;
   }
 
@@ -32,74 +31,70 @@
   .tab:hover { background: rgba(255,255,255,0.18); color: rgba(255,255,255,0.8); }
   .tab.active { background: #fff; color: #111; }
 
-  .page { display: none; flex: 1; padding: 24px 20px; overflow-y: auto; }
+  .page { display: none; flex: 1; overflow-y: auto; }
   .page.active { display: block; }
 
-  .header {
-    margin-bottom: 28px;
-  }
-  .header h1 {
-    font-size: 26px; font-weight: 800; letter-spacing: -0.03em;
-    color: #111; margin-bottom: 4px;
-  }
-  .header p { font-size: 13px; color: #888; }
+  .inner { padding: 24px 20px; }
 
-  .cards { display: flex; flex-direction: column; gap: 14px; }
+  .page-title {
+    font-size: 22px; font-weight: 800; letter-spacing: -0.03em;
+    margin-bottom: 24px;
+  }
 
+  /* 주차 섹션 */
+  .week-section { margin-bottom: 28px; }
+
+  .week-header {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 12px;
+  }
+  .week-label {
+    font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
+    color: #fff; background: #111;
+    padding: 3px 10px; border-radius: 20px;
+  }
+  .week-label.current { background: #1a56db; }
+  .week-date {
+    font-size: 12px; color: #aaa; font-weight: 600;
+  }
+
+  .week-empty {
+    padding: 14px 16px;
+    background: #fff; border-radius: 12px;
+    font-size: 13px; color: #ccc;
+    border: 1.5px dashed #e0e0e0;
+  }
+
+  /* 카드 */
   .card {
     background: #fff;
-    border-radius: 14px;
-    padding: 18px 20px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-  }
-
-  .card-num {
-    font-size: 11px; font-weight: 800;
-    color: #fff; background: #111;
-    border-radius: 50%; width: 24px; height: 24px;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0; margin-top: 2px;
-  }
-
-  .card-body { flex: 1; }
-
-  .card-title {
-    font-size: 16px; font-weight: 700;
-    letter-spacing: -0.02em; margin-bottom: 6px;
-  }
-
-  .card-date {
-    display: inline-block;
-    font-size: 12px; font-weight: 600;
-    background: #f0f0f0; color: #555;
-    border-radius: 6px; padding: 3px 9px;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
     margin-bottom: 10px;
+    display: flex; align-items: flex-start; gap: 14px;
   }
-  .card-date.range { background: #e8f0fe; color: #1a56db; }
+  .card-num {
+    font-size: 11px; font-weight: 800; color: #fff;
+    background: #111; border-radius: 50%;
+    width: 22px; height: 22px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 1px;
+  }
+  .card-body { flex: 1; }
+  .card-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
 
-  .status-wrap { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-
+  .status-wrap { display: flex; gap: 6px; }
   .status {
     display: inline-block; font-size: 11px; font-weight: 700;
     padding: 3px 10px; border-radius: 20px;
     cursor: pointer; border: none; font-family: inherit;
     transition: opacity .15s;
   }
-  .status:hover { opacity: 0.75; }
   .status.todo    { background: #f5f5f5; color: #999; }
   .status.ongoing { background: #fff3cd; color: #856404; }
   .status.done    { background: #d1fae5; color: #065f46; }
   .status.active  { outline: 2px solid #111; outline-offset: 1px; }
-
-  .memo {
-    margin-top: 10px;
-    font-size: 12px; color: #888;
-    line-height: 1.6;
-    white-space: pre-wrap;
-  }
 </style>
 </head>
 <body>
@@ -109,53 +104,78 @@
 </nav>
 
 <div class="page active" id="page-dec12">
-<div class="header">
-  <h1>26년 12월 전체일정</h1>
-  <p>커넥팅 · 2026년 12월</p>
-</div>
+<div class="inner">
+  <div class="page-title">26년 12월 전체일정</div>
 
-<div class="cards">
+  <!-- 1주차 -->
+  <div class="week-section">
+    <div class="week-header">
+      <span class="week-label">1주차</span>
+      <span class="week-date">12.1 – 12.7</span>
+    </div>
+    <div class="week-empty">일정 없음</div>
+  </div>
 
-  <div class="card">
-    <div class="card-num">1</div>
-    <div class="card-body">
-      <div class="card-title">앰플레이그라운드 추가 시딩</div>
-      <div class="card-date range">12.15 – 12.18</div>
-      <div class="status-wrap">
-        <button class="status todo active" onclick="setStatus(this,'todo')">예정</button>
-        <button class="status ongoing" onclick="setStatus(this,'ongoing')">진행중</button>
-        <button class="status done" onclick="setStatus(this,'done')">완료</button>
+  <!-- 2주차 -->
+  <div class="week-section">
+    <div class="week-header">
+      <span class="week-label">2주차</span>
+      <span class="week-date">12.8 – 12.14</span>
+    </div>
+    <div class="week-empty">일정 없음</div>
+  </div>
+
+  <!-- 3주차 -->
+  <div class="week-section">
+    <div class="week-header">
+      <span class="week-label current">3주차</span>
+      <span class="week-date">12.15 – 12.18</span>
+    </div>
+
+    <div class="card">
+      <div class="card-num">1</div>
+      <div class="card-body">
+        <div class="card-title">앰플레이그라운드 추가 시딩</div>
+        <div class="status-wrap">
+          <button class="status todo active" onclick="setStatus(this)">예정</button>
+          <button class="status ongoing" onclick="setStatus(this)">진행중</button>
+          <button class="status done" onclick="setStatus(this)">완료</button>
+        </div>
       </div>
-      <div class="memo"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-num">2</div>
+      <div class="card-body">
+        <div class="card-title">효자동 가이드라인</div>
+        <div class="status-wrap">
+          <button class="status todo active" onclick="setStatus(this)">예정</button>
+          <button class="status ongoing" onclick="setStatus(this)">진행중</button>
+          <button class="status done" onclick="setStatus(this)">완료</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-num">3</div>
+      <div class="card-body">
+        <div class="card-title">루프808 메뉴기획</div>
+        <div class="status-wrap">
+          <button class="status todo active" onclick="setStatus(this)">예정</button>
+          <button class="status ongoing" onclick="setStatus(this)">진행중</button>
+          <button class="status done" onclick="setStatus(this)">완료</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <div class="card">
-    <div class="card-num">2</div>
-    <div class="card-body">
-      <div class="card-title">효자동 가이드라인</div>
-      <div class="card-date range">12.15 – 12.18</div>
-      <div class="status-wrap">
-        <button class="status todo active" onclick="setStatus(this,'todo')">예정</button>
-        <button class="status ongoing" onclick="setStatus(this,'ongoing')">진행중</button>
-        <button class="status done" onclick="setStatus(this,'done')">완료</button>
-      </div>
-      <div class="memo"></div>
+  <!-- 4주차 -->
+  <div class="week-section">
+    <div class="week-header">
+      <span class="week-label">4주차</span>
+      <span class="week-date">12.19 – 12.25</span>
     </div>
-  </div>
-
-  <div class="card">
-    <div class="card-num">3</div>
-    <div class="card-body">
-      <div class="card-title">루프808 메뉴기획</div>
-      <div class="card-date range">12.15 – 12.18</div>
-      <div class="status-wrap">
-        <button class="status todo active" onclick="setStatus(this,'todo')">예정</button>
-        <button class="status ongoing" onclick="setStatus(this,'ongoing')">진행중</button>
-        <button class="status done" onclick="setStatus(this,'done')">완료</button>
-      </div>
-      <div class="memo"></div>
-    </div>
+    <div class="week-empty">일정 없음</div>
   </div>
 
 </div>
@@ -171,7 +191,7 @@
     });
   });
 
-  function setStatus(btn, val) {
+  function setStatus(btn) {
     const wrap = btn.closest('.status-wrap');
     wrap.querySelectorAll('.status').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
