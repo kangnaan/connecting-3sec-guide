@@ -6,11 +6,34 @@
 <title>26년 12월 전체일정</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
   body {
     font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
-    background: #f7f7f7; color: #111; padding: 24px 20px;
+    background: #f7f7f7; color: #111;
     min-height: 100vh;
+    display: flex; flex-direction: column;
   }
+
+  .tabbar {
+    display: flex; align-items: center; gap: 4px;
+    padding: 10px 16px; background: #111;
+    overflow-x: auto; flex-shrink: 0;
+    scrollbar-width: none;
+  }
+  .tabbar::-webkit-scrollbar { display: none; }
+  .tab {
+    padding: 6px 16px; border-radius: 20px;
+    font-size: 13px; font-weight: 700;
+    cursor: pointer; border: none;
+    background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.5);
+    white-space: nowrap; transition: background .15s, color .15s;
+    font-family: inherit; flex-shrink: 0;
+  }
+  .tab:hover { background: rgba(255,255,255,0.18); color: rgba(255,255,255,0.8); }
+  .tab.active { background: #fff; color: #111; }
+
+  .page { display: none; flex: 1; padding: 24px 20px; overflow-y: auto; }
+  .page.active { display: block; }
 
   .header {
     margin-bottom: 28px;
@@ -81,6 +104,11 @@
 </head>
 <body>
 
+<nav class="tabbar">
+  <button class="tab active" data-page="dec12">26_12월</button>
+</nav>
+
+<div class="page active" id="page-dec12">
 <div class="header">
   <h1>26년 12월 전체일정</h1>
   <p>커넥팅 · 2026년 12월</p>
@@ -131,8 +159,18 @@
   </div>
 
 </div>
+</div><!-- /page-dec12 -->
 
 <script>
+  document.querySelectorAll('.tabbar .tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tabbar .tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('page-' + tab.dataset.page).classList.add('active');
+    });
+  });
+
   function setStatus(btn, val) {
     const wrap = btn.closest('.status-wrap');
     wrap.querySelectorAll('.status').forEach(b => b.classList.remove('active'));
