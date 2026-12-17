@@ -31,7 +31,7 @@
 
   .stats-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 10px; margin-bottom: 32px; }
   @media(min-width:480px){ .stats-grid { grid-template-columns: repeat(3,1fr); } }
-  @media(min-width:720px){ .stats-grid { grid-template-columns: repeat(5,1fr); } }
+  @media(min-width:720px){ .stats-grid { grid-template-columns: repeat(6,1fr); } }
   .stat-box { border: 2px solid #111; border-radius: 6px; padding: 14px 14px 12px; }
   .stat-label { font-size: 12px; font-weight: 600; color: #111; margin-bottom: 6px; }
   .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px,6vw,34px); letter-spacing: 0.02em; color: #111; line-height: 1; }
@@ -105,6 +105,29 @@
     </table>
   </div>
 
+  <div class="summary-block" style="margin-bottom:28px">
+    <table>
+      <thead><tr>
+        <th class="left">전체</th>
+        <th>인원</th>
+        <th>총비용</th>
+        <th>총조회수</th>
+        <th>전체 CPV</th>
+        <th>전체 저장공유단가</th>
+      </tr></thead>
+      <tbody>
+        <tr class="summary-total">
+          <td class="left">합계</td>
+          <td>52명</td>
+          <td>23,981,550</td>
+          <td>3,717,866</td>
+          <td>6.4원</td>
+          <td>272원</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
   <div class="city-tabs">
     <button class="city-tab active" data-city="seongsu">서울 성수</button>
     <button class="city-tab" data-city="daegu">대구</button>
@@ -124,6 +147,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">4.2<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">148,244</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">195<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">1,334,195</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -159,6 +183,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">6.9<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">60,682</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">246<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">364,090</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -191,6 +216,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">5.7<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">78,409</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">270<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">627,269</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -226,6 +252,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">5.1<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">72,527</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">244<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">362,633</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -258,6 +285,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">6.5<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">78,498</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">177<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">470,988</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -290,6 +318,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">17.2<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">32,437</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">1,070<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">129,749</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -320,6 +349,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">10.5<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">38,035</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">966<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">228,210</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
@@ -352,6 +382,7 @@
       <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">10.0<span class="stat-unit">원</span></div></div>
       <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">33,455</div></div>
       <div class="stat-box"><div class="stat-label">저장공유단가</div><div class="stat-num">567<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">조회수 합계</div><div class="stat-num">200,732</div></div>
     </div>
     <p class="section-title">인플루언서 리스트</p>
     <div class="tbl-wrap"><table>
