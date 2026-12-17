@@ -101,24 +101,22 @@
   <!-- 전체통계 고정 -->
   <div class="summary-block">
     <table>
-            <thead><tr>
+      <thead><tr>
         <th class="left">지점</th>
-        <th>예산</th>
-        <th>실사용</th>
-        <th>차이</th>
         <th>인원</th>
-        <th>예상CPV</th>
-        <th>예상저장공유단가</th>
+        <th>총비용</th>
+        <th>평균 예상CPV</th>
+        <th>평균 예상저장공유단가</th>
       </tr></thead>
       <tbody>
-        <tr><td class="left">성수</td><td>5,500,000</td><td>5,550,000</td><td style="color:#e53e3e;font-weight:700">+50,000 초과</td><td>9명</td><td>5.0원</td><td>388</td></tr>
-        <tr><td class="left">명동</td><td>3,000,000</td><td>3,060,000</td><td style="color:#e53e3e;font-weight:700">+60,000 초과</td><td>6명</td><td>4.4원</td><td>362</td></tr>
-        <tr><td class="left">홍대</td><td>4,000,000</td><td>3,930,000</td><td style="color:#38a169">-70,000 잔여</td><td>9명</td><td>3.8원</td><td>349</td></tr>
-        <tr><td class="left">건대</td><td>2,500,000</td><td>2,300,000</td><td style="color:#38a169">-200,000 잔여</td><td>6명</td><td>6.4원</td><td>534</td></tr>
-        <tr><td class="left">대구</td><td>2,500,000</td><td>2,511,550</td><td style="color:#e53e3e;font-weight:700">+11,550 초과</td><td>6명</td><td>5.0원</td><td>543</td></tr>
-        <tr><td class="left">광주</td><td>2,500,000</td><td>2,000,000</td><td style="color:#38a169">-500,000 잔여</td><td>6명</td><td class="na">—</td><td class="na">—</td></tr>
-        <tr><td class="left">안산</td><td>2,500,000</td><td>2,230,000</td><td style="color:#38a169">-270,000 잔여</td><td>4명</td><td>5.2원</td><td>729</td></tr>
-        <tr><td class="left">안성</td><td>2,500,000</td><td>2,400,000</td><td style="color:#38a169">-100,000 잔여</td><td>6명</td><td>5.5원</td><td>428</td></tr>
+        <tr><td class="left">서울 성수</td><td>5,500,000</td><td>5,550,000</td><td style="color:#e53e3e;font-weight:700">+50,000 초과</td><td>9명</td><td>5,550,000</td><td>5.0원</td><td>388</td></tr>
+        <tr><td class="left">대구</td><td>2,500,000</td><td>2,511,550</td><td style="color:#e53e3e;font-weight:700">+11,550 초과</td><td>6명</td><td>2,511,550</td><td>5.0원</td><td>543</td></tr>
+        <tr><td class="left">홍대</td><td>4,000,000</td><td>3,930,000</td><td style="color:#38a169;font-weight:700">-70,000 잔여</td><td>9명</td><td>3,930,000</td><td>3.8원</td><td>349</td></tr>
+        <tr><td class="left">건대</td><td>2,500,000</td><td>2,300,000</td><td style="color:#38a169;font-weight:700">-200,000 잔여</td><td>6명</td><td>2,300,000</td><td>6.4원</td><td>534</td></tr>
+        <tr><td class="left">명동</td><td>3,000,000</td><td>3,060,000</td><td style="color:#e53e3e;font-weight:700">+60,000 초과</td><td>6명</td><td>3,060,000</td><td>4.4원</td><td>362</td></tr>
+        <tr><td class="left">안산</td><td>2,500,000</td><td>2,230,000</td><td style="color:#38a169;font-weight:700">-270,000 잔여</td><td>4명</td><td>2,230,000</td><td>5.2원</td><td>729</td></tr>
+        <tr><td class="left">안성</td><td>2,500,000</td><td>2,400,000</td><td style="color:#38a169;font-weight:700">-100,000 잔여</td><td>6명</td><td>2,400,000</td><td>5.5원</td><td>428</td></tr>
+        <tr><td class="left">광주</td><td>2,500,000</td><td>2,000,000</td><td style="color:#38a169;font-weight:700">-500,000 잔여</td><td>6명</td><td>2,000,000</td><td class="na">—</td><td class="na">—</td></tr>
       </tbody>
       <tfoot><tr class="summary-total">
         <td class="left">합계</td>
@@ -128,6 +126,51 @@
         <td>52명</td>
         <td colspan="2"></td>
       </tr></tfoot>
+    </table>
+  </div>
+
+  <div class="city-tabs">
+    <button class="city-tab active" data-city="seongsu">서울 성수</button>
+    <button class="city-tab" data-city="daegu">대구</button>
+    <button class="city-tab" data-city="hongdae">홍대</button>
+    <button class="city-tab" data-city="konkuk">건대</button>
+    <button class="city-tab" data-city="myeongdong">명동</button>
+    <button class="city-tab" data-city="ansan">안산</button>
+    <button class="city-tab" data-city="anseong">안성</button>
+    <button class="city-tab" data-city="gwangju">광주</button>
+  </div>
+
+  <!-- 서울 성수 -->
+  <div class="section visible" id="city-seongsu">
+    <div class="stats-grid">
+      <div class="stat-box"><div class="stat-label">총비용</div><div class="stat-num hi">555<span class="stat-unit">만원</span></div></div>
+      <div class="stat-box"><div class="stat-label">인원</div><div class="stat-num">9<span class="stat-unit">명</span></div></div>
+      <div class="stat-box"><div class="stat-label">평균 CPV</div><div class="stat-num">5.0<span class="stat-unit">원</span></div></div>
+      <div class="stat-box"><div class="stat-label">평균 조회수</div><div class="stat-num">233<span class="stat-unit">K</span></div></div>
+    </div>
+    <p class="section-title">인플루언서 리스트</p>
+    <div class="tbl-wrap"><table>
+      <thead><tr>
+        <th class="left" style="width:32px">#</th>
+        <th class="left" style="width:160px">아이디</th>
+        <th class="left" style="width:70px">링크</th>
+        <th class="left" style="width:130px">진행상태</th>
+        <th>단가</th><th>예상 CPV</th><th>조회수</th><th>예상 저장공유단가</th>
+        <th>촬영날짜</th><th>업로드날짜</th>
+        <th class="left" style="width:110px">업로드링크</th>
+      </tr></thead>
+      <tbody>
+        <tr><td class="left">1</td><td class="id-cell left">someda._.ily</td><td class="left"><a class="u-link" href="https://www.instagram.com/someda._.ily/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>800,000</td><td>10.0</td><td>76,400</td><td>53.2</td><td>12.2</td><td>12.5</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/DgcRHD6TTZF/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">2</td><td class="id-cell left">juy.note</td><td class="left"><a class="u-link" href="https://www.instagram.com/juy.note/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>400,000</td><td>5.74</td><td>69,685</td><td>54.0</td><td>12.2</td><td>12.5</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/DgpDc6-TtSC/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">3</td><td class="id-cell left">99_juback</td><td class="left"><a class="u-link" href="https://www.instagram.com/99_juback/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>350,000+70,000<br><small style="color:#888;font-size:11px">클린본</small></td><td>2.1</td><td>167,250</td><td>143.8</td><td>12.4</td><td>12.7</td><td class="left"><a class="u-link" href="https://www.instagram.com/p/DgxJ1ZLqC8i/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">4</td><td class="id-cell left">thu__ravel</td><td class="left"><a class="u-link" href="https://www.instagram.com/thu__ravel/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>650,000</td><td>0.61</td><td>982,799</td><td>189.7</td><td>12.5</td><td>12.10</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dgw76gDxDFr/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">5</td><td class="id-cell left">travel_chloee</td><td class="left"><a class="u-link" href="https://www.instagram.com/travel_chloee/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>500,000</td><td>1.53</td><td>325,848</td><td>86.8</td><td>12.5</td><td>12.9</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dgrouy7TOHs/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">6</td><td class="id-cell left">j_o_o_sy</td><td class="left"><a class="u-link" href="https://www.instagram.com/j_o_o_sy/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>350,000</td><td>6.89</td><td>58,019</td><td>54.9</td><td>12.7</td><td>12.9</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dgt-QOZhpf-/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">7</td><td class="id-cell left">gamsung_queen<span class="badge">선입금</span></td><td class="left"><a class="u-link" href="https://www.instagram.com/gamsung_queen/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>1,000,000</td><td>6.4</td><td>156,571</td><td>607.0</td><td>12.10</td><td>12.12</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dg1W7wTTszz/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">8</td><td class="id-cell left">muket_trip</td><td class="left"><a class="u-link" href="https://www.instagram.com/muket_trip/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>780,000</td><td>7.1</td><td>110,389</td><td>1,210</td><td>12.12</td><td>12.14</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dg6Uk0_zqbz/" target="_blank">릴스 →</a></td></tr>
+        <tr><td class="left">9</td><td class="id-cell left">foodie_log_<span class="badge">선입금</span></td><td class="left"><a class="u-link" href="https://www.instagram.com/foodie_log_/reels/" target="_blank">인스타 →</a></td><td class="left"><span class="s-done">업로드완료</span></td><td>650,000</td><td>4.4</td><td>151,067</td><td>1,091</td><td>12.12</td><td>12.15</td><td class="left"><a class="u-link" href="https://www.instagram.com/reel/Dg66T0tBZ9x/" target="_blank">릴스 →</a></td></tr>
+      </tbody>
+      <tfoot><tr><td class="left" colspan="4">total · 9명</td><td>5,550,000</td><td colspan="6"></td></tr></tfoot>
     </table></div>
   </div>
 
