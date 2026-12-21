@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<style>html{color-scheme:light dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* boot cuts */
+.cutgrp{margin-top:28px}
+.cutgrp h3{font-size:16.5px;font-weight:900;letter-spacing:-.01em}
+.cnt{color:var(--ink-3);font-weight:500;font-size:13.5px;margin-left:8px}
+.cuts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+@media (max-width:560px){.cuts{grid-template-columns:repeat(2,1fr);gap:10px}}
+.cuts figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+.cuts a.im{display:block}
+.cuts img{width:100%;max-width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--panel-2)}
+.cuts figcaption.ref{padding:8px 10px;font-size:12px;line-height:1.4;word-break:break-all;color:var(--ink-3)}
+.cuts figcaption.ref a{color:var(--blue);text-decoration:none}
+.cuts figcaption.ref a:hover{text-decoration:underline}
+
+/* top notice */
+.notice{background:var(--red-soft);border:2px solid var(--red);border-radius:10px;padding:16px 18px;margin-top:22px;color:var(--red);font-size:16px;line-height:1.55}
+.notice .nt{display:block;font-size:12.5px;font-weight:900;letter-spacing:.12em;margin-bottom:6px}
+.notice b{font-weight:900}
+.notice a{color:var(--red);font-weight:900;text-decoration:underline;text-underline-offset:3px}
+</style>
+<title>착한구두 릴스 촬영 가이드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --paper:#F7F6F2; --ink:#1B1C1F; --ink-2:#4A4C52; --ink-3:#7C7E86;
+  --line:#DDDCD5; --panel:#FFFFFF; --panel-2:#EEEDE7;
+  --blue:#1E4FD0; --blue-soft:#E4EAFB;
+  --red:#C4361F; --red-soft:#F8E5E0;
+  --amber:#8A5A00; --amber-soft:#F6ECD2;
+  --shadow:0 1px 2px rgba(20,22,30,.06), 0 6px 18px rgba(20,22,30,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#141518; --ink:#EDECE6; --ink-2:#B9B8B0; --ink-3:#83848C;
+    --line:#2C2D33; --panel:#1C1D22; --panel-2:#24252B;
+    --blue:#7A9BFF; --blue-soft:#1C2645;
+    --red:#FF8A70; --red-soft:#3A1F19;
+    --amber:#E8B85A; --amber-soft:#3A2E12;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#141518; --ink:#EDECE6; --ink-2:#B9B8B0; --ink-3:#83848C;
+  --line:#2C2D33; --panel:#1C1D22; --panel-2:#24252B;
+  --blue:#7A9BFF; --blue-soft:#1C2645;
+  --red:#FF8A70; --red-soft:#3A1F19;
+  --amber:#E8B85A; --amber-soft:#3A2E12;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;line-height:1.65;padding-inline:16px;padding-block:0 64px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.25}
+p{margin:0}
+a{color:var(--blue)}
+
+/* switch */
+.switch{display:flex;gap:8px;padding-top:18px;flex-wrap:wrap}
+.switch button{padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:700;font-size:13.5px;background:var(--panel);font-family:inherit;cursor:pointer}
+.switch button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.switch button:hover{border-color:var(--ink-3)}
+.vf{display:none}
+body.fw .vf{display:inline}
+body.fw .vb{display:none}
+.row.vf{display:none}
+body.fw .row.vf{display:grid}
+section.vf{display:none}
+body.fw section.vf{display:block}
+.thumbs figure.vf{display:none}
+body.fw .thumbs figure.vf{display:block}
+.items{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+@media (max-width:560px){.items{grid-template-columns:1fr}}
+.items figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.items img{width:100%;max-width:100%;display:block;background:#fff}
+.items figcaption{padding:10px 12px;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.items figcaption b{font-weight:900}
+.items figcaption .pr{color:var(--blue);font-weight:700}
+.items figcaption .cl{color:var(--ink-3);font-size:12.5px}
+
+/* language */
+:root[data-lang="cn"] body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+:root[data-lang="tw"] body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+:root[data-lang="jp"] body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+.topbar{display:flex;flex-direction:column;gap:10px;padding-top:18px}
+.switch{padding-top:0}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:500;font-size:12.5px;background:var(--panel);font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.langs button.on{background:var(--blue-soft);color:var(--blue);border-color:var(--blue);font-weight:700}
+.langs button:hover{border-color:var(--ink-3)}
+.langs .fl{font-size:15px;line-height:1}
+
+/* header */
+.head{padding-block:36px 24px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+h1{font-size:clamp(26px,5.5vw,36px);font-weight:900;letter-spacing:-.01em}
+.lede{margin-top:14px;color:var(--ink-2);max-width:62ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:13px;color:var(--ink-3)}
+.meta b{color:var(--ink-2);font-weight:500}
+
+/* section */
+section{padding-block:32px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:21px;font-weight:900;letter-spacing:-.01em}
+h2 .n{color:var(--ink-3);font-weight:500;margin-right:8px}
+.sub{color:var(--ink-2);margin-top:8px;max-width:64ch}
+
+/* purpose */
+.purpose{background:var(--blue-soft);border-left:4px solid var(--blue);padding:16px 18px;border-radius:0 8px 8px 0;margin-top:20px}
+.purpose b{color:var(--blue)}
+
+/* info table */
+.tbl{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--ink-2);background:var(--panel-2);font-size:12.5px;letter-spacing:.02em}
+td.k{width:120px;color:var(--ink-3);white-space:nowrap}
+.blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--amber);color:var(--amber);font-weight:700;text-align:center;padding-inline:4px}
+
+/* celeb examples */
+.celebs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+@media (max-width:560px){.celebs{grid-template-columns:repeat(2,1fr)}}
+.celebs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.celebs img{width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--panel-2)}
+.celebs figcaption{font-size:12px;color:var(--ink-2);padding:8px 10px;line-height:1.4}
+
+/* thumbnail examples */
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:14px;margin-top:14px}
+@media (max-width:560px){.thumbs{grid-template-columns:repeat(2,1fr)}}
+.thumbs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.thumbs img{width:100%;max-width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--panel-2)}
+.thumbs figcaption{font-size:12px;color:var(--ink-2);padding:8px 10px;line-height:1.4}
+
+/* tags */
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:4px;vertical-align:middle}
+.tag.must{background:var(--blue);color:#fff}
+.tag.opt{background:var(--panel-2);color:var(--ink-2)}
+.tag.no{background:var(--red);color:#fff}
+.tag.ref{background:var(--amber-soft);color:var(--amber)}
+:root[data-theme="dark"] .tag.must,:root[data-theme="dark"] .tag.no{color:#111}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag.must,:root:not([data-theme="light"]) .tag.no{color:#111}}
+
+/* scene cards */
+.scenes{display:grid;gap:18px;margin-top:22px}
+.scene{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.scene-h{display:flex;align-items:baseline;gap:12px;padding:14px 18px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.scene-h .num{font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.08em}
+.scene-h h3{font-size:17px;font-weight:900;flex:1 1 auto}
+.scene-h .dur{font-size:12.5px;color:var(--ink-3)}
+.scene-b{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:16px 18px 18px}
+@media (max-width:640px){.scene-b{grid-template-columns:1fr;gap:14px;padding:14px}.clip{max-width:260px}}
+.clip{display:flex;flex-direction:column;gap:6px}
+.clip video{width:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px;display:block}
+.clip .cap{font-size:11.5px;color:var(--ink-3);line-height:1.4}
+.clip .cap b{color:var(--ink-2);font-weight:500}
+.clip2{gap:10px}
+.clip.none{align-items:stretch}
+.clip.none .ph{aspect-ratio:9/16;border:1.5px dashed var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:var(--ink-3);padding:10px}
+.rows{display:grid;gap:12px;align-content:start}
+.row{display:grid;grid-template-columns:52px 1fr;gap:10px;font-size:14px}
+.row .lab{padding-top:3px}
+.row .val{color:var(--ink);line-height:1.6}
+.row .val b{font-weight:700}
+.line{padding:10px 12px;background:var(--panel-2);border-radius:8px;font-size:14.5px;line-height:1.55}
+.line .q{color:var(--ink-3);font-size:12px;font-weight:700;letter-spacing:.06em;display:block;margin-bottom:3px}
+.ab{display:grid;gap:8px}
+.ab .line{border-left:3px solid var(--blue)}
+.ab .k{font-weight:900;color:var(--blue);margin-right:6px}
+
+/* checklist & lists */
+ul{margin:14px 0 0;padding-left:20px}
+li{margin-bottom:6px}
+.nolist li::marker{color:var(--red)}
+.check{list-style:none;padding:0;margin-top:16px;display:grid;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.check li{margin:0;display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.check li:last-child{border-bottom:0}
+.check .box{flex:0 0 18px;height:18px;border:2px solid var(--ink-3);border-radius:4px;margin-top:3px}
+
+/* reference strip */
+.refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:18px}
+.refgrid figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.refgrid video{width:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:6px;display:block}
+.refgrid figcaption{font-size:12.5px;line-height:1.45;color:var(--ink-2)}
+.refgrid figcaption .t{display:block;color:var(--ink-3);font-size:11.5px;margin-bottom:2px}
+.note{margin-top:18px;padding:14px 16px;background:var(--amber-soft);border-radius:8px;font-size:14px;color:var(--ink)}
+.note b{color:var(--amber)}
+.diff{margin-top:18px;font-size:14px;color:var(--ink-2);max-width:64ch}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+@media (max-width:600px){.split{grid-template-columns:1fr}}
+.pane{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.pane h3{font-size:14px;font-weight:700;color:var(--ink-2);margin-bottom:8px;letter-spacing:.02em}
+.pane ul{margin-top:6px}
+.pane .pr{color:var(--blue);font-weight:700}
+.pane img{width:100%;max-width:240px;display:block;border-radius:8px;background:#fff;margin-bottom:10px}
+
+@media (prefers-reduced-motion: no-preference){
+  .scene{transition:box-shadow .2s}
+}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* version switch */
+.vswitch{display:flex;gap:8px;padding-top:18px;flex-wrap:wrap;position:sticky;top:0;background:var(--paper);z-index:5;padding-bottom:10px}
+.vswitch button{padding:9px 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:700;font-size:14px;background:var(--panel);font-family:inherit;cursor:pointer}
+.vswitch button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.vswitch a.vlink{padding:9px 18px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);font-weight:700;font-size:14px;background:var(--blue-soft);text-decoration:none;display:inline-flex;align-items:center}
+.vswitch a.vlink:hover{background:var(--blue);color:#fff}
+.vswitch-sub{display:none;gap:6px;padding-bottom:10px;background:var(--paper)}
+.vswitch-sub button{padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:700;font-size:13px;background:var(--panel);font-family:inherit;cursor:pointer}
+.vswitch-sub button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.vN{display:none}
+body[data-ver="info"] .vN,body[data-ver="boots"] .vN,body[data-ver="height"] .vN{display:block}
+body[data-ver="info"] span.vN,body[data-ver="boots"] span.vN,body[data-ver="height"] span.vN{display:inline!important}
+span.vI{display:inline}
+body[data-ver="info"] span.vI,body[data-ver="boots"] span.vI,body[data-ver="height"] span.vI{display:none}
+body[data-ver="info"] .vI,body[data-ver="boots"] .vI,body[data-ver="height"] .vI{display:none}
+.vbadge{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue);margin-left:8px;vertical-align:middle}
+.vBshow{display:none}
+body[data-ver="boots"] .vBshow,body[data-ver="info"] .vBshow,body[data-ver="height"] .vBshow{display:inline-block}
+.vHshow{display:none}
+body[data-ver="height"] .vHshow{display:inline-block}
+body[data-ver="height"] div.vHshow,body[data-ver="height"] article.vHshow{display:block}
+body[data-ver="height"] #n6{display:none}
+body[data-ver="height"] .row.vHshow{display:grid}
+body[data-ver="height"] .cutgrp.vHshow{display:block}
+body[data-ver="height"] .lu-height{display:block}
+.lu-boots{display:none}
+body[data-ver="boots"] .lu-boots,body[data-ver="info"] .lu-boots,body[data-ver="height"] .lu-boots{display:block}
+.lu-height{display:none}
+body[data-ver="boots"] .inf-lineup,body[data-ver="height"] .inf-lineup,body[data-ver="info"] .inf-lineup{grid-template-columns:1fr}
+body[data-ver="boots"] div.vBshow,body[data-ver="info"] div.vBshow,body[data-ver="height"] div.vBshow{display:block}
+body[data-ver="boots"] .row.vBshow,body[data-ver="info"] .row.vBshow,body[data-ver="height"] .row.vBshow{display:grid}
+/* ugg version */
+body[data-ver="ugg"] .vN{display:block}
+body[data-ver="ugg"] span.vN{display:inline!important}
+body[data-ver="ugg"] span.vI,body[data-ver="ugg"] .vI{display:none}
+body[data-ver="ugg"] .vBshow{display:inline-block}
+body[data-ver="ugg"] div.vBshow,body[data-ver="ugg"] article.vBshow{display:block}
+body[data-ver="ugg"] .row.vBshow{display:grid}
+body[data-ver="ugg"] .inf-lineup{grid-template-columns:1fr}
+body[data-ver="ugg"] .lu-boots,body[data-ver="ugg"] .lu-height{display:none}
+.lu-ugg{display:none}
+body[data-ver="ugg"] .lu-ugg{display:block}
+.vUshow{display:none}
+body[data-ver="ugg"] .vUshow{display:inline-block}
+body[data-ver="ugg"] div.vUshow{display:block}
+.vBHshow{}
+body[data-ver="ugg"] .vBHshow{display:none}
+
+/* ugg-info 탭 레이블 */
+.tab-ugg-info{display:none}
+body[data-ver="ugg-info"] .tab-default{display:none}
+body[data-ver="ugg-info"] .tab-ugg-info{display:inline}
+/* ugg-info: info 모드와 동일하되 텍스트만 어그로 교체 */
+body[data-ver="ugg-info"] .vN{display:block}
+body[data-ver="ugg-info"] span.vN{display:inline!important}
+body[data-ver="ugg-info"] span.vI,body[data-ver="ugg-info"] .vI{display:none}
+body[data-ver="ugg-info"] .vBshow{display:inline-block}
+body[data-ver="ugg-info"] div.vBshow,body[data-ver="ugg-info"] article.vBshow{display:block}
+body[data-ver="ugg-info"] .row.vBshow{display:grid}
+body[data-ver="ugg-info"] .inf-lineup{grid-template-columns:1fr}
+body[data-ver="ugg-info"] .lu-boots,body[data-ver="ugg-info"] .lu-height{display:none}
+body[data-ver="ugg-info"] .lu-ugg{display:block}
+body[data-ver="ugg-info"] .vBHshow{display:none}
+body[data-ver="ugg-info"] .vUshow{display:inline-block}
+body[data-ver="ugg-info"] div.vUshow{display:block}
+
+/* boot lineup */
+.lineup{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.lineup{grid-template-columns:1fr}}
+.lu{background:var(--panel-2);border-radius:8px;padding:12px 14px}
+.lu h4{margin:0 0 8px;font-size:13px;font-weight:900;color:var(--blue);letter-spacing:.02em}
+.lu ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.lu li{margin:0;font-size:13.5px;line-height:1.45}
+.lu li b{font-weight:700;display:block}
+.lu .pr{color:var(--blue);font-weight:700;margin-right:6px}
+.lu .op{color:var(--ink-2);font-size:12.5px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<div class="langs" id="langbar" style="margin:0 0 12px">
+  <button type="button" data-lang="ko"><span class="fl">🇰🇷</span>한국어</button>
+  <button type="button" data-lang="tw"><span class="fl">🇹🇼</span>繁體中文（台灣・香港）</button>
+  <button type="button" data-lang="cn"><span class="fl">🇨🇳</span>简体中文</button>
+  <button type="button" data-lang="jp"><span class="fl">🇯🇵</span>日本語</button>
+</div>
+<div class="vswitch" role="tablist">
+  <button type="button" id="tab-curation"><span class="tab-default">큐레이션</span><span class="tab-ugg-info">어그</span></button>
+  <button type="button" id="tab-inf" class="on">인플루언서</button>
+</div>
+<div class="vswitch-sub" role="group">
+  <button type="button" data-ver="boots" class="on">부츠</button>
+  <button type="button" data-ver="height">키높이</button>
+  <button type="button" data-ver="ugg">어그</button>
+</div>
+
+<header class="head">
+  <div class="eyebrow">착한구두 · 인플루언서 릴스 · FW 오프라인</div>
+  <h1>착한구두 릴스 촬영 가이드<br><span class="vBHshow">FW 신상 부츠 </span><span class="vUshow">2026신상 겨울어그 </span><span class="vbadge vBshow">인플루언서 · 부츠</span><span class="vbadge vHshow">인플루언서 · 키높이</span><span class="vbadge vUshow">인플루언서 · 어그</span><span class="vbadge vN" style="display:none">정보성 버전</span></h1>
+  <div class="notice" role="alert">
+    <span class="nt">⚠ 주의사항</span>
+    부츠는 반드시 <b>부츠 촬영 예시컷</b>을 보고 같은 구도로 촬영해 주세요.<br>
+    예시컷은 <b>이 가이드 맨 아래 5번 항목</b>에 있습니다. <a href="#cuts">예시컷 바로 보기 ↓</a>
+  </div>
+</header>
+
+<div class="vI">
+<section>
+  <h2><span class="n">1</span>장면 순서</h2>
+
+  <div class="scenes">
+
+    <article class="scene" id="s1">
+      <div class="scene-h"><span class="num">장면 1</span><h3>후킹</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_hook.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_hook.mp4"></video><p class="cap"><b class="mono">0.0–5.1초</b> · @z___meme · 부츠 컷 · 기준<br>"여러분 진짜 개 야르한 부츠 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 부츠거든요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/hook_b.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/hook_b.mp4"></video><p class="cap"><b class="mono">0.0–3.0초</b> · @seoul__log · 인테리어 컷<br>"아니 성수동에 신발을 9,900원에 파는 미친 곳 찾았어요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/shelf_b.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/shelf_b.mp4"></video><p class="cap"><b class="mono">3.0–5.7초</b> · @seoul__log · 매대 컷<br>"1층 쇼룸부터 너무 예쁜데 디자인이 다양해서"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트 1</span>"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 부츠 나온 거 아세요?"</div>
+          <div class="line"><span class="q">멘트 2</span>"(핀터 / 발렌시아가 등 명품)맛 부츠 9,900원 신발가게 신상 부츠"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">"명품"이라고만 하지 않고 <b>발렌시아가 등 실제 명품 브랜드 이름을 반드시 언급</b>한다.</span></div>
+          <div class="line"><span class="q">멘트 3</span>"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 부츠"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">매장 인테리어 내부 컷 + 예쁜 부츠 <b>2~3개</b> + 매대샷.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val">후킹 멘트에 <b>인플루언서 리액션·1인칭 멘트</b>("제 애착 부츠" 등)를 덧붙여도 된다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s2">
+      <div class="scene-h"><span class="num">장면 2</span><h3>유행 부츠</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_fold.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_fold.mp4"></video><p class="cap"><b class="mono">5.2–7.4초</b> · @z___meme · 접어 신는 부츠<br>"진짜 예쁜데 편하기까지 해서 거의 맨날 신는데"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_new.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_new.mp4"></video><p class="cap"><b class="mono">7.4–9.3초</b> · @z___meme · 신상 롱부츠<br>"신상들도 너무 예뻐서 바로 구경 왔어요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/c_boots.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/c_boots.mp4"></video><p class="cap"><b class="mono">3.7–12.0초</b> · @hanzzi._s2 · 부츠 착샷 앞·옆·뒤<br>"첫 번째는 폴딩 포인트가 너무 예쁜 부츠예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다"</p></div>
+        <div class="rows">
+          <div class="ab vBshow">
+            <div class="line"><span class="q">멘트 예시</span><span class="k">A</span>"요즘 유행하는 부츠 다 있어요"</div>
+            <div class="line"><span class="k">B</span>"예쁜데 발까지 편한 부츠들이 다 있어요"</div>
+            <div class="line"><span class="k">C</span>"발 편하고 예쁜 부츠 찾고 있었으면 여기 다 있어요"</div>
+            <div class="line"><span class="k">D</span>"예쁜 부츠들이 다 편하기까지 해서 고르다 눈 돌아갔어요"</div>
+            <div class="line"><span class="k">E</span>"유행하는 스타일 다 있고 신어보면 진짜 편해요"</div>
+          </div>
+          <div class="ab vHshow">
+            <div class="line"><span class="q">멘트 예시</span><span class="k">A</span>"요즘 유행하는 부츠 다 있어요"</div>
+            <div class="line"><span class="k">B</span>"티 안 나고 발 편한 키높이 부츠 여기 다 있어요"</div>
+            <div class="line"><span class="k">C</span>"비율 좋아 보이는 키높이 부츠 여기 다 있어요"</div>
+            <div class="line"><span class="k">D</span>"키높이인데 발도 편하고 예쁜 부츠 다 있어요"</div>
+            <div class="line"><span class="k">E</span>"유행하는 스타일 다 있고 신어보면 진짜 편해요"</div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 착샷 <b>2~3컷, 빠르게</b>.</span></div>
+          <div class="row vHshow"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>키높이 비포·애프터 소구</b>를 <b>장면 2 또는 장면 5 중 하나에 반드시</b> 넣는다. 신기 전·후 비율 비교 컷 + <b>자막에 수치를 반드시 표기</b>한다. 예: <b>165→172</b> / <b>+7cm</b> / <b>163cm → 170cm</b> 등. 숫자가 있어야 효과가 명확하게 전달된다.</span></div>
+          <div class="cutgrp vHshow">
+            <div class="cuts" style="margin-top:12px">
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" alt="+7cm 비포·애프터 비교 컷" loading="lazy"></a><figcaption class="ref">@chxxchxx_1 × @hei183.167_official · "숨겨진 7cm 찾아주는 신발···" · "+7cm!" 자막으로 신기 전·후 전신 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" alt="163cm→170cm 비율 비교 컷" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "티 안 나게 키 커지는 신발···" · 163cm vs 170cm 자막으로 비율 차이 비교</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s4">
+      <div class="scene-h"><span class="num">장면 3</span><h3>9,900원 아카이브존</h3></div>
+      <div class="scene-b">
+        <div class="clip"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/b3.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/b3.mp4"></video><p class="cap"><b class="mono">7.6–11.8초</b> · @seoul__log<br>"지하로 내려가면 9,900원 존이 있는데 이게 다 9,900원이라 완전 눈 돌아갔어요"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트</span>"9,900원 아카이브존까지"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>9,900원 가격표 + 부츠</b>이 한 화면에 같이 보이게. 아카이브존 매대 컷.</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val"><b>아카이브존 장소(공간) 자체를 찍지 않는다.</b> 가격표와 부츠, 매대만 잡는다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s5">
+      <div class="scene-h"><span class="num">장면 4</span><h3>신상 부츠</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_hold.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_hold.mp4"></video><p class="cap"><b class="mono">23.2–27.3초</b> · @z___meme · 앉아서 → 부츠 들고<br>화면 글자: "쇠맛도 있긔" → "부츠 탈부착돼서 숏으로도 신을 수 있음"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/f_sit.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/f_sit.mp4"></video><p class="cap"><b class="mono">4.2–11.4초</b> · @da__chaerop · 앉아서 부츠 접어 신는 컷<br>화면 글자: "미들 부츠가 돼요!"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트</span>"신상으로 나온 부츠가 찐인데"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>부츠가 가장 예쁘게 잘 나온 장면 2~3개</b>.</span></div>
+        </div>
+      </div>
+    </article>
+
+
+    <article class="scene" id="s7">
+      <div class="scene-h"><span class="num">장면 5</span><h3>부츠 소개 · 3개</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_mirror.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_mirror.mp4"></video><p class="cap"><b class="mono">27.4–29.2초</b> · @z___meme · 거울 전신 착샷 · 기준<br>"힙하죠? 저 힙하죠? 네 감사합니다"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/d_full.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/d_full.mp4"></video><p class="cap"><b class="mono">5.5–11.5초</b> · @banjuiya · 야외 전신 착샷<br>대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 부츠 클로즈업 → 전신 순.</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_slouch.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_slouch.mp4"></video><p class="cap"><b class="mono">16.3–19.3초</b> · @z___meme · 슬라우치 부츠 착샷<br>"아 근데 사실대로 말하자면 사실 제 원픽은 이거였는데"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트</span>아래 <a href="#boots">부츠 정보</a>의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.</div>
+          <div class="note vHshow"><b>키높이 소구점 · 부츠마다 1~2개 골라 멘트</b><ul style="margin-top:6px;padding-left:18px"><li>비율이 달라진다</li><li>굽이 숨겨져 있어 티 안 나고 자연스럽다</li><li>쿠션이 푹신해서 발이 편하다</li></ul></div>
+          <div class="lineup inf-lineup">
+            <div class="lu lu-boots"><h4>기본 구성 · 3개</h4>
+              <ol>
+                <li><b>페탈 커스텀 멀티웨이 롱부츠</b><span class="pr">75,900원</span></li>
+                <li><b>블래티 슬라우치 부츠</b><span class="op">브라운 · 기장 숏/롱 택1</span></li>
+                <li><b>키높이 택1</b><span class="op">놀킨 미들부츠 69,900원 또는 카민스 롱부츠 79,900원</span></li>
+              </ol>
+            </div>
+            <div class="lu lu-height"><h4>키작녀 버전 · 3개</h4>
+              <ol>
+                <li><b>놀킨 키높이 바이커 투웨이 미들부츠</b><span class="pr">69,900원</span></li>
+                <li><b>카민스 키높이 비율 보정 롱부츠</b><span class="pr">79,900원</span></li>
+                <li><b>종아리 커버 택1</b><span class="op">페탈 롱부츠 75,900원 또는 블래티 슬라우치 브라운(기장 택1)</span></li>
+              </ol>
+            </div>
+            <div class="lu lu-ugg"><h4>어그 구성 · 3개</h4>
+              <ol>
+                <li><b>디케인</b></li>
+                <li><b>풀문</b></li>
+                <li><b>모렌트</b></li>
+              </ol>
+            </div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>3개</b>. 전신컷은 거울 착샷 아니어도 됨.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>1개당 2~3컷</b>. <b>앉아서 · 앞에서 · 옆에서 · 전신</b> 구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는 <a href="#cuts">5. 부츠 촬영 예시구도</a>.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">릴스 한 편 안에 <b>앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두</b> 들어가야 한다.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>겨울 코디와 조합</b>해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등). <b>착장 2~3개 준비</b>, 스커트·바지 연출 다양하게.</span></div>
+          <div class="row"><span class="lab"><span class="tag ref">참고</span></span><span class="val"><span class="vBshow">종아리 커버 제품과 키높이 제품에서 섞어 고르면 소구점이 겹치지 않는다.</span><span class="vHshow">키높이 제품 2개 + 종아리 커버 1개 조합이면 체형 보정 소구점이 집중된다.</span></span></div>
+          <div class="row vHshow"><span class="lab"><span class="tag must">필수</span></span><span class="val">장면 2에서 키높이 비포·애프터 소구를 안 했다면 이 장면에서 반드시 넣는다. 신기 전·후 전신 비교 컷 + <b>자막에 수치 표기 필수</b> (예: <b>165→172</b> / <b>+7cm</b>). (장면 2 ↔ 장면 5 중 하나에 반드시 포함)</span></div>
+          <div class="cutgrp vHshow">
+            <div class="cuts" style="margin-top:8px">
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" alt="+7cm 비포·애프터 비교 컷" loading="lazy"></a><figcaption class="ref">@chxxchxx_1 × @hei183.167_official · "숨겨진 7cm 찾아주는 신발···" · "+7cm!" 자막으로 신기 전·후 전신 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" alt="163cm→170cm 비율 비교 컷" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "비율의 중요성을 다시 한 번 느끼다" · 163cm vs 170cm 자막으로 비율 차이 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_sole_hidden.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_sole_hidden.jpg" alt="깔창이 이~~만큼인데 다 숨겨져 있어서" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "깔창이 이~~만큼인데 다 숨겨져 있어서" · 두꺼운 키높이 깔창 클로즈업으로 숨겨진 굽 소구</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s8">
+      <div class="scene-h"><span class="num">장면 6</span><h3>마무리 · CTA</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/b5.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/b5.mp4"></video><p class="cap"><b class="mono">15.0–17.3초</b> · @seoul__log · 계산 + 쇼핑백<br>"친구한테 공유하고 한번 가보세요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/entrance.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/entrance.mp4"></video><p class="cap"><b class="mono">3.4–5.0초</b> · @hey_jihye__ · 매장 입구, 간판</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트 · 자유</span>매장 방문을 유도하는 말이면 자유. 예: "다른 신상도 많으니 꼭 들러보세요"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">매장 입구 컷 (간판이 보이게) + 계산 + 쇼핑백 들고 나가는 컷 등.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val">@친구 태그 등 방문 유도는 자유.</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</div>
+<div class="vN">
+<section>
+  <h2>썸네일 및 초반 3초 장면 예시</h2>
+  <p class="sub">아래 3가지 유형 중 하나로 잡는다.</p>
+
+  <div style="margin-top:18px;display:grid;gap:10px">
+    <div class="line"><span class="q">문구 예시 1</span>(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상부츠</div>
+    <div class="line"><span class="q">문구 예시 2</span>(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상부츠</div>
+    <div class="line"><span class="q">문구 예시 3</span>부츠 1개 가격에 10개 · 3층규모 9,900원 신발가게</div>
+  </div>
+
+  <div style="margin-top:18px;background:var(--panel-2);border-radius:10px;padding:14px 16px;display:grid;gap:10px">
+    <div style="font-weight:900;font-size:13px;color:var(--blue);margin-bottom:2px">후킹 소구점 · 자막 키워드 <span style="font-weight:500;color:var(--ink-2)">— 계정 무드와 소구점에 맞게 2~3개 조합</span></div>
+    <div style="display:grid;gap:8px;font-size:13px">
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">매장소구</span> 3층규모</div>
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">가격소구</span> 9,900원 · 1만원이하 · 테무/다이소보다 저렴한 · 1개 가격으로 10개 구매 가능한</div>
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">체형교정</span> 연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 부츠추천</div>
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">계절소구</span> 겨울코디 부츠추천 · 겨울(맛) 신상 부츠 · 종아리커버 부츠 · FW신상</div>
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">무드소구</span> 핀터레스트맛 · 명품(직접언급)맛</div>
+      <div><span style="font-weight:800;color:var(--ink-2);min-width:64px;display:inline-block">키작녀소구</span> 156cm/47kg · +7cm</div>
+    </div>
+  </div>
+
+  <div class="cutgrp">
+    <h3>1. 부츠 착용샷 (거울샷 포함) · 부츠가 예쁘게 잘 나온 사진</h3>
+    <div class="cuts">
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t4.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t4.png" alt="khiho 애착부츠 착용샷 · 29.9만" loading="lazy"></a><figcaption class="ref">29.9만</figcaption></figure>
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t5.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t5.png" alt="안 흔한 겨울 신발 거울샷" loading="lazy"></a><figcaption class="ref">거울샷</figcaption></figure>
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t6.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t6.png" alt="착한구두 매장 거울샷" loading="lazy"></a><figcaption class="ref">거울샷</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="cutgrp">
+    <h3>2. 예쁜 부츠 2~3개 모아둔 컷</h3>
+    <div class="cuts">
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t1.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t1.png" alt="9900원 신발계의 다이소 · 62.4만" loading="lazy"></a><figcaption class="ref">62.4만</figcaption></figure>
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t2.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t2.png" alt="공주님들 지금 당장 모여 · 119.4만" loading="lazy"></a><figcaption class="ref">119.4만</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="cutgrp">
+    <h3>3. 신상 부츠가 진열된 매대 컷</h3>
+    <div class="cuts">
+      <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t3.png" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/thumbs-info/t3.png" alt="직장인 겨울 부츠 · 53.1만" loading="lazy"></a><figcaption class="ref">53.1만</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">1</span>장면 순서</h2>
+  <div class="scenes">
+    <article class="scene" id="n1">
+      <div class="scene-h"><span class="num">장면 1</span><h3>후킹</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/seoul_log_combined.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/seoul_log_combined.mp4"></video><p class="cap"><b class="mono">0.0–5.7초</b> · @seoul__log · 인테리어 컷 + 매대 컷<br>"아니 성수동에 신발을 9,900원에 파는 미친 곳 찾았어요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/luxury_style_trim.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/luxury_style_trim.mp4"></video><p class="cap">· "명품관에서 본 것 같은 디자인 만원대" (0~5초)</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/d_full.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/d_full.mp4"></video><p class="cap"><b class="mono">5.5–11.5초</b> · @banjuiya · 대사 없음 · 음악 + 화면 글자<br>벽 앞 전신 → 부츠 클로즈업 → 전신 순. 정보성 버전의 기준 톤</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_slouch.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_slouch.mp4"></video><p class="cap"><b class="mono">16.3–19.3초</b> · @z___meme · 슬라우치 부츠 착샷<br>구도만 참고. 멘트는 정보 톤으로 바꾼다</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/c_boots.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/c_boots.mp4"></video><p class="cap"><b class="mono">3.7–12.0초</b> · @hanzzi._s2 · 앞·옆·뒤 착샷</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/dapl_trim.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/dapl_trim.mp4"></video><p class="cap">"성수에 안가면" · 신발 들고있는 장면 → "생긴 거 아세요?"까지</p></div>
+        <div class="rows">
+          <div class="row"><span class="lab"><span class="tag must">장면필수</span></span><span class="val"><b>① 부츠가 예쁘게 잘 나온 장면</b> — 착용샷 · 들고있는샷 · 매대샷 등</span></div>
+          <div class="row"><span class="lab"><span class="tag must">장면필수</span></span><span class="val"><b>② 신상 부츠가 깔려있는 매대샷</b></span></div>
+          <div class="row"><span class="lab"><span class="tag must">장면필수</span></span><span class="val"><b>③ 내부 인테리어</b> — 매장이 크고 예쁘게 잘 나온 영상</span></div>
+          <div style="margin-top:10px;background:#e8f0fe;border-radius:8px;padding:10px 12px;display:grid;gap:6px">
+            <div class="row"><span class="lab"><span class="tag must">자막필수</span></span><span class="val"><b>① 가격 9,900원 소구</b></span></div>
+            <div class="line"><span class="q">예시 1</span>9,900원 신발가게 신상 부츠 나왔어요</div>
+            <div class="line"><span class="q">예시 2</span>부츠 9,900원부터 구매 가능</div>
+            <div class="line"><span class="q">예시 3</span>부츠 1개 가격에 10개 구매 가능</div>
+            <div class="row"><span class="lab"><span class="tag must">자막필수</span></span><span class="val"><b>인테리어 소구</b> — 백화점 같은 인테리어에 3층 규모</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene vHshow" id="nh2">
+      <div class="scene-h"><span class="num">장면 2</span><h3>유행 부츠</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_fold.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_fold.mp4"></video><p class="cap"><b class="mono">5.2–7.4초</b> · @z___meme · 접어 신는 부츠<br>"진짜 예쁜데 편하기까지 해서 거의 맨날 신는데"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_new.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_new.mp4"></video><p class="cap"><b class="mono">7.4–9.3초</b> · @z___meme · 신상 롱부츠<br>"신상들도 너무 예뻐서 바로 구경 왔어요"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/c_boots.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/c_boots.mp4"></video><p class="cap"><b class="mono">3.7–12.0초</b> · @hanzzi._s2 · 부츠 착샷 앞·옆·뒤<br>"첫 번째는 폴딩 포인트가 너무 예쁜 부츠예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다"</p></div>
+        <div class="rows">
+          <div class="ab">
+            <div class="line"><span class="q">멘트 예시</span><span class="k">A</span>"요즘 유행하는 부츠 다 있어요"</div>
+            <div class="line"><span class="k">B</span>"티 안 나고 발 편한 키높이 부츠 여기 다 있어요"</div>
+            <div class="line"><span class="k">C</span>"비율 좋아 보이는 키높이 부츠 여기 다 있어요"</div>
+            <div class="line"><span class="k">D</span>"키높이인데 발도 편하고 예쁜 부츠 다 있어요"</div>
+            <div class="line"><span class="k">E</span>"유행하는 스타일 다 있고 신어보면 진짜 편해요"</div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 착샷 <b>2~3컷, 빠르게</b>.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>키높이 비포·애프터 소구</b>를 <b>장면 2 또는 장면 5 중 하나에 반드시</b> 넣는다. 신기 전·후 비율 비교 컷 + <b>자막에 수치를 반드시 표기</b>한다. 예: <b>165→172</b> / <b>+7cm</b> / <b>163cm → 170cm</b> 등. 숫자가 있어야 효과가 명확하게 전달된다.</span></div>
+          <div class="cutgrp">
+            <div class="cuts" style="margin-top:12px">
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" alt="+7cm 비포·애프터 비교 컷" loading="lazy"></a><figcaption class="ref">@chxxchxx_1 × @hei183.167_official · "숨겨진 7cm 찾아주는 신발···" · "+7cm!" 자막으로 신기 전·후 전신 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" alt="163cm→170cm 비율 비교 컷" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "티 안 나게 키 커지는 신발···" · 163cm vs 170cm 자막으로 비율 차이 비교</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="n4">
+      <div class="scene-h"><span class="num">장면 2</span><h3>9,900원 증명 · 아카이브존</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/b3.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/b3.mp4"></video><p class="cap"><b class="mono">7.6–11.8초</b> · @seoul__log<br>"지하로 내려가면 9,900원 존이 있는데"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트·자막</span>9,900원 아카이브존 부츠가 전부 9,900원</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>9,900원 가격표 + 부츠</b>이 한 화면에 같이 보이게. 아카이브존 매대 컷.</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val"><b>아카이브존 장소(공간) 자체를 찍지 않는다.</b> 가격표와 부츠, 매대만 잡는다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="n5">
+      <div class="scene-h"><span class="num">장면 5</span><h3>신상 부츠</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/d_full.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/d_full.mp4"></video><p class="cap"><b class="mono">5.5–11.5초</b> · @banjuiya · 대사 없음 · 음악 + 화면 글자<br>벽 앞 전신 → 부츠 클로즈업 → 전신 순. 정보성 버전의 기준 톤</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트·자막</span>"신상으로 나온 부츠가 찐인데" <span style="color:var(--ref);font-size:.85em">(신상 부츠 저렴하고 예쁘다)</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>신상 부츠 착용샷 빠르게 2~3개</b></span></div>
+          <div class="row"><span class="lab"><span class="tag ref">참고</span></span><span class="val"><a href="#cuts">부츠 촬영 예시구도</a> 참고.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="n6">
+      <div class="scene-h"><span class="num">장면 6</span><h3>부츠 소개 · 3개</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2 vBHshow"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_slouch.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_slouch.mp4"></video><p class="cap"><b class="mono">16.3–19.3초</b> · @z___meme · 슬라우치 부츠 착샷<br>구도만 참고. 멘트는 정보 톤으로 바꾼다</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/c_boots.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/c_boots.mp4"></video><p class="cap"><b class="mono">3.7–12.0초</b> · @hanzzi._s2 · 앞·옆·뒤 착샷</p></div>
+        <div class="clip clip2 vUshow"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_dikain.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_dikain.mp4"></video><p class="cap">레퍼런스 · 디케인 롱어그</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_pulmoon.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_pulmoon.mp4"></video><p class="cap">레퍼런스 · 풀문 키높이 어그</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_morent.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_morent.mp4"></video><p class="cap">레퍼런스 · 모렌트 뮬어그</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트·자막</span>아래 <a href="#boots">부츠 정보</a>의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.</div>
+          <div class="lineup">
+            <div class="lu lu-boots"><h4>기본 구성 · 3개</h4>
+              <ol>
+                <li><b>페탈 커스텀 멀티웨이 롱부츠</b><span class="pr">75,900원</span></li>
+                <li><b>블래티 슬라우치 부츠</b><span class="op">브라운 · 기장 숏/롱 택1</span></li>
+                <li><b>키높이 택1</b><span class="op">놀킨 미들부츠 69,900원 또는 카민스 롱부츠 79,900원</span></li>
+              </ol>
+            </div>
+            <div class="lu lu-ugg"><h4>어그 구성 · 3개</h4>
+              <ol>
+                <li><b>디케인</b></li>
+                <li><b>풀문</b></li>
+                <li><b>모렌트</b></li>
+              </ol>
+            </div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>3개</b>. 얼굴 없이 하체 위주, 전신컷은 얼굴을 폰으로 가리거나 프레임 밖.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>1개당 2~3컷</b>. <b>앉아서 · 앞에서 · 옆에서 · 전신</b> 구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는 <a href="#cuts">5. 부츠 촬영 예시구도</a>.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">릴스 한 편 안에 <b>앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두</b> 들어가야 한다.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>겨울 코디와 조합</b>해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등). <b>착장 2~3개 준비</b>, 스커트·바지 연출 다양하게.</span></div>
+          <div class="row"><span class="lab"><span class="tag ref">참고</span></span><span class="val">종아리 커버 제품과 키높이 제품에서 섞어 고르면 소구점이 겹치지 않는다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene vHshow" id="nh6">
+      <div class="scene-h"><span class="num">장면 6</span><h3>부츠 소개 · 3개</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_mirror.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_mirror.mp4"></video><p class="cap"><b class="mono">27.4–29.2초</b> · @z___meme · 거울 전신 착샷 · 기준<br>"힙하죠? 저 힙하죠? 네 감사합니다"</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/d_full.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/d_full.mp4"></video><p class="cap"><b class="mono">5.5–11.5초</b> · @banjuiya · 야외 전신 착샷<br>대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 부츠 클로즈업 → 전신 순.</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/z_slouch.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/z_slouch.mp4"></video><p class="cap"><b class="mono">16.3–19.3초</b> · @z___meme · 슬라우치 부츠 착샷<br>"아 근데 사실대로 말하자면 사실 제 원픽은 이거였는데"</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트</span>아래 <a href="#boots">부츠 정보</a>의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.</div>
+          <div class="note"><b>키높이 소구점 · 부츠마다 1~2개 골라 멘트</b><ul style="margin-top:6px;padding-left:18px"><li>비율이 달라진다</li><li>굽이 숨겨져 있어 티 안 나고 자연스럽다</li><li>쿠션이 푹신해서 발이 편하다</li></ul></div>
+          <div class="lineup inf-lineup">
+            <div class="lu"><h4>키작녀 버전 · 3개</h4>
+              <ol>
+                <li><b>놀킨 키높이 바이커 투웨이 미들부츠</b><span class="pr">69,900원</span></li>
+                <li><b>카민스 키높이 비율 보정 롱부츠</b><span class="pr">79,900원</span></li>
+                <li><b>종아리 커버 택1</b><span class="op">페탈 롱부츠 75,900원 또는 블래티 슬라우치 브라운(기장 택1)</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>3개</b>. 전신컷은 거울 착샷 아니어도 됨.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">부츠 <b>1개당 2~3컷</b>. <b>앉아서 · 앞에서 · 옆에서 · 전신</b> 구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는 <a href="#cuts">5. 부츠 촬영 예시구도</a>.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">릴스 한 편 안에 <b>앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두</b> 들어가야 한다.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val"><b>겨울 코디와 조합</b>해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등). <b>착장 2~3개 준비</b>, 스커트·바지 연출 다양하게.</span></div>
+          <div class="row"><span class="lab"><span class="tag ref">참고</span></span><span class="val">키높이 제품 2개 + 종아리 커버 1개 조합이면 체형 보정 소구점이 집중된다.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">장면 2에서 키높이 비포·애프터 소구를 안 했다면 이 장면에서 반드시 넣는다. 신기 전·후 전신 비교 컷 + <b>자막에 수치 표기 필수</b> (예: <b>165→172</b> / <b>+7cm</b>). (장면 2 ↔ 장면 5 중 하나에 반드시 포함)</span></div>
+          <div class="cutgrp">
+            <div class="cuts" style="margin-top:8px">
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_7cm_compare.jpg" alt="+7cm 비포·애프터 비교 컷" loading="lazy"></a><figcaption class="ref">@chxxchxx_1 × @hei183.167_official · "숨겨진 7cm 찾아주는 신발···" · "+7cm!" 자막으로 신기 전·후 전신 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_ratio_compare.jpg" alt="163cm→170cm 비율 비교 컷" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "비율의 중요성을 다시 한 번 느끼다" · 163cm vs 170cm 자막으로 비율 차이 비교</figcaption></figure>
+              <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_sole_hidden.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/h_sole_hidden.jpg" alt="깔창이 이~~만큼인데 다 숨겨져 있어서" loading="lazy"></a><figcaption class="ref">@neoyse0o × @hei183.167_official · "깔창이 이~~만큼인데 다 숨겨져 있어서" · 두꺼운 키높이 깔창 클로즈업으로 숨겨진 굽 소구</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="n7">
+      <div class="scene-h"><span class="num">장면 7</span><h3>마무리 · 매장 정보</h3></div>
+      <div class="scene-b">
+        <div class="clip clip2"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/entrance.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/entrance.mp4"></video><p class="cap"><b class="mono">3.4–5.0초</b> · @hey_jihye__ · 매장 입구, 간판</p><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/b5.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/b5.mp4"></video><p class="cap"><b class="mono">15.0–17.3초</b> · @seoul__log · 계산 + 쇼핑백</p></div>
+        <div class="rows">
+          <div class="line"><span class="q">멘트 · 자유</span>매장 방문을 유도하는 말이면 자유. 예: "다른 신상도 많으니 꼭 들러보세요"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val">매장 입구 컷 (간판이 보이게) + 계산 + 쇼핑백 들고 나가는 컷 등.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val">@친구 태그 등 방문 유도는 자유.</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+</div>
+
+<section id="boots">
+  <h2><span class="n">2</span>부츠 정보</h2>
+
+  <div class="vBHshow">
+  <p class="sub">장면 <span class="vI">5</span><span class="vN">6</span> 부츠 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱부츠, 블래티 슬라우치 부츠 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 부츠 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).</p>
+
+  <h3 style="margin-top:26px;font-size:16px;font-weight:900">종아리 커버 제품 · 장면 <span class="vI">5</span><span class="vN">6</span> 부츠 소개</h3>
+  <div class="split">
+    <div class="pane"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/products/petal.jpg" alt="1 · 페탈 커스텀 멀티웨이 롱부츠" loading="lazy"><h3>1 · 페탈 커스텀 멀티웨이 롱부츠 · <span class="pr">75,900원</span></h3><p style="margin:2px 0 6px"><span class="tag opt">접어 신는 부츠</span> <span class="tag opt">종아리 커버</span> </p><ul><li>요즘 유행하는 접어 신는 부츠 (2가지 코디 가능)</li><li>종아리 커버 가능 (체형 보정)</li></ul></div>
+    <div class="pane"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/products/blatty.jpg" alt="2 · 블래티 슬라우치 부츠" loading="lazy"><h3>2 · 블래티 슬라우치 부츠</h3><p style="margin:2px 0 6px"><span class="tag opt">종아리 커버</span> </p><ul><li>통이 넓어 다리가 얇아 보임</li><li>기장 · 숏, 롱 2개 버전</li><li>재질 · 스웨이드, 레더 2개 버전</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:26px;font-size:16px;font-weight:900">키높이 라인 · 7.5cm UP · 장면 <span class="vI">5</span><span class="vN">6</span> 부츠 소개</h3>
+  <div class="split">
+    <div class="pane"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/products/nolkin.jpg" alt="1 · 놀킨 키높이 바이커 투웨이 미들부츠" loading="lazy"><h3>1 · 놀킨 키높이 바이커 투웨이 미들부츠 · <span class="pr">69,900원</span></h3><p style="margin:2px 0 6px"><span class="tag opt">7.5cm 키높이</span> </p><ul><li>다리 길어 보임, 비율 좋아 보임 (키 작은 분, 체형 보정)</li><li>7.5cm 키높이 굽</li><li>편한 착화감</li><li>버클 포인트</li></ul></div>
+    <div class="pane"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/products/carmins.jpg" alt="2 · 카민스 키높이 비율 보정 롱부츠" loading="lazy"><h3>2 · 카민스 키높이 비율 보정 롱부츠 · <span class="pr">79,900원</span></h3><p style="margin:2px 0 6px"><span class="tag opt">7.5cm 키높이</span> <span class="tag opt">종아리 커버</span> </p><ul><li>다리 길어 보임, 비율 좋아 보임 (키 작은 분, 체형 보정)</li><li>7.5cm 키높이 굽</li><li>편한 착화감</li><li>종아리 커버</li></ul></div>
+  </div>
+  </div>
+
+  <div class="vUshow">
+  <p class="sub">장면 6 어그 소개 3개. 각 제품 설명 포인트를 1~2개 멘트로 말하고, 겨울 코디와 조합한다.</p>
+
+  <h3 style="margin-top:26px;font-size:16px;font-weight:900">어그 라인 · 장면 6 제품 소개</h3>
+  <div class="split">
+    <div class="pane"><img src="https://jehyeonyang-oss.github.io/chaakan-creator-guide/winter-products/images/4837.jpg" alt="1 · 디케인 폴딩 무스탕 롱부츠" loading="lazy"><h3>1 · 디케인 롱어그</h3><p class="cap" style="margin:4px 0 6px;font-weight:700;color:var(--acc)">롱어그 유행이 돌아왔다</p><ul><li><b>코디매칭</b></li><li>트레이닝에 신어도 꾸안꾸 힙함</li><li>바지에 넣어 입을 수 있음</li><li>반바지나 치마 코트에 잘 어울림</li><li>접어 신을 수 있어서 1개로 숏·미디움·롱 다양한 스타일 연출 가능</li><li>한겨울에 정말 따듯함</li><li><b>체형보정효과)</b> 종아리 싹 가려져서 말라보이고 다리 길어보임</li></ul><div class="clip" style="margin-top:8px"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_dikain.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_dikain.mp4"></video></div><a href="https://www.instagram.com/p/De5iyAzz1bw/" target="_blank" rel="noopener" style="font-size:12px">레퍼런스 ↗</a></div>
+    <div class="pane"><img src="https://jehyeonyang-oss.github.io/chaakan-creator-guide/winter-products/images/4842.jpg" alt="2 · 풀문 키높이 퍼안감 방한 부츠" loading="lazy"><h3>2 · 풀문 키높이 어그</h3><p class="cap" style="margin:4px 0 6px;font-weight:700;color:var(--acc)">어그의 기본(정석)</p><ul><li>키높이 7cm 통굽 (굽이 안쪽에 숨겨져 있어 티 안 남)</li><li>티 안 나게 비율 좋아보임, 다리 길어보임, 다리 예뻐보임</li><li>어그의 기본(정석)</li><li>안쪽 전체가 퍼안감</li><li>색상 4가지</li><li>어디에 신어도 잘 어울림</li></ul><div class="clip" style="margin-top:8px"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_pulmoon.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_pulmoon.mp4"></video></div><a href="https://www.instagram.com/p/DexjNkcTIq8/" target="_blank" rel="noopener" style="font-size:12px">레퍼런스 ↗</a></div>
+  </div>
+  <div class="split">
+    <div class="pane"><img src="https://jehyeonyang-oss.github.io/chaakan-creator-guide/winter-products/images/4836.jpg" alt="3 · 모렌트 퍼안감 플랫폼 클로그 뮬" loading="lazy"><h3>3 · 모렌트 뮬어그</h3><p class="cap" style="margin:4px 0 6px;font-weight:700;color:var(--acc)">강민경 스타일 · 버켄스탁 저렴이</p><ul><li>겨울에 신고 벗기 편함</li><li>안쪽 전체 털안감이라 따듯함</li><li>통굽 6.5cm인데 가볍고 착화감 편함</li><li><b>체형보정효과)</b> 키 작녀들 키 보완, 비율 좋아보임, 다리 길어보임</li><li>뒤에 스트랩 사이즈 조절 가능해서 안정감 있는 착화감</li><li>어디에 매치해도 귀여움</li></ul><div class="clip" style="margin-top:8px"><video controls playsinline preload="metadata" poster="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/posters/ugg_ref_morent.jpg" src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/videos/ugg_ref_morent.mp4"></video></div><a href="https://www.instagram.com/p/DfEmMvePvD4/" target="_blank" rel="noopener" style="font-size:12px">레퍼런스 ↗</a></div>
+  </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">3</span>금지 모아보기</h2>
+  <ul class="nolist">
+    <li>아카이브존 장소(공간) 자체를 찍기 · 가격표 + 부츠, 매대만 찍는다</li>
+  </ul>
+</section>
+
+<section class="vI">
+  <h2><span class="n">4</span>납품 전 체크리스트</h2>
+  <ul class="check">
+    <li><span class="box"></span>후킹에 "9,900원"과 "신상 부츠"가 멘트로 들린다</li>
+    <li><span class="box"></span>인테리어 내부 컷 + 부츠 2~3개 + 매대샷이 있다</li>
+    <li><span class="box"></span>부츠 착샷 2~3컷이 있다</li>
+    <li><span class="box"></span>9,900원 가격표와 부츠가 한 화면에 잡힌 컷이 있다</li>
+    <li><span class="box"></span>아카이브존 장소 전경 컷이 없다</li>
+    <li><span class="box"></span>신상 부츠가 가장 예쁘게 잘 나온 장면이 2~3개 있다</li>
+    <li><span class="box"></span>부츠 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다</li>
+    <li><span class="box"></span>릴스 안에 앉아서·앞에서·옆에서·전신 네 구도가 모두 있다</li>
+    <li><span class="box"></span>매장 입구(간판) 컷과 계산 + 쇼핑백 컷이 있다</li>
+  </ul>
+</section>
+<section class="vN">
+  <h2><span class="n">4</span>납품 전 체크리스트</h2>
+  <ul class="check">
+    <li><span class="box"></span>후킹 자막에 "9,900원"과 "신상 부츠"가 크게 보인다</li>
+    <li><span class="box"></span>간판/외관 → 내부 와이드 → 부츠 매대 3컷이 있다</li>
+    <li><span class="box"></span>부츠 착샷 2~3컷이 얼굴 없이 하체 구도로 있다</li>
+    <li><span class="box"></span>층별 매대 컷이 있다</li>
+    <li><span class="box"></span>9,900원 가격표와 부츠가 한 화면에 잡힌 컷이 있다</li>
+    <li><span class="box"></span>아카이브존 장소 전경 컷이 없다</li>
+    <li><span class="box"></span>신상 부츠 전신 착샷 → 클로즈업 순으로 있다</li>
+    <li><span class="box"></span>부츠 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다</li>
+    <li><span class="box"></span>릴스 안에 앉아서·앞에서·옆에서·전신 네 구도가 모두 있다</li>
+    <li><span class="box"></span>인플루언서 얼굴이 없다</li>
+    <li><span class="box"></span>매장 입구(간판) 컷과 계산 + 쇼핑백 컷이 있다</li>
+  </ul>
+</section>
+
+<section id="cuts">
+  <h2><span class="n">6</span>부츠 촬영 예시구도</h2>
+  <p class="sub">부츠 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.</p>
+<div class="cutgrp">
+  <h3>앉아서 찍은 컷<span class="cnt">7컷</span></h3>
+  <div class="cuts">
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dcj_3o5yg4z_컷03.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dcj_3o5yg4z_컷03.jpg" alt="바닥에 앉아 손으로 스트랩 디테일 가리킴" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dcj_3o5yg4z/" target="_blank" rel="noopener">https://www.instagram.com/p/Dcj_3o5yg4z/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷12.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷12.jpg" alt="쪼그려 앉아 스웨이드 미들 부츠 주름 강조" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DPlLzWikZ2G_컷07.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DPlLzWikZ2G_컷07.jpg" alt="소파에 다리 꼬고 앉음, 부츠 클로즈업" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DPlLzWikZ2G/" target="_blank" rel="noopener">https://www.instagram.com/p/DPlLzWikZ2G/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DTughGLj13x_컷16.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DTughGLj13x_컷16.jpg" alt="쪼그려 앉은 거울 셀카, 다리 얇아 보이는 효과 자막" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DTughGLj13x/" target="_blank" rel="noopener">https://www.instagram.com/p/DTughGLj13x/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcqaIImph0s_컷20.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcqaIImph0s_컷20.jpg" alt="의자에 다리 꼬고 앉은 거울 셀카" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DcqaIImph0s/" target="_blank" rel="noopener">https://www.instagram.com/p/DcqaIImph0s/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_02.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_02.jpg" alt="다리 꼬고 앉음, 브라운 플랫폼 부츠 측면 클로즈업" loading="lazy"></a><figcaption class="ref">링크 없음</figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_03.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_03.jpg" alt="무릎 모으고 앉음, 브라운·블랙 부츠 나란히" loading="lazy"></a><figcaption class="ref">링크 없음</figcaption></figure>
+  </div>
+</div>
+<div class="cutgrp">
+  <h3>앞에서 찍은 컷<span class="cnt">10컷</span></h3>
+  <div class="cuts">
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷13.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷13.jpg" alt="청바지 넣입 정면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷21.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷21.jpg" alt="베이지 롱부츠 정면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dcj_3o5yg4z_컷06.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dcj_3o5yg4z_컷06.jpg" alt="반바지 + 스트랩 부츠 정면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dcj_3o5yg4z/" target="_blank" rel="noopener">https://www.instagram.com/p/Dcj_3o5yg4z/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DPlLzWikZ2G_컷06.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DPlLzWikZ2G_컷06.jpg" alt="스커트 + 하네스 부츠 사선 정면" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DPlLzWikZ2G/" target="_blank" rel="noopener">https://www.instagram.com/p/DPlLzWikZ2G/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷36.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷36.jpg" alt="한쪽 다리 들어 올린 정면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DdYhqGRNVbD/" target="_blank" rel="noopener">https://www.instagram.com/p/DdYhqGRNVbD/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcfkHO4JN6Q_컷01.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcfkHO4JN6Q_컷01.jpg" alt="야외 벽 앞, 미니스커트 + 슬라우치 부츠 정면 (머리 제외)" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DcfkHO4JN6Q/" target="_blank" rel="noopener">https://www.instagram.com/p/DcfkHO4JN6Q/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷03.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷03.jpg" alt="NEGATIVE THREE 폴딩 레이스업 부츠 정면 클로즈업" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DcraOr5TOd9/" target="_blank" rel="noopener">https://www.instagram.com/p/DcraOr5TOd9/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷07.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷07.jpg" alt="레이스업 부츠, 위에서 내려다본 정면 클로즈업" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷08.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷08.jpg" alt="블랙 원피스 + 레이스업 부츠 정면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷11.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷11.jpg" alt="블랙 원피스 + 슬라우치 부츠 정면, 알부 숨겨주는 자막" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></figcaption></figure>
+  </div>
+</div>
+<div class="cutgrp">
+  <h3>옆에서 찍은 컷<span class="cnt">6컷</span></h3>
+  <div class="cuts">
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷02.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷02.jpg" alt="KHIHO 부츠, 낮은 앵글 측면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷22.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷22.jpg" alt="JILL 플랫폼 롱부츠 측면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_01.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/카톡캡처_01.jpg" alt="레더 스커트 + 브라운 플랫폼 부츠, 측면 하체" loading="lazy"></a><figcaption class="ref">링크 없음</figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷15.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷15.jpg" alt="ATHE ACC 롱부츠 사선 측면" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷11.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷11.jpg" alt="한쪽 다리 들고 부츠 잡은 측면" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DdYhqGRNVbD/" target="_blank" rel="noopener">https://www.instagram.com/p/DdYhqGRNVbD/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷18.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷18.jpg" alt="청바지 롤업 + 부츠 측면 하체" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DdYhqGRNVbD/" target="_blank" rel="noopener">https://www.instagram.com/p/DdYhqGRNVbD/</a></figcaption></figure>
+  </div>
+</div>
+<div class="cutgrp">
+  <h3>전신컷<span class="cnt">4컷</span></h3>
+  <div class="cuts">
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷23.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DQGtkqtE0C3_컷23.jpg" alt="거울 전신 셀카, 정면" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷32.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DdYhqGRNVbD_컷32.jpg" alt="서서 측면 전신, 얼굴 포함" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DdYhqGRNVbD/" target="_blank" rel="noopener">https://www.instagram.com/p/DdYhqGRNVbD/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷02.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷02.jpg" alt="신발 매장 거울 전신 셀카, 얼굴 포함" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DcraOr5TOd9/" target="_blank" rel="noopener">https://www.instagram.com/p/DcraOr5TOd9/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷15.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷15.jpg" alt="거울 전신 셀카" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></figcaption></figure>
+  </div>
+</div>
+<div class="cutgrp">
+  <h3>뒤에서 찍은 컷<span class="cnt">2컷</span></h3>
+  <div class="cuts">
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷06.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/DcraOr5TOd9_컷06.jpg" alt="폴딩 레이스업 부츠 뒷면, 뒤 레이스업 디테일" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/DcraOr5TOd9/" target="_blank" rel="noopener">https://www.instagram.com/p/DcraOr5TOd9/</a></figcaption></figure>
+    <figure><a class="im" href="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷12.jpg" target="_blank"><img src="https://kangnaan.github.io/connecting-3sec-guide/chakhangudu-guide/cuts/Dbs767AhUNX_컷12.jpg" alt="셔링 부츠 뒷면, 뒤 끈 디테일 자막" loading="lazy"></a><figcaption class="ref"><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></figcaption></figure>
+  </div>
+</div>
+<div class="cutgrp">
+  <h3>출처 링크</h3>
+  <div class="tbl"><table><thead><tr><th>ID</th><th>내용</th><th>링크</th></tr></thead><tbody>
+    <tr><td class="k mono">DQGtkqtE0C3</td><td>부츠 4종 착용 비교</td><td><a href="https://www.instagram.com/p/DQGtkqtE0C3/" target="_blank" rel="noopener">https://www.instagram.com/p/DQGtkqtE0C3/</a></td></tr>
+    <tr><td class="k mono">DdYhqGRNVbD</td><td>로맨틱무브 우먼 부츠</td><td><a href="https://www.instagram.com/p/DdYhqGRNVbD/" target="_blank" rel="noopener">https://www.instagram.com/p/DdYhqGRNVbD/</a></td></tr>
+    <tr><td class="k mono">DPlLzWikZ2G</td><td>29CM 직원 부츠</td><td><a href="https://www.instagram.com/p/DPlLzWikZ2G/" target="_blank" rel="noopener">https://www.instagram.com/p/DPlLzWikZ2G/</a></td></tr>
+    <tr><td class="k mono">DTughGLj13x</td><td>EIFFEL CLASSIC</td><td><a href="https://www.instagram.com/p/DTughGLj13x/" target="_blank" rel="noopener">https://www.instagram.com/p/DTughGLj13x/</a></td></tr>
+    <tr><td class="k mono">DcqaIImph0s</td><td>레이스업 부츠</td><td><a href="https://www.instagram.com/p/DcqaIImph0s/" target="_blank" rel="noopener">https://www.instagram.com/p/DcqaIImph0s/</a></td></tr>
+    <tr><td class="k mono">Dcj_3o5yg4z</td><td>Andersson Bell</td><td><a href="https://www.instagram.com/p/Dcj_3o5yg4z/" target="_blank" rel="noopener">https://www.instagram.com/p/Dcj_3o5yg4z/</a></td></tr>
+    <tr><td class="k mono">DcraOr5TOd9</td><td>안 흔한 겨울 신발 추천 (NEGATIVE THREE)</td><td><a href="https://www.instagram.com/p/DcraOr5TOd9/" target="_blank" rel="noopener">https://www.instagram.com/p/DcraOr5TOd9/</a></td></tr>
+    <tr><td class="k mono">DcfkHO4JN6Q</td><td>올 겨울 High Boots 추천</td><td><a href="https://www.instagram.com/p/DcfkHO4JN6Q/" target="_blank" rel="noopener">https://www.instagram.com/p/DcfkHO4JN6Q/</a></td></tr>
+    <tr><td class="k mono">Dbs767AhUNX</td><td>레이스업·셔링 부츠 매장 착샷</td><td><a href="https://www.instagram.com/p/Dbs767AhUNX/" target="_blank" rel="noopener">https://www.instagram.com/p/Dbs767AhUNX/</a></td></tr>
+  </tbody></table></div>
+</div>
+</section>
+
+</div>
+<script type="application/json" id="i18n">{"tw": {"착한구두 릴스 촬영 가이드": "CHAAKAN (착한구두) Reels 拍攝指南", "큐레이션": "策展", "어그": "UGG雪靴", "인플루언서": "網紅", "부츠": "靴子", "키높이": "增高", "착한구두 · 인플루언서 릴스 · FW 오프라인": "CHAAKAN (착한구두) · 網紅 Reels · FW 實體門市", "FW 신상 부츠": "FW 新款靴子", "2026신상 겨울어그": "2026新款冬季UGG雪靴", "인플루언서 · 부츠": "網紅 · 靴子", "인플루언서 · 키높이": "網紅 · 增高", "인플루언서 · 어그": "網紅 · UGG雪靴", "정보성 버전": "資訊型版本", "⚠ 주의사항": "⚠ 注意事項", "부츠는 반드시": "靴子請務必", "부츠 촬영 예시컷": "參考靴子拍攝範例", "을 보고 같은 구도로 촬영해 주세요.": "，以相同構圖拍攝。", "예시컷은": "範例鏡頭在", "이 가이드 맨 아래 5번 항목": "本指南最下方第 5 項", "에 있습니다.": "。", "예시컷 바로 보기 ↓": "直接看範例 ↓", "장면 순서": "場景順序", "장면 1": "場景 1", "후킹": "Hook", "0.0–5.1초": "0.0–5.1秒", "· @z___meme · 부츠 컷 · 기준": "· @z___meme · 靴子鏡頭 · 基準", "\"여러분 진짜 개 야르한 부츠 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 부츠거든요\"": "\"大家～我要跟你們分享一間超辣的靴子寶藏店！這個牌子叫 KHIHO，這雙是我的傳說級本命愛靴欸\"", "0.0–3.0초": "0.0–3.0秒", "· @seoul__log · 인테리어 컷": "· @seoul__log · 裝潢鏡頭", "\"아니 성수동에 신발을 9,900원에 파는 미친 곳 찾았어요\"": "\"不是吧，我在聖水洞找到一間鞋子只賣 9,900韓元的瘋狂店！\"", "3.0–5.7초": "3.0–5.7秒", "· @seoul__log · 매대 컷": "· @seoul__log · 陳列架鏡頭", "\"1층 쇼룸부터 너무 예쁜데 디자인이 다양해서\"": "\"從 1 樓展間就超美，而且款式超多\"", "멘트 1": "台詞 1", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 부츠 나온 거 아세요?\"": "\"你們知道比(Temu / 大創)還便宜的 9,900韓元鞋店出新款靴子了嗎？\"", "멘트 2": "台詞 2", "\"(핀터 / 발렌시아가 등 명품)맛 부츠 9,900원 신발가게 신상 부츠\"": "\"(Pinterest / Balenciaga 等名牌)感的靴子，9,900韓元鞋店新款靴子\"", "필수": "必須", "\"명품\"이라고만 하지 않고": "不要只說\"名牌\"，", "발렌시아가 등 실제 명품 브랜드 이름을 반드시 언급": "務必說出 Balenciaga 等實際名牌品牌名稱", "한다.": "。", "멘트 3": "台詞 3", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 부츠\"": "\"(超顯腿長 / 修飾身形) 9,900韓元鞋店新款靴子\"", "매장 인테리어 내부 컷 + 예쁜 부츠": "店內裝潢鏡頭 + 好看的靴子", "2~3개": "2~3 雙", "+ 매대샷.": "+ 陳列架鏡頭。", "선택": "選擇", "후킹 멘트에": "可以在 Hook 台詞中", "인플루언서 리액션·1인칭 멘트": "加入網紅的反應・第一人稱台詞", "(\"제 애착 부츠\" 등)를 덧붙여도 된다.": "(如\"我的本命愛靴\"等)。", "장면 2": "場景 2", "유행 부츠": "流行靴款", "5.2–7.4초": "5.2–7.4秒", "· @z___meme · 접어 신는 부츠": "· @z___meme · 反摺穿的靴子", "\"진짜 예쁜데 편하기까지 해서 거의 맨날 신는데\"": "\"真的超好看又超好穿，我幾乎天天穿\"", "7.4–9.3초": "7.4–9.3秒", "· @z___meme · 신상 롱부츠": "· @z___meme · 新款長靴", "\"신상들도 너무 예뻐서 바로 구경 왔어요\"": "\"新款也太美了吧，馬上衝來逛\"", "3.7–12.0초": "3.7–12.0秒", "· @hanzzi._s2 · 부츠 착샷 앞·옆·뒤": "· @hanzzi._s2 · 靴子上腳 正面・側面・背面", "\"첫 번째는 폴딩 포인트가 너무 예쁜 부츠예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"第一雙是反摺設計超美的靴子！腿部線條是不是超好看？少見的顏色跟質感根本冬天女孩本人。後面還有綁帶細節，真的太狂了\"", "멘트 예시": "台詞範例", "\"요즘 유행하는 부츠 다 있어요\"": "\"最近流行的靴子這裡全都有\"", "\"예쁜데 발까지 편한 부츠들이 다 있어요\"": "\"好看又好穿的靴子這裡通通有\"", "\"발 편하고 예쁜 부츠 찾고 있었으면 여기 다 있어요\"": "\"在找好穿又好看的靴子的話，這裡全都有\"", "\"예쁜 부츠들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"好看的靴子居然每雙都好穿，挑到眼花撩亂\"", "\"유행하는 스타일 다 있고 신어보면 진짜 편해요\"": "\"流行款式全都有，穿上去真的超舒服\"", "\"티 안 나고 발 편한 키높이 부츠 여기 다 있어요\"": "\"看不出來又好穿的增高靴，這裡全都有\"", "\"비율 좋아 보이는 키높이 부츠 여기 다 있어요\"": "\"超顯比例的增高靴，這裡全都有\"", "\"키높이인데 발도 편하고 예쁜 부츠 다 있어요\"": "\"增高但又好穿又好看的靴子，這裡全都有\"", "부츠 착샷": "靴子上腳鏡頭", "2~3컷, 빠르게": "2~3 個鏡頭，節奏要快", "키높이 비포·애프터 소구": "增高前後對比", "를": "務必放進", "장면 2 또는 장면 5 중 하나에 반드시": "場景 2 或場景 5 其中一處", "넣는다. 신기 전·후 비율 비교 컷 +": "。拍攝穿前・穿後的比例對比鏡頭 +", "자막에 수치를 반드시 표기": "字幕務必標示數字", "한다. 예:": "。例如：", "등. 숫자가 있어야 효과가 명확하게 전달된다.": "等。有數字才能清楚傳達效果。", "@chxxchxx_1 × @hei183.167_official · \"숨겨진 7cm 찾아주는 신발···\" · \"+7cm!\" 자막으로 신기 전·후 전신 비교": "@chxxchxx_1 × @hei183.167_official · \"幫你找回隱藏的 7cm 的鞋子···\" · 用 \"+7cm!\" 字幕做穿前・穿後全身對比", "@neoyse0o × @hei183.167_official · \"티 안 나게 키 커지는 신발···\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"看不出來就長高的鞋子···\" · 用 163cm vs 170cm 字幕對比比例差異", "장면 3": "場景 3", "9,900원 아카이브존": "9,900韓元典藏區", "7.6–11.8초": "7.6–11.8秒", "\"지하로 내려가면 9,900원 존이 있는데 이게 다 9,900원이라 완전 눈 돌아갔어요\"": "\"往地下室走有一區 9,900韓元專區，這邊全部都 9,900韓元，直接看到眼花\"", "멘트": "台詞", "\"9,900원 아카이브존까지\"": "\"還有 9,900韓元典藏區\"", "9,900원 가격표 + 부츠": "9,900韓元價格牌 + 靴子", "이 한 화면에 같이 보이게. 아카이브존 매대 컷.": "要同時出現在同一個畫面。拍典藏區陳列架鏡頭。", "금지": "禁止", "아카이브존 장소(공간) 자체를 찍지 않는다.": "不要拍典藏區的場地(空間)本身。", "가격표와 부츠, 매대만 잡는다.": "只拍價格牌、靴子和陳列架。", "장면 4": "場景 4", "신상 부츠": "新款靴子", "23.2–27.3초": "23.2–27.3秒", "· @z___meme · 앉아서 → 부츠 들고": "· @z___meme · 坐著 → 拿起靴子", "화면 글자: \"쇠맛도 있긔\" → \"부츠 탈부착돼서 숏으로도 신을 수 있음\"": "畫面文字: \"也有酷酷金屬風喔\" → \"靴子可拆卸，也能當短靴穿\"", "4.2–11.4초": "4.2–11.4秒", "· @da__chaerop · 앉아서 부츠 접어 신는 컷": "· @da__chaerop · 坐著把靴子反摺穿的鏡頭", "화면 글자: \"미들 부츠가 돼요!\"": "畫面文字: \"變成中筒靴了!\"", "\"신상으로 나온 부츠가 찐인데\"": "\"新款靴子才是真的神\"", "부츠가 가장 예쁘게 잘 나온 장면 2~3개": "靴子拍得最好看的鏡頭 2~3 個", "장면 5": "場景 5", "부츠 소개 · 3개": "靴子介紹 · 3 雙", "27.4–29.2초": "27.4–29.2秒", "· @z___meme · 거울 전신 착샷 · 기준": "· @z___meme · 鏡子全身穿搭照 · 基準", "\"힙하죠? 저 힙하죠? 네 감사합니다\"": "\"很潮吧？我很潮吧？好的謝謝大家\"", "5.5–11.5초": "5.5–11.5秒", "· @banjuiya · 야외 전신 착샷": "· @banjuiya · 戶外全身穿搭", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 부츠 클로즈업 → 전신 순.": "無台詞 · 音樂 + 畫面文字。依序在牆前拍全身 → 靴子特寫 → 全身。", "16.3–19.3초": "16.3–19.3秒", "· @z___meme · 슬라우치 부츠 착샷": "· @z___meme · 堆堆靴上腳", "\"아 근데 사실대로 말하자면 사실 제 원픽은 이거였는데\"": "\"啊不過老實說，其實我的本命是這雙\"", "아래": "請依照下方", "부츠 정보": "靴子資訊", "의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.": "的說明重點，每雙講 1~2 點。共 3 雙。", "키높이 소구점 · 부츠마다 1~2개 골라 멘트": "增高賣點 · 每雙挑 1~2 點講", "비율이 달라진다": "比例整個不一樣", "굽이 숨겨져 있어 티 안 나고 자연스럽다": "鞋跟藏在裡面，看不出來又自然", "쿠션이 푹신해서 발이 편하다": "鞋墊軟綿綿，腳超舒服", "기본 구성 · 3개": "基本組合 · 3 雙", "페탈 커스텀 멀티웨이 롱부츠": "페탈 客製多穿法長靴", "75,900원": "75,900韓元", "블래티 슬라우치 부츠": "블래티 堆堆靴", "브라운 · 기장 숏/롱 택1": "棕色 · 長度短筒/長筒擇一", "키높이 택1": "增高款擇一", "놀킨 미들부츠 69,900원 또는 카민스 롱부츠 79,900원": "놀킨 中筒靴 69,900韓元 或 카민스 長靴 79,900韓元", "키작녀 버전 · 3개": "小隻女版本 · 3 雙", "놀킨 키높이 바이커 투웨이 미들부츠": "놀킨 增高機車風兩穿中筒靴", "69,900원": "69,900韓元", "카민스 키높이 비율 보정 롱부츠": "카민스 增高比例修飾長靴", "79,900원": "79,900韓元", "종아리 커버 택1": "包覆小腿款擇一", "페탈 롱부츠 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "페탈 長靴 75,900韓元 或 블래티 堆堆靴 棕色(長度擇一)", "어그 구성 · 3개": "UGG雪靴組合 · 3 雙", "디케인": "디케인", "풀문": "풀문", "모렌트": "모렌트", "3개": "3 雙", ". 전신컷은 거울 착샷 아니어도 됨.": "。全身鏡頭不一定要是鏡子穿搭照。", "1개당 2~3컷": "每雙 2~3 個鏡頭", "앉아서 · 앞에서 · 옆에서 · 전신": "坐著 · 正面 · 側面 · 全身", "구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는": "構圖要混搭拍攝 (同一雙不要只重複同一種構圖)。構圖範例請見", "5. 부츠 촬영 예시구도": "5. 靴子拍攝範例構圖", "릴스 한 편 안에": "一支 Reels 裡", "앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두": "坐著 · 正面 · 側面 · 全身四種構圖都", "들어가야 한다.": "必須要有。", "겨울 코디와 조합": "搭配冬季穿搭", "해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등).": "來穿 (褲子塞進靴子裡、搭配大衣等)。", "착장 2~3개 준비": "準備 2~3 套穿搭", ", 스커트·바지 연출 다양하게.": "，裙裝・褲裝多樣搭配。", "참고": "參考", "종아리 커버 제품과 키높이 제품에서 섞어 고르면 소구점이 겹치지 않는다.": "從包覆小腿款和增高款中混搭挑選，賣點就不會重複。", "키높이 제품 2개 + 종아리 커버 1개 조합이면 체형 보정 소구점이 집중된다.": "選增高款 2 雙 + 包覆小腿款 1 雙的組合，修飾身形的賣點會更集中。", "장면 2에서 키높이 비포·애프터 소구를 안 했다면 이 장면에서 반드시 넣는다. 신기 전·후 전신 비교 컷 +": "如果場景 2 沒有做增高前後對比，這個場景就必須放入。穿前・穿後全身對比鏡頭 +", "자막에 수치 표기 필수": "字幕必須標示數字", "(예:": "(例:", "). (장면 2 ↔ 장면 5 중 하나에 반드시 포함)": ")。(場景 2 ↔ 場景 5 其中之一必須包含)", "@neoyse0o × @hei183.167_official · \"비율의 중요성을 다시 한 번 느끼다\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"再次感受到比例的重要性\" · 用 163cm vs 170cm 字幕對比比例差異", "@neoyse0o × @hei183.167_official · \"깔창이 이~~만큼인데 다 숨겨져 있어서\" · 두꺼운 키높이 깔창 클로즈업으로 숨겨진 굽 소구": "@neoyse0o × @hei183.167_official · \"鞋墊有這~~麼厚，但全部都藏起來了\" · 用厚增高鞋墊特寫強調隱藏鞋跟", "장면 6": "場景 6", "마무리 · CTA": "收尾 · CTA", "15.0–17.3초": "15.0–17.3秒", "· @seoul__log · 계산 + 쇼핑백": "· @seoul__log · 結帳 + 購物袋", "\"친구한테 공유하고 한번 가보세요\"": "\"分享給朋友，一起去逛逛吧\"", "3.4–5.0초": "3.4–5.0秒", "· @hey_jihye__ · 매장 입구, 간판": "· @hey_jihye__ · 門市入口、招牌", "멘트 · 자유": "台詞 · 自由", "매장 방문을 유도하는 말이면 자유. 예: \"다른 신상도 많으니 꼭 들러보세요\"": "只要是引導大家來店的話都可以自由發揮。例: \"還有很多其他新款，一定要來逛逛\"", "매장 입구 컷 (간판이 보이게) + 계산 + 쇼핑백 들고 나가는 컷 등.": "門市入口鏡頭 (要拍到招牌) + 結帳 + 提著購物袋走出去的鏡頭等。", "@친구 태그 등 방문 유도는 자유.": "@標記朋友等引導來店的方式可自由發揮。", "썸네일 및 초반 3초 장면 예시": "封面及前 3 秒畫面範例", "아래 3가지 유형 중 하나로 잡는다.": "從下面 3 種類型中選一種。", "문구 예시 1": "文案範例 1", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상부츠": "(3層樓規模) 9,900韓元鞋界的(大創 / Temu)新款靴子", "문구 예시 2": "文案範例 2", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상부츠": "比(大創 / Temu)還便宜的 9,900韓元(3層樓規模)鞋店新款靴子", "문구 예시 3": "文案範例 3", "부츠 1개 가격에 10개 · 3층규모 9,900원 신발가게": "1 雙靴子的價格買 10 雙 · 3層樓規模 9,900韓元鞋店", "후킹 소구점 · 자막 키워드": "Hook 賣點 · 字幕關鍵字", "— 계정 무드와 소구점에 맞게 2~3개 조합": "— 依帳號風格和賣點組合 2~3 個", "매장소구": "門市賣點", "3층규모": "3層樓規模", "가격소구": "價格賣點", "9,900원 · 1만원이하 · 테무/다이소보다 저렴한 · 1개 가격으로 10개 구매 가능한": "9,900韓元 · 1萬韓元以下 · 比 Temu/大創還便宜 · 1 雙的價格可以買 10 雙", "체형교정": "修飾身形", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 부츠추천": "明星比例(顯比例) · 包覆小腿(遮蘿蔔腿) · 顯腿長 · 下半身肉肉推薦靴款", "계절소구": "季節賣點", "겨울코디 부츠추천 · 겨울(맛) 신상 부츠 · 종아리커버 부츠 · FW신상": "冬季穿搭推薦靴款 · 冬天(感)新款靴子 · 包覆小腿靴 · FW新款", "무드소구": "氛圍賣點", "핀터레스트맛 · 명품(직접언급)맛": "Pinterest感 · 名牌(直接說出品牌名)感", "키작녀소구": "小隻女賣點", "1. 부츠 착용샷 (거울샷 포함) · 부츠가 예쁘게 잘 나온 사진": "1. 靴子上腳照 (含鏡子照) · 靴子拍得好看的照片", "29.9만": "29.9萬", "거울샷": "鏡子照", "2. 예쁜 부츠 2~3개 모아둔 컷": "2. 集合 2~3 雙好看靴子的鏡頭", "62.4만": "62.4萬", "119.4만": "119.4萬", "3. 신상 부츠가 진열된 매대 컷": "3. 新款靴子陳列架鏡頭", "53.1만": "53.1萬", "0.0–5.7초": "0.0–5.7秒", "· @seoul__log · 인테리어 컷 + 매대 컷": "· @seoul__log · 裝潢鏡頭 + 陳列架鏡頭", "· \"명품관에서 본 것 같은 디자인 만원대\" (0~5초)": "· \"像在名牌專櫃看到的設計，只要一萬多\" (0~5秒)", "· @banjuiya · 대사 없음 · 음악 + 화면 글자": "· @banjuiya · 無台詞 · 音樂 + 畫面文字", "벽 앞 전신 → 부츠 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "依序牆前全身 → 靴子特寫 → 全身。資訊型版本的基準調性", "구도만 참고. 멘트는 정보 톤으로 바꾼다": "只參考構圖。台詞改成資訊型語氣", "· @hanzzi._s2 · 앞·옆·뒤 착샷": "· @hanzzi._s2 · 正面・側面・背面上腳", "\"성수에 안가면\" · 신발 들고있는 장면 → \"생긴 거 아세요?\"까지": "\"沒去聖水的話\" · 拿著鞋子的畫面 → 一直到 \"你知道開了一間嗎？\"", "장면필수": "必須畫面", "① 부츠가 예쁘게 잘 나온 장면": "① 靴子拍得好看的畫面", "— 착용샷 · 들고있는샷 · 매대샷 등": "— 上腳照 · 拿在手上的照片 · 陳列架照等", "② 신상 부츠가 깔려있는 매대샷": "② 擺滿新款靴子的陳列架鏡頭", "③ 내부 인테리어": "③ 店內裝潢", "— 매장이 크고 예쁘게 잘 나온 영상": "— 把門市拍得又大又美的影片", "자막필수": "必須字幕", "① 가격 9,900원 소구": "① 價格 9,900韓元賣點", "예시 1": "範例 1", "9,900원 신발가게 신상 부츠 나왔어요": "9,900韓元鞋店新款靴子上市了", "예시 2": "範例 2", "부츠 9,900원부터 구매 가능": "靴子 9,900韓元起就能買", "예시 3": "範例 3", "부츠 1개 가격에 10개 구매 가능": "1 雙靴子的價格可以買 10 雙", "인테리어 소구": "裝潢賣點", "— 백화점 같은 인테리어에 3층 규모": "— 百貨公司般的裝潢，3層樓規模", "9,900원 증명 · 아카이브존": "9,900韓元證明 · 典藏區", "\"지하로 내려가면 9,900원 존이 있는데\"": "\"往地下室走有一區 9,900韓元專區\"", "멘트·자막": "台詞・字幕", "9,900원 아카이브존 부츠가 전부 9,900원": "9,900韓元典藏區 靴子全部 9,900韓元", "(신상 부츠 저렴하고 예쁘다)": "(新款靴子又便宜又好看)", "신상 부츠 착용샷 빠르게 2~3개": "新款靴子上腳照快速 2~3 個", "부츠 촬영 예시구도": "靴子拍攝範例構圖", "참고.": "可作參考。", "레퍼런스 · 디케인 롱어그": "參考 · 디케인 長筒雪靴", "레퍼런스 · 풀문 키높이 어그": "參考 · 풀문 增高雪靴", "레퍼런스 · 모렌트 뮬어그": "參考 · 모렌트 穆勒雪靴", ". 얼굴 없이 하체 위주, 전신컷은 얼굴을 폰으로 가리거나 프레임 밖.": "。不露臉、以下半身為主，全身鏡頭請用手機遮住臉或讓臉在畫面外。", "장면 7": "場景 7", "마무리 · 매장 정보": "收尾 · 門市資訊", "장면": "場景", "부츠 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱부츠, 블래티 슬라우치 부츠 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 부츠 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": "介紹 3 雙靴子，基本組合為 페탈 客製多穿法長靴、블래티 堆堆靴 棕色(長度擇一) + 增高款選 1 雙。個子嬌小的網紅改成增高款 2 雙 + 페탈/블래티 擇一。用台詞說出靴子介紹，並搭配冬季穿搭 (褲子塞進靴子穿等)。", "종아리 커버 제품 · 장면": "包覆小腿款 · 場景", "부츠 소개": "靴子介紹", "1 · 페탈 커스텀 멀티웨이 롱부츠 ·": "1 · 페탈 客製多穿法長靴 ·", "접어 신는 부츠": "反摺穿的靴子", "종아리 커버": "包覆小腿", "요즘 유행하는 접어 신는 부츠 (2가지 코디 가능)": "最近流行的反摺穿靴子 (可做 2 種穿搭)", "종아리 커버 가능 (체형 보정)": "可包覆小腿 (修飾身形)", "2 · 블래티 슬라우치 부츠": "2 · 블래티 堆堆靴", "통이 넓어 다리가 얇아 보임": "靴筒寬，腿看起來更細", "기장 · 숏, 롱 2개 버전": "長度 · 短筒、長筒 2 種版本", "재질 · 스웨이드, 레더 2개 버전": "材質 · 麂皮、皮革 2 種版本", "키높이 라인 · 7.5cm UP · 장면": "增高系列 · 7.5cm UP · 場景", "1 · 놀킨 키높이 바이커 투웨이 미들부츠 ·": "1 · 놀킨 增高機車風兩穿中筒靴 ·", "7.5cm 키높이": "7.5cm 增高", "다리 길어 보임, 비율 좋아 보임 (키 작은 분, 체형 보정)": "顯腿長、顯比例 (適合個子嬌小、想修飾身形的人)", "7.5cm 키높이 굽": "7.5cm 增高鞋跟", "편한 착화감": "穿起來舒適", "버클 포인트": "扣環設計亮點", "2 · 카민스 키높이 비율 보정 롱부츠 ·": "2 · 카민스 增高比例修飾長靴 ·", "장면 6 어그 소개 3개. 각 제품 설명 포인트를 1~2개 멘트로 말하고, 겨울 코디와 조합한다.": "場景 6 介紹 3 雙雪靴。每款挑 1~2 個說明重點用台詞講出來，並搭配冬季穿搭。", "어그 라인 · 장면 6 제품 소개": "UGG雪靴系列 · 場景 6 產品介紹", "1 · 디케인 롱어그": "1 · 디케인 長筒雪靴", "롱어그 유행이 돌아왔다": "長筒雪靴又流行回來了", "코디매칭": "穿搭搭配", "트레이닝에 신어도 꾸안꾸 힙함": "配運動服穿也很隨性有型", "바지에 넣어 입을 수 있음": "可以把褲子塞進去穿", "반바지나 치마 코트에 잘 어울림": "很適合搭短褲、裙子或大衣", "접어 신을 수 있어서 1개로 숏·미디움·롱 다양한 스타일 연출 가능": "可以反摺穿，1 雙就能穿出短筒・中筒・長筒多種風格", "한겨울에 정말 따듯함": "在寒冬裡真的超保暖", "체형보정효과)": "修飾身形效果)", "종아리 싹 가려져서 말라보이고 다리 길어보임": "把小腿整個包住，顯瘦又顯腿長", "레퍼런스 ↗": "參考 ↗", "2 · 풀문 키높이 어그": "2 · 풀문 增高雪靴", "어그의 기본(정석)": "雪靴的經典基本款", "키높이 7cm 통굽 (굽이 안쪽에 숨겨져 있어 티 안 남)": "增高 7cm 厚底 (鞋跟藏在內側，看不出來)", "티 안 나게 비율 좋아보임, 다리 길어보임, 다리 예뻐보임": "不著痕跡顯比例、顯腿長、讓腿更好看", "안쪽 전체가 퍼안감": "內裡全是毛絨", "색상 4가지": "4 種顏色", "어디에 신어도 잘 어울림": "怎麼搭都好看", "3 · 모렌트 뮬어그": "3 · 모렌트 穆勒雪靴", "강민경 스타일 · 버켄스탁 저렴이": "姜敏京風格 · Birkenstock 平價版", "겨울에 신고 벗기 편함": "冬天穿脫超方便", "안쪽 전체 털안감이라 따듯함": "內裡全是毛毛，很保暖", "통굽 6.5cm인데 가볍고 착화감 편함": "厚底 6.5cm 但很輕，穿起來很舒服", "키 작녀들 키 보완, 비율 좋아보임, 다리 길어보임": "幫小隻女補身高、顯比例、顯腿長", "뒤에 스트랩 사이즈 조절 가능해서 안정감 있는 착화감": "後面的帶子可調整大小，穿起來很穩", "어디에 매치해도 귀여움": "怎麼搭都很可愛", "금지 모아보기": "禁止事項總整理", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 부츠, 매대만 찍는다": "拍典藏區場地(空間)本身 · 只拍價格牌 + 靴子、陳列架", "납품 전 체크리스트": "交件前檢查清單", "후킹에 \"9,900원\"과 \"신상 부츠\"가 멘트로 들린다": "Hook 的台詞中聽得到 \"9,900韓元\" 和 \"新款靴子\"", "인테리어 내부 컷 + 부츠 2~3개 + 매대샷이 있다": "有店內裝潢鏡頭 + 靴子 2~3 雙 + 陳列架鏡頭", "부츠 착샷 2~3컷이 있다": "有 2~3 個靴子上腳鏡頭", "9,900원 가격표와 부츠가 한 화면에 잡힌 컷이 있다": "有 9,900韓元價格牌和靴子出現在同一畫面的鏡頭", "아카이브존 장소 전경 컷이 없다": "沒有典藏區場地全景鏡頭", "신상 부츠가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "有 2~3 個新款靴子拍得最好看的畫面", "부츠 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "3 雙靴子各 2~3 個鏡頭，構圖混搭，並搭配裙裝・褲裝 2~3 套穿搭", "릴스 안에 앉아서·앞에서·옆에서·전신 네 구도가 모두 있다": "Reels 中坐著・正面・側面・全身四種構圖都有", "매장 입구(간판) 컷과 계산 + 쇼핑백 컷이 있다": "有門市入口(招牌)鏡頭和結帳 + 購物袋鏡頭", "후킹 자막에 \"9,900원\"과 \"신상 부츠\"가 크게 보인다": "Hook 字幕中 \"9,900韓元\" 和 \"新款靴子\" 字很大很明顯", "간판/외관 → 내부 와이드 → 부츠 매대 3컷이 있다": "有招牌/外觀 → 店內廣角 → 靴子陳列架 3 個鏡頭", "부츠 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "有 2~3 個不露臉、下半身構圖的靴子上腳鏡頭", "층별 매대 컷이 있다": "有各樓層陳列架鏡頭", "신상 부츠 전신 착샷 → 클로즈업 순으로 있다": "有新款靴子全身上腳 → 特寫的順序", "인플루언서 얼굴이 없다": "沒有網紅的臉", "부츠 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "靴子上腳鏡頭請混搭下面的構圖拍攝。點照片可以放大看。", "앉아서 찍은 컷": "坐著拍的鏡頭", "7컷": "7 個鏡頭", "링크 없음": "無連結", "앞에서 찍은 컷": "從正面拍的鏡頭", "10컷": "10 個鏡頭", "옆에서 찍은 컷": "從側面拍的鏡頭", "6컷": "6 個鏡頭", "전신컷": "全身鏡頭", "4컷": "4 個鏡頭", "뒤에서 찍은 컷": "從背面拍的鏡頭", "2컷": "2 個鏡頭", "출처 링크": "來源連結", "내용": "內容", "링크": "連結", "부츠 4종 착용 비교": "4 款靴子上腳比較", "로맨틱무브 우먼 부츠": "ROMANTIC MOVE 女款靴子", "29CM 직원 부츠": "29CM 員工靴子", "레이스업 부츠": "綁帶靴", "안 흔한 겨울 신발 추천 (NEGATIVE THREE)": "少見的冬季鞋款推薦 (NEGATIVE THREE)", "올 겨울 High Boots 추천": "今年冬天 High Boots 推薦", "레이스업·셔링 부츠 매장 착샷": "綁帶・抓皺靴 門市上腳照", "+7cm 비포·애프터 비교 컷": "+7cm 前後對比鏡頭", "163cm→170cm 비율 비교 컷": "163cm→170cm 比例對比鏡頭", "깔창이 이~~만큼인데 다 숨겨져 있어서": "鞋墊有這~~麼厚，但全部都藏起來了", "khiho 애착부츠 착용샷 · 29.9만": "khiho 本命愛靴上腳照 · 29.9萬", "안 흔한 겨울 신발 거울샷": "少見的冬季鞋款鏡子照", "착한구두 매장 거울샷": "CHAAKAN (착한구두) 門市鏡子照", "9900원 신발계의 다이소 · 62.4만": "9900韓元鞋界的大創 · 62.4萬", "공주님들 지금 당장 모여 · 119.4만": "公主們現在馬上集合 · 119.4萬", "직장인 겨울 부츠 · 53.1만": "上班族冬季靴子 · 53.1萬", "1 · 페탈 커스텀 멀티웨이 롱부츠": "1 · 페탈 客製多穿法長靴", "1 · 놀킨 키높이 바이커 투웨이 미들부츠": "1 · 놀킨 增高機車風兩穿中筒靴", "2 · 카민스 키높이 비율 보정 롱부츠": "2 · 카민스 增高比例修飾長靴", "1 · 디케인 폴딩 무스탕 롱부츠": "1 · 디케인 反摺羊毛長靴", "2 · 풀문 키높이 퍼안감 방한 부츠": "2 · 풀문 增高毛絨內裡保暖靴", "3 · 모렌트 퍼안감 플랫폼 클로그 뮬": "3 · 모렌트 毛絨內裡厚底包頭穆勒鞋", "바닥에 앉아 손으로 스트랩 디테일 가리킴": "坐在地上用手指著帶子細節", "쪼그려 앉아 스웨이드 미들 부츠 주름 강조": "蹲著強調麂皮中筒靴的皺褶", "소파에 다리 꼬고 앉음, 부츠 클로즈업": "坐在沙發上翹腳，靴子特寫", "쪼그려 앉은 거울 셀카, 다리 얇아 보이는 효과 자막": "蹲著拍鏡子自拍，字幕強調顯腿細效果", "의자에 다리 꼬고 앉은 거울 셀카": "坐在椅子上翹腳拍鏡子自拍", "다리 꼬고 앉음, 브라운 플랫폼 부츠 측면 클로즈업": "翹腳坐著，棕色厚底靴側面特寫", "무릎 모으고 앉음, 브라운·블랙 부츠 나란히": "膝蓋併攏坐著，棕色・黑色靴子並排", "청바지 넣입 정면 하체": "牛仔褲塞進靴子 正面下半身", "베이지 롱부츠 정면 하체": "米色長靴 正面下半身", "반바지 + 스트랩 부츠 정면 하체": "短褲 + 帶子靴 正面下半身", "스커트 + 하네스 부츠 사선 정면": "裙子 + 馬具帶靴 斜前方", "한쪽 다리 들어 올린 정면 하체": "抬起一隻腳的正面下半身", "야외 벽 앞, 미니스커트 + 슬라우치 부츠 정면 (머리 제외)": "戶外牆前，迷你裙 + 堆堆靴 正面 (不含頭部)", "NEGATIVE THREE 폴딩 레이스업 부츠 정면 클로즈업": "NEGATIVE THREE 反摺綁帶靴 正面特寫", "레이스업 부츠, 위에서 내려다본 정면 클로즈업": "綁帶靴，由上往下拍的正面特寫", "블랙 원피스 + 레이스업 부츠 정면 하체": "黑色洋裝 + 綁帶靴 正面下半身", "블랙 원피스 + 슬라우치 부츠 정면, 알부 숨겨주는 자막": "黑色洋裝 + 堆堆靴 正面，字幕強調遮蘿蔔腿", "KHIHO 부츠, 낮은 앵글 측면 하체": "KHIHO 靴子，低角度側面下半身", "JILL 플랫폼 롱부츠 측면 하체": "JILL 厚底長靴 側面下半身", "레더 스커트 + 브라운 플랫폼 부츠, 측면 하체": "皮裙 + 棕色厚底靴，側面下半身", "ATHE ACC 롱부츠 사선 측면": "ATHE ACC 長靴 斜側面", "한쪽 다리 들고 부츠 잡은 측면": "抬起一隻腳抓著靴子的側面", "청바지 롤업 + 부츠 측면 하체": "牛仔褲反摺 + 靴子 側面下半身", "거울 전신 셀카, 정면": "鏡子全身自拍，正面", "서서 측면 전신, 얼굴 포함": "站著的側面全身，含臉", "신발 매장 거울 전신 셀카, 얼굴 포함": "鞋店鏡子全身自拍，含臉", "거울 전신 셀카": "鏡子全身自拍", "폴딩 레이스업 부츠 뒷면, 뒤 레이스업 디테일": "反摺綁帶靴背面，後方綁帶細節", "셔링 부츠 뒷면, 뒤 끈 디테일 자막": "抓皺靴背面，字幕介紹後方綁帶細節", "FW 신상 어그": "FW 新款UGG雪靴", "어그는 반드시": "雪靴請務必", "어그 촬영 예시컷": "參考雪靴拍攝範例", "· @z___meme · 어그 컷 · 기준": "· @z___meme · 雪靴鏡頭 · 基準", "\"여러분 진짜 개 야르한 어그 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 어그거든요\"": "\"大家～我要跟你們分享一間超辣的雪靴寶藏店！這個牌子叫 KHIHO，這雙是我的傳說級本命愛靴欸\"", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 어그 나온 거 아세요?\"": "\"你們知道比(Temu / 大創)還便宜的 9,900韓元鞋店出新款雪靴了嗎？\"", "\"(핀터 / 발렌시아가 등 명품)맛 어그 9,900원 신발가게 신상 어그\"": "\"(Pinterest / Balenciaga 等名牌)感的雪靴，9,900韓元鞋店新款雪靴\"", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 어그\"": "\"(超顯腿長 / 修飾身形) 9,900韓元鞋店新款雪靴\"", "매장 인테리어 내부 컷 + 예쁜 어그": "店內裝潢鏡頭 + 好看的雪靴", "(\"제 애착 어그\" 등)를 덧붙여도 된다.": "(如\"我的本命愛靴\"等)。", "유행 어그": "流行雪靴", "· @z___meme · 접어 신는 어그": "· @z___meme · 反摺穿的雪靴", "· @z___meme · 신상 롱어그": "· @z___meme · 新款長筒雪靴", "· @hanzzi._s2 · 어그 착샷 앞·옆·뒤": "· @hanzzi._s2 · 雪靴上腳 正面・側面・背面", "\"첫 번째는 폴딩 포인트가 너무 예쁜 어그예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"第一雙是反摺設計超美的雪靴！腿部線條是不是超好看？少見的顏色跟質感根本冬天女孩本人。後面還有綁帶細節，真的太狂了\"", "\"요즘 유행하는 어그 다 있어요\"": "\"最近流行的雪靴這裡全都有\"", "\"예쁜데 발까지 편한 어그들이 다 있어요\"": "\"好看又好穿的雪靴這裡通通有\"", "\"발 편하고 예쁜 어그 찾고 있었으면 여기 다 있어요\"": "\"在找好穿又好看的雪靴的話，這裡全都有\"", "\"예쁜 어그들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"好看的雪靴居然每雙都好穿，挑到眼花撩亂\"", "\"티 안 나고 발 편한 키높이 어그 여기 다 있어요\"": "\"看不出來又好穿的增高雪靴，這裡全都有\"", "\"비율 좋아 보이는 키높이 어그 여기 다 있어요\"": "\"超顯比例的增高雪靴，這裡全都有\"", "\"키높이인데 발도 편하고 예쁜 어그 다 있어요\"": "\"增高但又好穿又好看的雪靴，這裡全都有\"", "어그 착샷": "雪靴上腳鏡頭", "9,900원 가격표 + 어그": "9,900韓元價格牌 + 雪靴", "가격표와 어그, 매대만 잡는다.": "只拍價格牌、雪靴和陳列架。", "신상 어그": "新款雪靴", "· @z___meme · 앉아서 → 어그 들고": "· @z___meme · 坐著 → 拿起雪靴", "화면 글자: \"쇠맛도 있긔\" → \"어그 탈부착돼서 숏으로도 신을 수 있음\"": "畫面文字: \"也有酷酷金屬風喔\" → \"雪靴可拆卸，也能當短靴穿\"", "· @da__chaerop · 앉아서 어그 접어 신는 컷": "· @da__chaerop · 坐著把雪靴反摺穿的鏡頭", "화면 글자: \"미들 어그가 돼요!\"": "畫面文字: \"變成中筒雪靴了!\"", "\"신상으로 나온 어그가 찐인데\"": "\"新款雪靴才是真的神\"", "어그가 가장 예쁘게 잘 나온 장면 2~3개": "雪靴拍得最好看的鏡頭 2~3 個", "어그 소개 · 3개": "雪靴介紹 · 3 雙", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 어그 클로즈업 → 전신 순.": "無台詞 · 音樂 + 畫面文字。依序在牆前拍全身 → 雪靴特寫 → 全身。", "· @z___meme · 슬라우치 어그 착샷": "· @z___meme · 堆堆雪靴上腳", "어그 정보": "雪靴資訊", "의 설명 포인트를 어그마다 1~2개 말한다. 어그 3개.": "的說明重點，每雙講 1~2 點。共 3 雙。", "키높이 소구점 · 어그마다 1~2개 골라 멘트": "增高賣點 · 每雙雪靴挑 1~2 點講", "페탈 커스텀 멀티웨이 롱어그": "페탈 客製多穿法長筒雪靴", "블래티 슬라우치 어그": "블래티 堆堆雪靴", "놀킨 미들어그 69,900원 또는 카민스 롱어그 79,900원": "놀킨 中筒雪靴 69,900韓元 或 카민스 長筒雪靴 79,900韓元", "놀킨 키높이 바이커 투웨이 미들어그": "놀킨 增高機車風兩穿中筒雪靴", "카민스 키높이 비율 보정 롱어그": "카민스 增高比例修飾長筒雪靴", "페탈 롱어그 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "페탈 長筒雪靴 75,900韓元 或 블래티 堆堆雪靴 棕色(長度擇一)", "구도를 섞어서 찍는다 (한 어그에 같은 구도만 반복하지 않는다). 구도 예시는": "構圖要混搭拍攝 (同一雙雪靴不要只重複同一種構圖)。構圖範例請見", "5. 어그 촬영 예시구도": "5. 雪靴拍攝範例構圖", "해서 신는다 (바지를 어그 안에 넣어 신기, 코트와 함께 등).": "來穿 (褲子塞進雪靴裡、搭配大衣等)。", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상어그": "(3層樓規模) 9,900韓元鞋界的(大創 / Temu)新款雪靴", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상어그": "比(大創 / Temu)還便宜的 9,900韓元(3層樓規模)鞋店新款雪靴", "어그 1개 가격에 10개 · 3층규모 9,900원 신발가게": "1 雙雪靴的價格買 10 雙 · 3層樓規模 9,900韓元鞋店", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 어그추천": "明星比例(顯比例) · 包覆小腿(遮蘿蔔腿) · 顯腿長 · 下半身肉肉推薦雪靴", "겨울코디 어그추천 · 겨울(맛) 신상 어그 · 종아리커버 어그 · 겨울신상": "冬季穿搭推薦雪靴 · 冬天(感)新款雪靴 · 包覆小腿雪靴 · 冬季新款", "1. 어그 착용샷 (거울샷 포함) · 어그가 예쁘게 잘 나온 사진": "1. 雪靴上腳照 (含鏡子照) · 雪靴拍得好看的照片", "2. 예쁜 어그 2~3개 모아둔 컷": "2. 集合 2~3 雙好看雪靴的鏡頭", "3. 신상 어그가 진열된 매대 컷": "3. 新款雪靴陳列架鏡頭", "벽 앞 전신 → 어그 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "依序牆前全身 → 雪靴特寫 → 全身。資訊型版本的基準調性", "① 어그가 예쁘게 잘 나온 장면": "① 雪靴拍得好看的畫面", "② 신상 어그가 깔려있는 매대샷": "② 擺滿新款雪靴的陳列架鏡頭", "9,900원 신발가게 신상 어그 나왔어요": "9,900韓元鞋店新款雪靴上市了", "어그 9,900원부터 구매 가능": "雪靴 9,900韓元起就能買", "어그 1개 가격에 10개 구매 가능": "1 雙雪靴的價格可以買 10 雙", "9,900원 아카이브존 어그가 전부 9,900원": "9,900韓元典藏區 雪靴全部 9,900韓元", "(신상 어그 저렴하고 예쁘다)": "(新款雪靴又便宜又好看)", "신상 어그 착용샷 빠르게 2~3개": "新款雪靴上腳照快速 2~3 個", "어그 촬영 예시구도": "雪靴拍攝範例構圖", "어그 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱어그, 블래티 슬라우치 어그 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 어그 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": "介紹 3 雙雪靴，基本組合為 페탈 客製多穿法長筒雪靴、블래티 堆堆雪靴 棕色(長度擇一) + 增高款選 1 雙。個子嬌小的網紅改成增高款 2 雙 + 페탈/블래티 擇一。用台詞說出雪靴介紹，並搭配冬季穿搭 (褲子塞進雪靴穿等)。", "어그 소개": "雪靴介紹", "1 · 페탈 커스텀 멀티웨이 롱어그 ·": "1 · 페탈 客製多穿法長筒雪靴 ·", "접어 신는 어그": "反摺穿的雪靴", "요즘 유행하는 접어 신는 어그 (2가지 코디 가능)": "最近流行的反摺穿雪靴 (可做 2 種穿搭)", "2 · 블래티 슬라우치 어그": "2 · 블래티 堆堆雪靴", "1 · 놀킨 키높이 바이커 투웨이 미들어그 ·": "1 · 놀킨 增高機車風兩穿中筒雪靴 ·", "2 · 카민스 키높이 비율 보정 롱어그 ·": "2 · 카민스 增高比例修飾長筒雪靴 ·", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 어그, 매대만 찍는다": "拍典藏區場地(空間)本身 · 只拍價格牌 + 雪靴、陳列架", "후킹에 \"9,900원\"과 \"신상 어그\"가 멘트로 들린다": "Hook 的台詞中聽得到 \"9,900韓元\" 和 \"新款雪靴\"", "인테리어 내부 컷 + 어그 2~3개 + 매대샷이 있다": "有店內裝潢鏡頭 + 雪靴 2~3 雙 + 陳列架鏡頭", "어그 착샷 2~3컷이 있다": "有 2~3 個雪靴上腳鏡頭", "9,900원 가격표와 어그가 한 화면에 잡힌 컷이 있다": "有 9,900韓元價格牌和雪靴出現在同一畫面的鏡頭", "신상 어그가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "有 2~3 個新款雪靴拍得最好看的畫面", "어그 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "3 雙雪靴各 2~3 個鏡頭，構圖混搭，並搭配裙裝・褲裝 2~3 套穿搭", "후킹 자막에 \"9,900원\"과 \"신상 어그\"가 크게 보인다": "Hook 字幕中 \"9,900韓元\" 和 \"新款雪靴\" 字很大很明顯", "간판/외관 → 내부 와이드 → 어그 매대 3컷이 있다": "有招牌/外觀 → 店內廣角 → 雪靴陳列架 3 個鏡頭", "어그 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "有 2~3 個不露臉、下半身構圖的雪靴上腳鏡頭", "신상 어그 전신 착샷 → 클로즈업 순으로 있다": "有新款雪靴全身上腳 → 特寫的順序", "어그 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "雪靴上腳鏡頭請混搭下面的構圖拍攝。點照片可以放大看。", "어그 4종 착용 비교": "4 款雪靴上腳比較", "로맨틱무브 우먼 어그": "ROMANTIC MOVE 女款雪靴", "29CM 직원 어그": "29CM 員工雪靴", "레이스업 어그": "綁帶雪靴", "레이스업·셔링 어그 매장 착샷": "綁帶・抓皺雪靴 門市上腳照", "khiho 애착어그 착용샷 · 29.9만": "khiho 本命愛靴上腳照 · 29.9萬", "직장인 겨울 어그 · 53.1만": "上班族冬季雪靴 · 53.1萬", "1 · 페탈 커스텀 멀티웨이 롱어그": "1 · 페탈 客製多穿法長筒雪靴", "1 · 놀킨 키높이 바이커 투웨이 미들어그": "1 · 놀킨 增高機車風兩穿中筒雪靴", "2 · 카민스 키높이 비율 보정 롱어그": "2 · 카민스 增高比例修飾長筒雪靴", "1 · 디케인 폴딩 무스탕 롱어그": "1 · 디케인 反摺羊毛長筒雪靴", "2 · 풀문 키높이 퍼안감 방한 어그": "2 · 풀문 增高毛絨內裡保暖雪靴", "쪼그려 앉아 스웨이드 미들 어그 주름 강조": "蹲著強調麂皮中筒雪靴的皺褶", "소파에 다리 꼬고 앉음, 어그 클로즈업": "坐在沙發上翹腳，雪靴特寫", "다리 꼬고 앉음, 브라운 플랫폼 어그 측면 클로즈업": "翹腳坐著，棕色厚底雪靴側面特寫", "무릎 모으고 앉음, 브라운·블랙 어그 나란히": "膝蓋併攏坐著，棕色・黑色雪靴並排", "베이지 롱어그 정면 하체": "米色長筒雪靴 正面下半身", "반바지 + 스트랩 어그 정면 하체": "短褲 + 帶子雪靴 正面下半身", "스커트 + 하네스 어그 사선 정면": "裙子 + 馬具帶雪靴 斜前方", "야외 벽 앞, 미니스커트 + 슬라우치 어그 정면 (머리 제외)": "戶外牆前，迷你裙 + 堆堆雪靴 正面 (不含頭部)", "NEGATIVE THREE 폴딩 레이스업 어그 정면 클로즈업": "NEGATIVE THREE 反摺綁帶雪靴 正面特寫", "레이스업 어그, 위에서 내려다본 정면 클로즈업": "綁帶雪靴，由上往下拍的正面特寫", "블랙 원피스 + 레이스업 어그 정면 하체": "黑色洋裝 + 綁帶雪靴 正面下半身", "블랙 원피스 + 슬라우치 어그 정면, 알부 숨겨주는 자막": "黑色洋裝 + 堆堆雪靴 正面，字幕強調遮蘿蔔腿", "KHIHO 어그, 낮은 앵글 측면 하체": "KHIHO 雪靴，低角度側面下半身", "JILL 플랫폼 롱어그 측면 하체": "JILL 厚底長筒雪靴 側面下半身", "레더 스커트 + 브라운 플랫폼 어그, 측면 하체": "皮裙 + 棕色厚底雪靴，側面下半身", "ATHE ACC 롱어그 사선 측면": "ATHE ACC 長筒雪靴 斜側面", "한쪽 다리 들고 어그 잡은 측면": "抬起一隻腳抓著雪靴的側面", "청바지 롤업 + 어그 측면 하체": "牛仔褲反摺 + 雪靴 側面下半身", "폴딩 레이스업 어그 뒷면, 뒤 레이스업 디테일": "反摺綁帶雪靴背面，後方綁帶細節", "셔링 어그 뒷면, 뒤 끈 디테일 자막": "抓皺雪靴背面，字幕介紹後方綁帶細節"}, "cn": {"착한구두 릴스 촬영 가이드": "CHAAKAN (착한구두) Reels 拍摄指南", "큐레이션": "精选", "어그": "UGG雪地靴", "인플루언서": "博主", "부츠": "靴子", "키높이": "增高", "착한구두 · 인플루언서 릴스 · FW 오프라인": "CHAAKAN (착한구두) · 博主 Reels · FW 线下", "FW 신상 부츠": "FW 新款靴子", "2026신상 겨울어그": "2026新款 冬季UGG雪地靴", "인플루언서 · 부츠": "博主 · 靴子", "인플루언서 · 키높이": "博主 · 增高", "인플루언서 · 어그": "博主 · UGG雪地靴", "정보성 버전": "干货版", "⚠ 주의사항": "⚠ 注意事项", "부츠는 반드시": "靴子请务必对照", "부츠 촬영 예시컷": "靴子拍摄示例图", "을 보고 같은 구도로 촬영해 주세요.": "，用同样的构图拍摄。", "예시컷은": "示例图在", "이 가이드 맨 아래 5번 항목": "本指南最下方第5项", "에 있습니다.": "。", "예시컷 바로 보기 ↓": "直接查看示例图 ↓", "장면 순서": "场景顺序", "장면 1": "场景 1", "후킹": "开场钩子", "0.0–5.1초": "0.0–5.1秒", "· @z___meme · 부츠 컷 · 기준": "· @z___meme · 靴子镜头 · 标准", "\"여러분 진짜 개 야르한 부츠 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 부츠거든요\"": "\"姐妹们，我真的要给你们安利一家绝绝子的靴子宝藏店！牌子叫KHIHO，这双是我的本命爱靴\"", "0.0–3.0초": "0.0–3.0秒", "· @seoul__log · 인테리어 컷": "· @seoul__log · 装修镜头", "\"아니 성수동에 신발을 9,900원에 파는 미친 곳 찾았어요\"": "\"不是吧，我在圣水洞发现一家鞋子只卖9,900韩元的神店\"", "3.0–5.7초": "3.0–5.7秒", "· @seoul__log · 매대 컷": "· @seoul__log · 货架镜头", "\"1층 쇼룸부터 너무 예쁜데 디자인이 다양해서\"": "\"一楼展厅就已经美哭了，款式还超多\"", "멘트 1": "台词 1", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 부츠 나온 거 아세요?\"": "\"你们知道吗？比(Temu / 大创)还便宜的9,900韩元鞋店上新靴子啦！\"", "멘트 2": "台词 2", "\"(핀터 / 발렌시아가 등 명품)맛 부츠 9,900원 신발가게 신상 부츠\"": "\"(Pinterest / Balenciaga等大牌)风靴子，9,900韩元鞋店上新靴子\"", "필수": "必须", "\"명품\"이라고만 하지 않고": "不要只说\"大牌\"，", "발렌시아가 등 실제 명품 브랜드 이름을 반드시 언급": "必须说出Balenciaga等真实大牌品牌名", "한다.": "。", "멘트 3": "台词 3", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 부츠\"": "\"(显腿长 / 修饰身形)的9,900韩元鞋店上新靴子\"", "매장 인테리어 내부 컷 + 예쁜 부츠": "店内装修内景 + 好看的靴子", "2~3개": "2~3双", "+ 매대샷.": "+ 货架镜头。", "선택": "可选", "후킹 멘트에": "可在开场台词中", "인플루언서 리액션·1인칭 멘트": "加入博主本人反应·第一人称台词", "(\"제 애착 부츠\" 등)를 덧붙여도 된다.": "（如\"我的本命爱靴\"等）。", "장면 2": "场景 2", "유행 부츠": "流行靴子", "5.2–7.4초": "5.2–7.4秒", "· @z___meme · 접어 신는 부츠": "· @z___meme · 翻折穿法靴子", "\"진짜 예쁜데 편하기까지 해서 거의 맨날 신는데\"": "\"真的好看又好穿，我几乎天天都在穿\"", "7.4–9.3초": "7.4–9.3秒", "· @z___meme · 신상 롱부츠": "· @z___meme · 新款长靴", "\"신상들도 너무 예뻐서 바로 구경 왔어요\"": "\"新款也太好看了，我直接冲过来逛了\"", "3.7–12.0초": "3.7–12.0秒", "· @hanzzi._s2 · 부츠 착샷 앞·옆·뒤": "· @hanzzi._s2 · 靴子上脚 正面·侧面·背面", "\"첫 번째는 폴딩 포인트가 너무 예쁜 부츠예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"第一双是翻折设计超好看的靴子。腿部线条是不是绝了？少见的颜色和质感，妥妥的冬日氛围感女孩。后面还有绑带细节，真的绝了\"", "멘트 예시": "台词示例", "\"요즘 유행하는 부츠 다 있어요\"": "\"最近流行的靴子这里全都有\"", "\"예쁜데 발까지 편한 부츠들이 다 있어요\"": "\"好看又不累脚的靴子这里全都有\"", "\"발 편하고 예쁜 부츠 찾고 있었으면 여기 다 있어요\"": "\"如果你在找好看又舒服的靴子，这里全都有\"", "\"예쁜 부츠들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"好看的靴子居然都这么舒服，挑得我眼花缭乱\"", "\"유행하는 스타일 다 있고 신어보면 진짜 편해요\"": "\"流行款全都有，上脚真的超舒服\"", "\"티 안 나고 발 편한 키높이 부츠 여기 다 있어요\"": "\"看不出来又不累脚的增高靴，这里全都有\"", "\"비율 좋아 보이는 키높이 부츠 여기 다 있어요\"": "\"显比例的增高靴，这里全都有\"", "\"키높이인데 발도 편하고 예쁜 부츠 다 있어요\"": "\"增高但又舒服又好看的靴子，这里全都有\"", "부츠 착샷": "靴子上脚镜头", "2~3컷, 빠르게": "2~3个镜头，节奏要快", "키높이 비포·애프터 소구": "增高前后对比卖点", "를": "，", "장면 2 또는 장면 5 중 하나에 반드시": "必须放进场景 2 或场景 5 其中之一", "넣는다. 신기 전·후 비율 비교 컷 +": "。穿前·穿后比例对比镜头 +", "자막에 수치를 반드시 표기": "字幕中必须标注具体数字", "한다. 예:": "。例如：", "등. 숫자가 있어야 효과가 명확하게 전달된다.": "等。有数字，效果才能清楚传达。", "@chxxchxx_1 × @hei183.167_official · \"숨겨진 7cm 찾아주는 신발···\" · \"+7cm!\" 자막으로 신기 전·후 전신 비교": "@chxxchxx_1 × @hei183.167_official · \"帮你找回隐藏的7cm的鞋子···\" · 用\"+7cm!\"字幕做穿前·穿后全身对比", "@neoyse0o × @hei183.167_official · \"티 안 나게 키 커지는 신발···\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"悄悄长高的鞋子···\" · 用163cm vs 170cm字幕对比比例差异", "장면 3": "场景 3", "9,900원 아카이브존": "9,900韩元 Archive区", "7.6–11.8초": "7.6–11.8秒", "\"지하로 내려가면 9,900원 존이 있는데 이게 다 9,900원이라 완전 눈 돌아갔어요\"": "\"往地下一层走有个9,900韩元专区，这里全都是9,900韩元，我直接看花眼了\"", "멘트": "台词", "\"9,900원 아카이브존까지\"": "\"还有9,900韩元 Archive区\"", "9,900원 가격표 + 부츠": "9,900韩元价格牌 + 靴子", "이 한 화면에 같이 보이게. 아카이브존 매대 컷.": "要出现在同一个画面里。Archive区货架镜头。", "금지": "禁止", "아카이브존 장소(공간) 자체를 찍지 않는다.": "不要拍Archive区的场地（空间）本身。", "가격표와 부츠, 매대만 잡는다.": "只拍价格牌、靴子和货架。", "장면 4": "场景 4", "신상 부츠": "新款靴子", "23.2–27.3초": "23.2–27.3秒", "· @z___meme · 앉아서 → 부츠 들고": "· @z___meme · 坐着 → 拿起靴子", "화면 글자: \"쇠맛도 있긔\" → \"부츠 탈부착돼서 숏으로도 신을 수 있음\"": "画面文字：\"还有金属酷飒风哦\" → \"靴筒可拆卸，还能当短靴穿\"", "4.2–11.4초": "4.2–11.4秒", "· @da__chaerop · 앉아서 부츠 접어 신는 컷": "· @da__chaerop · 坐着把靴子翻折穿的镜头", "화면 글자: \"미들 부츠가 돼요!\"": "画面文字：\"秒变中筒靴！\"", "\"신상으로 나온 부츠가 찐인데\"": "\"新款靴子才是真的绝\"", "부츠가 가장 예쁘게 잘 나온 장면 2~3개": "靴子拍得最好看的场景2~3个", "장면 5": "场景 5", "부츠 소개 · 3개": "靴子介绍 · 3双", "27.4–29.2초": "27.4–29.2秒", "· @z___meme · 거울 전신 착샷 · 기준": "· @z___meme · 对镜全身上脚 · 标准", "\"힙하죠? 저 힙하죠? 네 감사합니다\"": "\"酷吧？我酷不酷？好的谢谢\"", "5.5–11.5초": "5.5–11.5秒", "· @banjuiya · 야외 전신 착샷": "· @banjuiya · 户外全身上脚", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 부츠 클로즈업 → 전신 순.": "无台词 · 音乐 + 画面文字。墙前全身 → 靴子特写 → 全身的顺序。", "16.3–19.3초": "16.3–19.3秒", "· @z___meme · 슬라우치 부츠 착샷": "· @z___meme · 堆堆靴上脚", "\"아 근데 사실대로 말하자면 사실 제 원픽은 이거였는데\"": "\"不过说实话，我的本命其实是这双\"", "아래": "按照下方", "부츠 정보": "靴子信息", "의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.": "中的介绍要点，每双靴子讲1~2点。共3双靴子。", "키높이 소구점 · 부츠마다 1~2개 골라 멘트": "增高卖点 · 每双靴子选1~2点来讲", "비율이 달라진다": "比例直接变了", "굽이 숨겨져 있어 티 안 나고 자연스럽다": "鞋跟藏在里面，看不出来很自然", "쿠션이 푹신해서 발이 편하다": "鞋垫软软的，脚很舒服", "기본 구성 · 3개": "基本组合 · 3双", "페탈 커스텀 멀티웨이 롱부츠": "花瓣定制多穿法长筒靴", "75,900원": "75,900韩元", "블래티 슬라우치 부츠": "Blatty 褶皱靴", "브라운 · 기장 숏/롱 택1": "棕色 · 长度短款/长款二选一", "키높이 택1": "增高款二选一", "놀킨 미들부츠 69,900원 또는 카민스 롱부츠 79,900원": "놀킨 中筒靴 69,900韩元 或 카민스 长靴 79,900韩元", "키작녀 버전 · 3개": "小个子版 · 3双", "놀킨 키높이 바이커 투웨이 미들부츠": "놀킨 增高机车两穿中筒靴", "69,900원": "69,900韩元", "카민스 키높이 비율 보정 롱부츠": "카민스 增高修饰比例长靴", "79,900원": "79,900韩元", "종아리 커버 택1": "遮小腿款二选一", "페탈 롱부츠 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "花瓣长筒靴 75,900韩元 或 Blatty 褶皱靴 棕色（长度二选一）", "어그 구성 · 3개": "UGG雪地靴组合 · 3双", "디케인": "디케인", "풀문": "풀문", "모렌트": "모렌트", "3개": "3双", ". 전신컷은 거울 착샷 아니어도 됨.": "。全身镜头不一定要对镜拍。", "1개당 2~3컷": "每双2~3个镜头", "앉아서 · 앞에서 · 옆에서 · 전신": "坐姿 · 正面 · 侧面 · 全身", "구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는": "多种构图混合拍摄（同一双靴子不要只重复一种构图）。构图示例见", "5. 부츠 촬영 예시구도": "5. 靴子拍摄示例构图", "릴스 한 편 안에": "一条Reels里", "앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두": "坐姿 · 正面 · 侧面 · 全身 四种构图都", "들어가야 한다.": "必须出现。", "겨울 코디와 조합": "搭配冬季穿搭", "해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등).": "来穿（裤子塞进靴子里、搭配大衣等）。", "착장 2~3개 준비": "准备2~3套穿搭", ", 스커트·바지 연출 다양하게.": "，裙装·裤装多样呈现。", "참고": "参考", "종아리 커버 제품과 키높이 제품에서 섞어 고르면 소구점이 겹치지 않는다.": "从遮小腿款和增高款中混搭挑选，卖点就不会重复。", "키높이 제품 2개 + 종아리 커버 1개 조합이면 체형 보정 소구점이 집중된다.": "2双增高款 + 1双遮小腿款的组合，修饰身形的卖点会更集中。", "장면 2에서 키높이 비포·애프터 소구를 안 했다면 이 장면에서 반드시 넣는다. 신기 전·후 전신 비교 컷 +": "如果场景 2 没有做增高前后对比，这个场景必须加上。穿前·穿后全身对比镜头 +", "자막에 수치 표기 필수": "字幕必须标注数字", "(예:": "（例如：", "). (장면 2 ↔ 장면 5 중 하나에 반드시 포함)": "）。（场景 2 ↔ 场景 5 其中之一必须包含）", "@neoyse0o × @hei183.167_official · \"비율의 중요성을 다시 한 번 느끼다\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"再次感受到比例的重要性\" · 用163cm vs 170cm字幕对比比例差异", "@neoyse0o × @hei183.167_official · \"깔창이 이~~만큼인데 다 숨겨져 있어서\" · 두꺼운 키높이 깔창 클로즈업으로 숨겨진 굽 소구": "@neoyse0o × @hei183.167_official · \"鞋垫有这~~么厚，但全都藏起来了\" · 用厚增高鞋垫特写突出隐形增高", "장면 6": "场景 6", "마무리 · CTA": "收尾 · CTA", "15.0–17.3초": "15.0–17.3秒", "· @seoul__log · 계산 + 쇼핑백": "· @seoul__log · 结账 + 购物袋", "\"친구한테 공유하고 한번 가보세요\"": "\"快分享给闺蜜，一起去逛逛吧\"", "3.4–5.0초": "3.4–5.0秒", "· @hey_jihye__ · 매장 입구, 간판": "· @hey_jihye__ · 店门口、招牌", "멘트 · 자유": "台词 · 自由", "매장 방문을 유도하는 말이면 자유. 예: \"다른 신상도 많으니 꼭 들러보세요\"": "只要是引导到店的台词都可以。例如：\"还有很多其他新款，一定要来逛逛\"", "매장 입구 컷 (간판이 보이게) + 계산 + 쇼핑백 들고 나가는 컷 등.": "店门口镜头（拍到招牌）+ 结账 + 拎着购物袋出门的镜头等。", "@친구 태그 등 방문 유도는 자유.": "@好友 等引导到店的方式可自由发挥。", "썸네일 및 초반 3초 장면 예시": "封面及前3秒画面示例", "아래 3가지 유형 중 하나로 잡는다.": "从以下3种类型中选一种。", "문구 예시 1": "文案示例 1", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상부츠": "(3层规模) 9,900韩元鞋界的(大创 / Temu) 新款靴子", "문구 예시 2": "文案示例 2", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상부츠": "比(大创 / Temu)还便宜的9,900韩元(3层规模)鞋店新款靴子", "문구 예시 3": "文案示例 3", "부츠 1개 가격에 10개 · 3층규모 9,900원 신발가게": "1双靴子的钱买10双 · 3层规模9,900韩元鞋店", "후킹 소구점 · 자막 키워드": "开场卖点 · 字幕关键词", "— 계정 무드와 소구점에 맞게 2~3개 조합": "— 根据账号风格和卖点选2~3个组合", "매장소구": "门店卖点", "3층규모": "3层规模", "가격소구": "价格卖点", "9,900원 · 1만원이하 · 테무/다이소보다 저렴한 · 1개 가격으로 10개 구매 가능한": "9,900韩元 · 1万韩元以下 · 比Temu/大创还便宜 · 1双的价格能买10双", "체형교정": "修饰身形", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 부츠추천": "明星比例（显比例）· 遮小腿（遮小腿肉）· 显腿长 · 梨形身材靴子推荐", "계절소구": "季节卖点", "겨울코디 부츠추천 · 겨울(맛) 신상 부츠 · 종아리커버 부츠 · FW신상": "冬季穿搭靴子推荐 · 冬日风新款靴子 · 遮小腿靴子 · FW新款", "무드소구": "氛围卖点", "핀터레스트맛 · 명품(직접언급)맛": "Pinterest风 · 大牌（直接点名）风", "키작녀소구": "小个子卖点", "1. 부츠 착용샷 (거울샷 포함) · 부츠가 예쁘게 잘 나온 사진": "1. 靴子上脚图（含对镜拍）· 靴子拍得好看的照片", "29.9만": "29.9万", "거울샷": "对镜拍", "2. 예쁜 부츠 2~3개 모아둔 컷": "2. 2~3双好看靴子的合集镜头", "62.4만": "62.4万", "119.4만": "119.4万", "3. 신상 부츠가 진열된 매대 컷": "3. 新款靴子陈列的货架镜头", "53.1만": "53.1万", "0.0–5.7초": "0.0–5.7秒", "· @seoul__log · 인테리어 컷 + 매대 컷": "· @seoul__log · 装修镜头 + 货架镜头", "· \"명품관에서 본 것 같은 디자인 만원대\" (0~5초)": "· \"像在大牌专柜看到的设计，只要一万韩元出头\" (0~5秒)", "· @banjuiya · 대사 없음 · 음악 + 화면 글자": "· @banjuiya · 无台词 · 音乐 + 画面文字", "벽 앞 전신 → 부츠 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "墙前全身 → 靴子特写 → 全身的顺序。干货版的标准调性", "구도만 참고. 멘트는 정보 톤으로 바꾼다": "仅参考构图。台词改成干货语气", "· @hanzzi._s2 · 앞·옆·뒤 착샷": "· @hanzzi._s2 · 正面·侧面·背面上脚", "\"성수에 안가면\" · 신발 들고있는 장면 → \"생긴 거 아세요?\"까지": "\"如果不去圣水\" · 拿着鞋子的画面 → 直到\"你知道开了这家店吗？\"", "장면필수": "必拍画面", "① 부츠가 예쁘게 잘 나온 장면": "① 靴子拍得好看的画面", "— 착용샷 · 들고있는샷 · 매대샷 등": "— 上脚镜头 · 手拿镜头 · 货架镜头等", "② 신상 부츠가 깔려있는 매대샷": "② 摆满新款靴子的货架镜头", "③ 내부 인테리어": "③ 店内装修", "— 매장이 크고 예쁘게 잘 나온 영상": "— 把门店拍得又大又好看的视频", "자막필수": "必加字幕", "① 가격 9,900원 소구": "① 突出9,900韩元价格", "예시 1": "示例 1", "9,900원 신발가게 신상 부츠 나왔어요": "9,900韩元鞋店新款靴子上架啦", "예시 2": "示例 2", "부츠 9,900원부터 구매 가능": "靴子9,900韩元起", "예시 3": "示例 3", "부츠 1개 가격에 10개 구매 가능": "1双靴子的钱能买10双", "인테리어 소구": "装修卖点", "— 백화점 같은 인테리어에 3층 규모": "— 像百货商场一样的装修，3层规模", "9,900원 증명 · 아카이브존": "9,900韩元实证 · Archive区", "\"지하로 내려가면 9,900원 존이 있는데\"": "\"往地下一层走有个9,900韩元专区\"", "멘트·자막": "台词·字幕", "9,900원 아카이브존 부츠가 전부 9,900원": "9,900韩元 Archive区的靴子全部9,900韩元", "(신상 부츠 저렴하고 예쁘다)": "（新款靴子便宜又好看）", "신상 부츠 착용샷 빠르게 2~3개": "新款靴子上脚镜头快速2~3个", "부츠 촬영 예시구도": "靴子拍摄示例构图", "참고.": "仅供参考。", "레퍼런스 · 디케인 롱어그": "参考 · 디케인 长筒UGG雪地靴", "레퍼런스 · 풀문 키높이 어그": "参考 · 풀문 增高UGG雪地靴", "레퍼런스 · 모렌트 뮬어그": "参考 · 모렌트 UGG穆勒雪地靴", ". 얼굴 없이 하체 위주, 전신컷은 얼굴을 폰으로 가리거나 프레임 밖.": "。不露脸，以下半身为主；全身镜头用手机挡住脸或让脸在画面外。", "장면 7": "场景 7", "마무리 · 매장 정보": "收尾 · 门店信息", "장면": "场景", "부츠 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱부츠, 블래티 슬라우치 부츠 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 부츠 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": " 靴子介绍：默认介绍3双靴子，分别是花瓣定制多穿法长筒靴、Blatty 棕色褶皱靴（靴筒长度任选一种），以及1双自选增高靴。\n如果是个子较矮的博主，则调整为2双增高靴＋1双花瓣定制多穿法长筒靴或 Blatty 棕色褶皱靴（二选一）。\n需要通过口播介绍靴子的特点，并结合冬季穿搭进行展示，例如将裤脚塞进靴筒里等。", "종아리 커버 제품 · 장면": "遮小腿款 · 场景", "부츠 소개": "靴子介绍", "1 · 페탈 커스텀 멀티웨이 롱부츠 ·": "1 · 花瓣定制多穿法长筒靴 ·", "접어 신는 부츠": "翻折穿法靴子", "종아리 커버": "遮小腿", "요즘 유행하는 접어 신는 부츠 (2가지 코디 가능)": "最近流行的翻折穿法靴子（可2种穿搭）", "종아리 커버 가능 (체형 보정)": "可遮小腿（修饰身形）", "2 · 블래티 슬라우치 부츠": "2 · Blatty 褶皱靴", "통이 넓어 다리가 얇아 보임": "靴筒宽松，显腿细", "기장 · 숏, 롱 2개 버전": "长度 · 短款、长款2个版本", "재질 · 스웨이드, 레더 2개 버전": "材质 · 麂皮、皮革2个版本", "키높이 라인 · 7.5cm UP · 장면": "增高系列 · 7.5cm UP · 场景", "1 · 놀킨 키높이 바이커 투웨이 미들부츠 ·": "1 · 놀킨 增高机车两穿中筒靴 ·", "7.5cm 키높이": "7.5cm增高", "다리 길어 보임, 비율 좋아 보임 (키 작은 분, 체형 보정)": "显腿长、显比例（适合小个子、修饰身形）", "7.5cm 키높이 굽": "7.5cm增高鞋跟", "편한 착화감": "穿着舒适", "버클 포인트": "搭扣设计亮点", "2 · 카민스 키높이 비율 보정 롱부츠 ·": "2 · 카민스 增高修饰比例长靴 ·", "장면 6 어그 소개 3개. 각 제품 설명 포인트를 1~2개 멘트로 말하고, 겨울 코디와 조합한다.": "场景 6 介绍3双UGG雪地靴。每款讲1~2个卖点，并搭配冬季穿搭。", "어그 라인 · 장면 6 제품 소개": "UGG雪地靴系列 · 场景 6 产品介绍", "1 · 디케인 롱어그": "1 · 디케인 长筒UGG雪地靴", "롱어그 유행이 돌아왔다": "长筒UGG又流行回来了", "코디매칭": "穿搭百搭", "트레이닝에 신어도 꾸안꾸 힙함": "配运动裤也有松弛感的酷飒", "바지에 넣어 입을 수 있음": "可以把裤子塞进去穿", "반바지나 치마 코트에 잘 어울림": "配短裤、裙子、大衣都很搭", "접어 신을 수 있어서 1개로 숏·미디움·롱 다양한 스타일 연출 가능": "可以翻折穿，1双就能穿出短·中·长多种风格", "한겨울에 정말 따듯함": "寒冬里真的超暖和", "체형보정효과)": "修饰身形效果)", "종아리 싹 가려져서 말라보이고 다리 길어보임": "小腿全遮住，显瘦又显腿长", "레퍼런스 ↗": "参考 ↗", "2 · 풀문 키높이 어그": "2 · 풀문 增高UGG雪地靴", "어그의 기본(정석)": "UGG的经典基本款", "키높이 7cm 통굽 (굽이 안쪽에 숨겨져 있어 티 안 남)": "7cm增高厚底（鞋跟藏在里面，看不出来）", "티 안 나게 비율 좋아보임, 다리 길어보임, 다리 예뻐보임": "悄悄显比例、显腿长、显腿型好看", "안쪽 전체가 퍼안감": "内里全是毛绒", "색상 4가지": "4种颜色", "어디에 신어도 잘 어울림": "怎么穿都好看", "3 · 모렌트 뮬어그": "3 · 모렌트 UGG穆勒雪地靴", "강민경 스타일 · 버켄스탁 저렴이": "姜敏京同款风格 · Birkenstock平替", "겨울에 신고 벗기 편함": "冬天穿脱超方便", "안쪽 전체 털안감이라 따듯함": "内里全是毛绒，很暖和", "통굽 6.5cm인데 가볍고 착화감 편함": "6.5cm厚底，但轻便又好穿", "키 작녀들 키 보완, 비율 좋아보임, 다리 길어보임": "帮小个子女生补身高，显比例、显腿长", "뒤에 스트랩 사이즈 조절 가능해서 안정감 있는 착화감": "后跟绑带可调节，穿着很稳", "어디에 매치해도 귀여움": "怎么搭都可爱", "금지 모아보기": "禁止事项汇总", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 부츠, 매대만 찍는다": "拍Archive区的场地（空间）本身 · 只拍价格牌 + 靴子和货架", "납품 전 체크리스트": "交付前检查清单", "후킹에 \"9,900원\"과 \"신상 부츠\"가 멘트로 들린다": "开场台词里能听到\"9,900韩元\"和\"新款靴子\"", "인테리어 내부 컷 + 부츠 2~3개 + 매대샷이 있다": "有店内装修镜头 + 2~3双靴子 + 货架镜头", "부츠 착샷 2~3컷이 있다": "有2~3个靴子上脚镜头", "9,900원 가격표와 부츠가 한 화면에 잡힌 컷이 있다": "有9,900韩元价格牌和靴子同框的镜头", "아카이브존 장소 전경 컷이 없다": "没有Archive区场地全景镜头", "신상 부츠가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "有2~3个新款靴子拍得最好看的场景", "부츠 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "3双靴子介绍各2~3个镜头，混合构图，搭配2~3套裙装·裤装穿搭出镜", "릴스 안에 앉아서·앞에서·옆에서·전신 네 구도가 모두 있다": "Reels里坐姿·正面·侧面·全身四种构图都有", "매장 입구(간판) 컷과 계산 + 쇼핑백 컷이 있다": "有店门口（招牌）镜头和结账 + 购物袋镜头", "후킹 자막에 \"9,900원\"과 \"신상 부츠\"가 크게 보인다": "开场字幕里\"9,900韩元\"和\"新款靴子\"字体够大够醒目", "간판/외관 → 내부 와이드 → 부츠 매대 3컷이 있다": "有招牌/外观 → 店内全景 → 靴子货架 3个镜头", "부츠 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "有2~3个不露脸的下半身靴子上脚镜头", "층별 매대 컷이 있다": "有各楼层货架镜头", "신상 부츠 전신 착샷 → 클로즈업 순으로 있다": "有新款靴子全身上脚 → 特写的顺序", "인플루언서 얼굴이 없다": "博主不露脸", "부츠 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "靴子上脚镜头请混合使用以下构图。点击图片可放大查看。", "앉아서 찍은 컷": "坐姿镜头", "7컷": "7个镜头", "링크 없음": "无链接", "앞에서 찍은 컷": "正面镜头", "10컷": "10个镜头", "옆에서 찍은 컷": "侧面镜头", "6컷": "6个镜头", "전신컷": "全身镜头", "4컷": "4个镜头", "뒤에서 찍은 컷": "背面镜头", "2컷": "2个镜头", "출처 링크": "来源链接", "내용": "内容", "링크": "链接", "부츠 4종 착용 비교": "4款靴子上脚对比", "로맨틱무브 우먼 부츠": "Romantic Move 女士靴子", "29CM 직원 부츠": "29CM员工靴子", "레이스업 부츠": "绑带靴", "안 흔한 겨울 신발 추천 (NEGATIVE THREE)": "小众冬季鞋推荐 (NEGATIVE THREE)", "올 겨울 High Boots 추천": "今冬High Boots推荐", "레이스업·셔링 부츠 매장 착샷": "绑带·褶皱靴店内上脚", "+7cm 비포·애프터 비교 컷": "+7cm 前后对比镜头", "163cm→170cm 비율 비교 컷": "163cm→170cm 比例对比镜头", "깔창이 이~~만큼인데 다 숨겨져 있어서": "鞋垫有这~~么厚，但全都藏起来了", "khiho 애착부츠 착용샷 · 29.9만": "khiho 本命爱靴上脚图 · 29.9万", "안 흔한 겨울 신발 거울샷": "小众冬季鞋对镜拍", "착한구두 매장 거울샷": "CHAAKAN (착한구두) 门店对镜拍", "9900원 신발계의 다이소 · 62.4만": "9900韩元鞋界的大创 · 62.4万", "공주님들 지금 당장 모여 · 119.4만": "小公主们赶紧集合 · 119.4万", "직장인 겨울 부츠 · 53.1만": "上班族冬季靴子 · 53.1万", "1 · 페탈 커스텀 멀티웨이 롱부츠": "1 · 花瓣定制多穿法长筒靴", "1 · 놀킨 키높이 바이커 투웨이 미들부츠": "1 · 놀킨 增高机车两穿中筒靴", "2 · 카민스 키높이 비율 보정 롱부츠": "2 · 카민스 增高修饰比例长靴", "1 · 디케인 폴딩 무스탕 롱부츠": "1 · 디케인 翻折羊羔毛长靴", "2 · 풀문 키높이 퍼안감 방한 부츠": "2 · 풀문 增高毛绒内里保暖靴", "3 · 모렌트 퍼안감 플랫폼 클로그 뮬": "3 · 모렌트 毛绒内里厚底包头穆勒鞋", "바닥에 앉아 손으로 스트랩 디테일 가리킴": "坐在地上用手指出绑带细节", "쪼그려 앉아 스웨이드 미들 부츠 주름 강조": "蹲着突出麂皮中筒靴的褶皱", "소파에 다리 꼬고 앉음, 부츠 클로즈업": "在沙发上跷二郎腿，靴子特写", "쪼그려 앉은 거울 셀카, 다리 얇아 보이는 효과 자막": "蹲姿对镜自拍，配显腿细效果字幕", "의자에 다리 꼬고 앉은 거울 셀카": "坐在椅子上跷二郎腿对镜自拍", "다리 꼬고 앉음, 브라운 플랫폼 부츠 측면 클로즈업": "跷二郎腿坐着，棕色厚底靴侧面特写", "무릎 모으고 앉음, 브라운·블랙 부츠 나란히": "双膝并拢坐着，棕色·黑色靴子并排", "청바지 넣입 정면 하체": "牛仔裤塞进靴子，正面下半身", "베이지 롱부츠 정면 하체": "米色长靴正面下半身", "반바지 + 스트랩 부츠 정면 하체": "短裤 + 绑带靴正面下半身", "스커트 + 하네스 부츠 사선 정면": "半裙 + 束带靴斜前方", "한쪽 다리 들어 올린 정면 하체": "抬起一条腿的正面下半身", "야외 벽 앞, 미니스커트 + 슬라우치 부츠 정면 (머리 제외)": "户外墙前，迷你裙 + 堆堆靴正面（不拍头部）", "NEGATIVE THREE 폴딩 레이스업 부츠 정면 클로즈업": "NEGATIVE THREE 翻折绑带靴正面特写", "레이스업 부츠, 위에서 내려다본 정면 클로즈업": "绑带靴，从上往下俯拍的正面特写", "블랙 원피스 + 레이스업 부츠 정면 하체": "黑色连衣裙 + 绑带靴正面下半身", "블랙 원피스 + 슬라우치 부츠 정면, 알부 숨겨주는 자막": "黑色连衣裙 + 堆堆靴正面，配遮小腿肉字幕", "KHIHO 부츠, 낮은 앵글 측면 하체": "KHIHO 靴子，低角度侧面下半身", "JILL 플랫폼 롱부츠 측면 하체": "JILL 厚底长靴侧面下半身", "레더 스커트 + 브라운 플랫폼 부츠, 측면 하체": "皮裙 + 棕色厚底靴，侧面下半身", "ATHE ACC 롱부츠 사선 측면": "ATHE ACC 长靴斜侧面", "한쪽 다리 들고 부츠 잡은 측면": "抬起一条腿手扶靴子的侧面", "청바지 롤업 + 부츠 측면 하체": "牛仔裤卷边 + 靴子侧面下半身", "거울 전신 셀카, 정면": "对镜全身自拍，正面", "서서 측면 전신, 얼굴 포함": "站姿侧面全身，含脸部", "신발 매장 거울 전신 셀카, 얼굴 포함": "鞋店对镜全身自拍，含脸部", "거울 전신 셀카": "对镜全身自拍", "폴딩 레이스업 부츠 뒷면, 뒤 레이스업 디테일": "翻折绑带靴背面，后侧绑带细节", "셔링 부츠 뒷면, 뒤 끈 디테일 자막": "褶皱靴背面，后侧系带细节字幕", "FW 신상 어그": "FW 新款UGG雪地靴", "어그는 반드시": "UGG雪地靴请务必对照", "어그 촬영 예시컷": "UGG雪地靴拍摄示例图", "· @z___meme · 어그 컷 · 기준": "· @z___meme · UGG雪地靴镜头 · 标准", "\"여러분 진짜 개 야르한 어그 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 어그거든요\"": "\"姐妹们，我真的要给你们安利一家绝绝子的UGG雪地靴宝藏店！牌子叫KHIHO，这双是我的本命爱靴\"", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 어그 나온 거 아세요?\"": "\"你们知道吗？比(Temu / 大创)还便宜的9,900韩元鞋店上新UGG雪地靴啦！\"", "\"(핀터 / 발렌시아가 등 명품)맛 어그 9,900원 신발가게 신상 어그\"": "\"(Pinterest / Balenciaga等大牌)风UGG雪地靴，9,900韩元鞋店上新UGG雪地靴\"", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 어그\"": "\"(显腿长 / 修饰身形)的9,900韩元鞋店上新UGG雪地靴\"", "매장 인테리어 내부 컷 + 예쁜 어그": "店内装修内景 + 好看的UGG雪地靴", "(\"제 애착 어그\" 등)를 덧붙여도 된다.": "（如\"我的本命UGG\"等）。", "유행 어그": "流行UGG雪地靴", "· @z___meme · 접어 신는 어그": "· @z___meme · 翻折穿法UGG雪地靴", "· @z___meme · 신상 롱어그": "· @z___meme · 新款长筒UGG雪地靴", "· @hanzzi._s2 · 어그 착샷 앞·옆·뒤": "· @hanzzi._s2 · UGG雪地靴上脚 正面·侧面·背面", "\"첫 번째는 폴딩 포인트가 너무 예쁜 어그예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"第一双是翻折设计超好看的UGG雪地靴。腿部线条是不是绝了？少见的颜色和质感，妥妥的冬日氛围感女孩。后面还有绑带细节，真的绝了\"", "\"요즘 유행하는 어그 다 있어요\"": "\"最近流行的UGG雪地靴这里全都有\"", "\"예쁜데 발까지 편한 어그들이 다 있어요\"": "\"好看又不累脚的UGG雪地靴这里全都有\"", "\"발 편하고 예쁜 어그 찾고 있었으면 여기 다 있어요\"": "\"如果你在找好看又舒服的UGG雪地靴，这里全都有\"", "\"예쁜 어그들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"好看的UGG雪地靴居然都这么舒服，挑得我眼花缭乱\"", "\"티 안 나고 발 편한 키높이 어그 여기 다 있어요\"": "\"看不出来又不累脚的增高UGG雪地靴，这里全都有\"", "\"비율 좋아 보이는 키높이 어그 여기 다 있어요\"": "\"显比例的增高UGG雪地靴，这里全都有\"", "\"키높이인데 발도 편하고 예쁜 어그 다 있어요\"": "\"增高但又舒服又好看的UGG雪地靴，这里全都有\"", "어그 착샷": "UGG雪地靴上脚镜头", "9,900원 가격표 + 어그": "9,900韩元价格牌 + UGG雪地靴", "가격표와 어그, 매대만 잡는다.": "只拍价格牌、UGG雪地靴和货架。", "신상 어그": "新款UGG雪地靴", "· @z___meme · 앉아서 → 어그 들고": "· @z___meme · 坐着 → 拿起UGG雪地靴", "화면 글자: \"쇠맛도 있긔\" → \"어그 탈부착돼서 숏으로도 신을 수 있음\"": "画面文字：\"还有金属酷飒风哦\" → \"靴筒可拆卸，还能当短款穿\"", "· @da__chaerop · 앉아서 어그 접어 신는 컷": "· @da__chaerop · 坐着把UGG雪地靴翻折穿的镜头", "화면 글자: \"미들 어그가 돼요!\"": "画面文字：\"秒变中筒UGG！\"", "\"신상으로 나온 어그가 찐인데\"": "\"新款UGG雪地靴才是真的绝\"", "어그가 가장 예쁘게 잘 나온 장면 2~3개": "UGG雪地靴拍得最好看的场景2~3个", "어그 소개 · 3개": "UGG雪地靴介绍 · 3双", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 어그 클로즈업 → 전신 순.": "无台词 · 音乐 + 画面文字。墙前全身 → UGG雪地靴特写 → 全身的顺序。", "· @z___meme · 슬라우치 어그 착샷": "· @z___meme · 堆堆款UGG雪地靴上脚", "어그 정보": "UGG雪地靴信息", "의 설명 포인트를 어그마다 1~2개 말한다. 어그 3개.": "中的介绍要点，每双UGG雪地靴讲1~2点。共3双UGG雪地靴。", "키높이 소구점 · 어그마다 1~2개 골라 멘트": "增高卖点 · 每双UGG雪地靴选1~2点来讲", "페탈 커스텀 멀티웨이 롱어그": "花瓣定制多穿法长筒UGG雪地靴", "블래티 슬라우치 어그": "Blatty 褶皱款UGG雪地靴", "놀킨 미들어그 69,900원 또는 카민스 롱어그 79,900원": "놀킨 中筒UGG雪地靴 69,900韩元 或 카민스 长筒UGG雪地靴 79,900韩元", "놀킨 키높이 바이커 투웨이 미들어그": "놀킨 增高机车两穿中筒UGG雪地靴", "카민스 키높이 비율 보정 롱어그": "카민스 增高修饰比例长筒UGG雪地靴", "페탈 롱어그 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "花瓣长筒UGG雪地靴 75,900韩元 或 Blatty 褶皱款 棕色（长度二选一）", "구도를 섞어서 찍는다 (한 어그에 같은 구도만 반복하지 않는다). 구도 예시는": "多种构图混合拍摄（同一双UGG雪地靴不要只重复一种构图）。构图示例见", "5. 어그 촬영 예시구도": "5. UGG雪地靴拍摄示例构图", "해서 신는다 (바지를 어그 안에 넣어 신기, 코트와 함께 등).": "来穿（裤子塞进UGG雪地靴里、搭配大衣等）。", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상어그": "(3层规模) 9,900韩元鞋界的(大创 / Temu) 新款UGG雪地靴", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상어그": "比(大创 / Temu)还便宜的9,900韩元(3层规模)鞋店新款UGG雪地靴", "어그 1개 가격에 10개 · 3층규모 9,900원 신발가게": "1双UGG雪地靴的钱买10双 · 3层规模9,900韩元鞋店", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 어그추천": "明星比例（显比例）· 遮小腿（遮小腿肉）· 显腿长 · 梨形身材UGG雪地靴推荐", "겨울코디 어그추천 · 겨울(맛) 신상 어그 · 종아리커버 어그 · 겨울신상": "冬季穿搭UGG雪地靴推荐 · 冬日风新款UGG雪地靴 · 遮小腿UGG雪地靴 · 冬季新款", "1. 어그 착용샷 (거울샷 포함) · 어그가 예쁘게 잘 나온 사진": "1. UGG雪地靴上脚图（含对镜拍）· UGG雪地靴拍得好看的照片", "2. 예쁜 어그 2~3개 모아둔 컷": "2. 2~3双好看UGG雪地靴的合集镜头", "3. 신상 어그가 진열된 매대 컷": "3. 新款UGG雪地靴陈列的货架镜头", "벽 앞 전신 → 어그 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "墙前全身 → UGG雪地靴特写 → 全身的顺序。干货版的标准调性", "① 어그가 예쁘게 잘 나온 장면": "① UGG雪地靴拍得好看的画面", "② 신상 어그가 깔려있는 매대샷": "② 摆满新款UGG雪地靴的货架镜头", "9,900원 신발가게 신상 어그 나왔어요": "9,900韩元鞋店新款UGG雪地靴上架啦", "어그 9,900원부터 구매 가능": "UGG雪地靴9,900韩元起", "어그 1개 가격에 10개 구매 가능": "1双UGG雪地靴的钱能买10双", "9,900원 아카이브존 어그가 전부 9,900원": "9,900韩元 Archive区的UGG雪地靴全部9,900韩元", "(신상 어그 저렴하고 예쁘다)": "（新款UGG雪地靴便宜又好看）", "신상 어그 착용샷 빠르게 2~3개": "新款UGG雪地靴上脚镜头快速2~3个", "어그 촬영 예시구도": "UGG雪地靴拍摄示例构图", "어그 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱어그, 블래티 슬라우치 어그 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 어그 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": " UGG雪地靴介绍：默认介绍3双UGG雪地靴，分别是花瓣定制多穿法长筒UGG雪地靴、Blatty 棕色褶皱款UGG雪地靴（靴筒长度任选一种），以及1双自选增高款。\n如果是个子较矮的博主，则调整为2双增高款＋1双花瓣定制多穿法长筒UGG雪地靴或 Blatty 棕色褶皱款（二选一）。\n需要通过口播介绍UGG雪地靴的特点，并结合冬季穿搭进行展示，例如将裤脚塞进靴筒里等。", "어그 소개": "UGG雪地靴介绍", "1 · 페탈 커스텀 멀티웨이 롱어그 ·": "1 · 花瓣定制多穿法长筒UGG雪地靴 ·", "접어 신는 어그": "翻折穿法UGG雪地靴", "요즘 유행하는 접어 신는 어그 (2가지 코디 가능)": "最近流行的翻折穿法UGG雪地靴（可2种穿搭）", "2 · 블래티 슬라우치 어그": "2 · Blatty 褶皱款UGG雪地靴", "1 · 놀킨 키높이 바이커 투웨이 미들어그 ·": "1 · 놀킨 增高机车两穿中筒UGG雪地靴 ·", "2 · 카민스 키높이 비율 보정 롱어그 ·": "2 · 카민스 增高修饰比例长筒UGG雪地靴 ·", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 어그, 매대만 찍는다": "拍Archive区的场地（空间）本身 · 只拍价格牌 + UGG雪地靴和货架", "후킹에 \"9,900원\"과 \"신상 어그\"가 멘트로 들린다": "开场台词里能听到\"9,900韩元\"和\"新款UGG雪地靴\"", "인테리어 내부 컷 + 어그 2~3개 + 매대샷이 있다": "有店内装修镜头 + 2~3双UGG雪地靴 + 货架镜头", "어그 착샷 2~3컷이 있다": "有2~3个UGG雪地靴上脚镜头", "9,900원 가격표와 어그가 한 화면에 잡힌 컷이 있다": "有9,900韩元价格牌和UGG雪地靴同框的镜头", "신상 어그가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "有2~3个新款UGG雪地靴拍得最好看的场景", "어그 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "3双UGG雪地靴介绍各2~3个镜头，混合构图，搭配2~3套裙装·裤装穿搭出镜", "후킹 자막에 \"9,900원\"과 \"신상 어그\"가 크게 보인다": "开场字幕里\"9,900韩元\"和\"新款UGG雪地靴\"字体够大够醒目", "간판/외관 → 내부 와이드 → 어그 매대 3컷이 있다": "有招牌/外观 → 店内全景 → UGG雪地靴货架 3个镜头", "어그 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "有2~3个不露脸的下半身UGG雪地靴上脚镜头", "신상 어그 전신 착샷 → 클로즈업 순으로 있다": "有新款UGG雪地靴全身上脚 → 特写的顺序", "어그 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "UGG雪地靴上脚镜头请混合使用以下构图。点击图片可放大查看。", "어그 4종 착용 비교": "4款UGG雪地靴上脚对比", "로맨틱무브 우먼 어그": "Romantic Move 女士UGG雪地靴", "29CM 직원 어그": "29CM员工UGG雪地靴", "레이스업 어그": "绑带UGG雪地靴", "레이스업·셔링 어그 매장 착샷": "绑带·褶皱UGG雪地靴店内上脚", "khiho 애착어그 착용샷 · 29.9만": "khiho 本命UGG上脚图 · 29.9万", "직장인 겨울 어그 · 53.1만": "上班族冬季UGG雪地靴 · 53.1万", "1 · 페탈 커스텀 멀티웨이 롱어그": "1 · 花瓣定制多穿法长筒UGG雪地靴", "1 · 놀킨 키높이 바이커 투웨이 미들어그": "1 · 놀킨 增高机车两穿中筒UGG雪地靴", "2 · 카민스 키높이 비율 보정 롱어그": "2 · 카민스 增高修饰比例长筒UGG雪地靴", "1 · 디케인 폴딩 무스탕 롱어그": "1 · 디케인 翻折羊羔毛长筒UGG雪地靴", "2 · 풀문 키높이 퍼안감 방한 어그": "2 · 풀문 增高毛绒内里保暖UGG雪地靴", "쪼그려 앉아 스웨이드 미들 어그 주름 강조": "蹲着突出麂皮中筒UGG雪地靴的褶皱", "소파에 다리 꼬고 앉음, 어그 클로즈업": "在沙发上跷二郎腿，UGG雪地靴特写", "다리 꼬고 앉음, 브라운 플랫폼 어그 측면 클로즈업": "跷二郎腿坐着，棕色厚底UGG雪地靴侧面特写", "무릎 모으고 앉음, 브라운·블랙 어그 나란히": "双膝并拢坐着，棕色·黑色UGG雪地靴并排", "베이지 롱어그 정면 하체": "米色长筒UGG雪地靴正面下半身", "반바지 + 스트랩 어그 정면 하체": "短裤 + 绑带UGG雪地靴正面下半身", "스커트 + 하네스 어그 사선 정면": "半裙 + 束带UGG雪地靴斜前方", "야외 벽 앞, 미니스커트 + 슬라우치 어그 정면 (머리 제외)": "户外墙前，迷你裙 + 堆堆款UGG雪地靴正面（不拍头部）", "NEGATIVE THREE 폴딩 레이스업 어그 정면 클로즈업": "NEGATIVE THREE 翻折绑带UGG雪地靴正面特写", "레이스업 어그, 위에서 내려다본 정면 클로즈업": "绑带UGG雪地靴，从上往下俯拍的正面特写", "블랙 원피스 + 레이스업 어그 정면 하체": "黑色连衣裙 + 绑带UGG雪地靴正面下半身", "블랙 원피스 + 슬라우치 어그 정면, 알부 숨겨주는 자막": "黑色连衣裙 + 堆堆款UGG雪地靴正面，配遮小腿肉字幕", "KHIHO 어그, 낮은 앵글 측면 하체": "KHIHO UGG雪地靴，低角度侧面下半身", "JILL 플랫폼 롱어그 측면 하체": "JILL 厚底长筒UGG雪地靴侧面下半身", "레더 스커트 + 브라운 플랫폼 어그, 측면 하체": "皮裙 + 棕色厚底UGG雪地靴，侧面下半身", "ATHE ACC 롱어그 사선 측면": "ATHE ACC 长筒UGG雪地靴斜侧面", "한쪽 다리 들고 어그 잡은 측면": "抬起一条腿手扶UGG雪地靴的侧面", "청바지 롤업 + 어그 측면 하체": "牛仔裤卷边 + UGG雪地靴侧面下半身", "폴딩 레이스업 어그 뒷면, 뒤 레이스업 디테일": "翻折绑带UGG雪地靴背面，后侧绑带细节", "셔링 어그 뒷면, 뒤 끈 디테일 자막": "褶皱UGG雪地靴背面，后侧系带细节字幕"}, "jp": {"착한구두 릴스 촬영 가이드": "CHAAKAN（착한구두） リール撮影ガイド", "큐레이션": "キュレーション", "어그": "UGGブーツ", "인플루언서": "インフルエンサー", "부츠": "ブーツ", "키높이": "身長アップ", "착한구두 · 인플루언서 릴스 · FW 오프라인": "CHAAKAN（착한구두） · インフルエンサーリール · FW オフライン", "FW 신상 부츠": "FW 新作ブーツ", "2026신상 겨울어그": "2026新作 冬のUGGブーツ", "인플루언서 · 부츠": "インフルエンサー · ブーツ", "인플루언서 · 키높이": "インフルエンサー · 身長アップ", "인플루언서 · 어그": "インフルエンサー · UGGブーツ", "정보성 버전": "情報系バージョン", "⚠ 주의사항": "⚠ 注意事項", "부츠는 반드시": "ブーツは必ず", "부츠 촬영 예시컷": "ブーツ撮影の参考カット", "을 보고 같은 구도로 촬영해 주세요.": "を見て、同じ構図で撮影してください。", "예시컷은": "参考カットは", "이 가이드 맨 아래 5번 항목": "このガイドの一番下・5番の項目", "에 있습니다.": "にあります。", "예시컷 바로 보기 ↓": "参考カットをすぐ見る ↓", "장면 순서": "シーン構成", "장면 1": "シーン1", "후킹": "フック", "0.0–5.1초": "0.0–5.1秒", "· @z___meme · 부츠 컷 · 기준": "· @z___meme · ブーツカット · 基準", "\"여러분 진짜 개 야르한 부츠 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 부츠거든요\"": "\"みんな、めっちゃヤバいブーツの名店教えるね。KHIHOってブランドで、この子が私のレジェンド級の愛用ブーツなの\"", "0.0–3.0초": "0.0–3.0秒", "· @seoul__log · 인테리어 컷": "· @seoul__log · インテリアカット", "\"아니 성수동에 신발을 9,900원에 파는 미친 곳 찾았어요\"": "\"ちょっと待って、聖水洞で靴を9,900ウォンで売ってるヤバいお店見つけた\"", "3.0–5.7초": "3.0–5.7秒", "· @seoul__log · 매대 컷": "· @seoul__log · 陳列棚カット", "\"1층 쇼룸부터 너무 예쁜데 디자인이 다양해서\"": "\"1階のショールームからもう可愛いし、デザインもいろいろあって\"", "멘트 1": "セリフ1", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 부츠 나온 거 아세요?\"": "\"（Temu / ダイソー）より安い9,900ウォンの靴屋さんで新作ブーツ出たの知ってる？\"", "멘트 2": "セリフ2", "\"(핀터 / 발렌시아가 등 명품)맛 부츠 9,900원 신발가게 신상 부츠\"": "\"（Pinterest / Balenciagaなどハイブランド）っぽいブーツ、9,900ウォンの靴屋さんの新作ブーツ\"", "필수": "必須", "\"명품\"이라고만 하지 않고": "「ハイブランド」とだけ言わず、", "발렌시아가 등 실제 명품 브랜드 이름을 반드시 언급": "Balenciagaなど実際のハイブランド名を必ず挙げて", "한다.": "ください。", "멘트 3": "セリフ3", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 부츠\"": "\"（脚が長く見える / 体型カバー）9,900ウォンの靴屋さんの新作ブーツ\"", "매장 인테리어 내부 컷 + 예쁜 부츠": "店内インテリアのカット＋可愛いブーツ", "2~3개": "2〜3足", "+ 매대샷.": "＋陳列棚ショット。", "선택": "任意", "후킹 멘트에": "フックのセリフに", "인플루언서 리액션·1인칭 멘트": "インフルエンサーのリアクション・一人称のセリフ", "(\"제 애착 부츠\" 등)를 덧붙여도 된다.": "（\"私の愛用ブーツ\"など）を加えてもOKです。", "장면 2": "シーン2", "유행 부츠": "トレンドブーツ", "5.2–7.4초": "5.2–7.4秒", "· @z___meme · 접어 신는 부츠": "· @z___meme · 折り返して履くブーツ", "\"진짜 예쁜데 편하기까지 해서 거의 맨날 신는데\"": "\"ほんとに可愛いのに履き心地までいいから、ほぼ毎日履いてるんだけど\"", "7.4–9.3초": "7.4–9.3秒", "· @z___meme · 신상 롱부츠": "· @z___meme · 新作ロングブーツ", "\"신상들도 너무 예뻐서 바로 구경 왔어요\"": "\"新作もめっちゃ可愛くて、すぐ見に来ちゃった\"", "3.7–12.0초": "3.7–12.0秒", "· @hanzzi._s2 · 부츠 착샷 앞·옆·뒤": "· @hanzzi._s2 · ブーツ着用ショット 前・横・後ろ", "\"첫 번째는 폴딩 포인트가 너무 예쁜 부츠예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"1足目は折り返しポイントがめっちゃ可愛いブーツ。脚のラインすごく綺麗に見えるでしょ？珍しい色味と質感で完全に冬の女。後ろのレースアップのディテールまでほんとヤバい\"", "멘트 예시": "セリフ例", "\"요즘 유행하는 부츠 다 있어요\"": "\"今流行ってるブーツ、全部ここにあるよ\"", "\"예쁜데 발까지 편한 부츠들이 다 있어요\"": "\"可愛いのに足までラクなブーツが全部そろってる\"", "\"발 편하고 예쁜 부츠 찾고 있었으면 여기 다 있어요\"": "\"足がラクで可愛いブーツを探してたなら、全部ここにあるよ\"", "\"예쁜 부츠들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"可愛いブーツがどれも履き心地いいから、選びながら目移りしちゃった\"", "\"유행하는 스타일 다 있고 신어보면 진짜 편해요\"": "\"流行りのスタイルが全部あって、履いてみるとほんとにラク\"", "\"티 안 나고 발 편한 키높이 부츠 여기 다 있어요\"": "\"バレずに足もラクな厚底ブーツ、ここに全部あるよ\"", "\"비율 좋아 보이는 키높이 부츠 여기 다 있어요\"": "\"スタイルが良く見える身長盛れブーツ、ここに全部あるよ\"", "\"키높이인데 발도 편하고 예쁜 부츠 다 있어요\"": "\"身長盛れるのに足もラクで可愛いブーツ、全部あるよ\"", "부츠 착샷": "ブーツ着用ショット", "2~3컷, 빠르게": "2〜3カット、テンポよく", "키높이 비포·애프터 소구": "身長アップのビフォー・アフター訴求", "를": "を", "장면 2 또는 장면 5 중 하나에 반드시": "シーン2またはシーン5のどちらかに必ず", "넣는다. 신기 전·후 비율 비교 컷 +": "入れてください。履く前・後のスタイル比較カット＋", "자막에 수치를 반드시 표기": "テロップに数値を必ず表記", "한다. 예:": "してください。例：", "등. 숫자가 있어야 효과가 명확하게 전달된다.": "など。数字があることで効果がはっきり伝わります。", "@chxxchxx_1 × @hei183.167_official · \"숨겨진 7cm 찾아주는 신발···\" · \"+7cm!\" 자막으로 신기 전·후 전신 비교": "@chxxchxx_1 × @hei183.167_official · \"隠れた7cmを見つけてくれる靴···\" · \"+7cm!\" のテロップで履く前・後の全身比較", "@neoyse0o × @hei183.167_official · \"티 안 나게 키 커지는 신발···\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"バレずに背が高くなる靴···\" · 163cm vs 170cm のテロップでスタイルの差を比較", "장면 3": "シーン3", "9,900원 아카이브존": "9,900ウォン アーカイブゾーン", "7.6–11.8초": "7.6–11.8秒", "\"지하로 내려가면 9,900원 존이 있는데 이게 다 9,900원이라 완전 눈 돌아갔어요\"": "\"地下に降りると9,900ウォンゾーンがあって、これ全部9,900ウォンだから完全に目移りしちゃった\"", "멘트": "セリフ", "\"9,900원 아카이브존까지\"": "\"9,900ウォンのアーカイブゾーンまで\"", "9,900원 가격표 + 부츠": "9,900ウォンの値札＋ブーツ", "이 한 화면에 같이 보이게. 아카이브존 매대 컷.": "が同じ画面に一緒に映るように。アーカイブゾーンの陳列棚カット。", "금지": "NG", "아카이브존 장소(공간) 자체를 찍지 않는다.": "アーカイブゾーンの場所（空間）そのものは撮らないでください。", "가격표와 부츠, 매대만 잡는다.": "値札とブーツ、陳列棚だけを撮ってください。", "장면 4": "シーン4", "신상 부츠": "新作ブーツ", "23.2–27.3초": "23.2–27.3秒", "· @z___meme · 앉아서 → 부츠 들고": "· @z___meme · 座って → ブーツを手に持つ", "화면 글자: \"쇠맛도 있긔\" → \"부츠 탈부착돼서 숏으로도 신을 수 있음\"": "画面テキスト：\"メタル感もあるよ〜\" → \"ブーツが取り外しできてショートでも履ける\"", "4.2–11.4초": "4.2–11.4秒", "· @da__chaerop · 앉아서 부츠 접어 신는 컷": "· @da__chaerop · 座ってブーツを折り返して履くカット", "화면 글자: \"미들 부츠가 돼요!\"": "画面テキスト：\"ミドルブーツになる！\"", "\"신상으로 나온 부츠가 찐인데\"": "\"新作で出たブーツがガチなんだけど\"", "부츠가 가장 예쁘게 잘 나온 장면 2~3개": "ブーツが一番可愛く映っているシーン2〜3個", "장면 5": "シーン5", "부츠 소개 · 3개": "ブーツ紹介 · 3足", "27.4–29.2초": "27.4–29.2秒", "· @z___meme · 거울 전신 착샷 · 기준": "· @z___meme · 鏡で全身着用ショット · 基準", "\"힙하죠? 저 힙하죠? 네 감사합니다\"": "\"イケてるでしょ？私イケてるでしょ？はい、ありがとうございます\"", "5.5–11.5초": "5.5–11.5秒", "· @banjuiya · 야외 전신 착샷": "· @banjuiya · 屋外で全身着用ショット", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 부츠 클로즈업 → 전신 순.": "セリフなし · 音楽＋画面テキスト。壁の前で全身 → ブーツのアップ → 全身の順。", "16.3–19.3초": "16.3–19.3秒", "· @z___meme · 슬라우치 부츠 착샷": "· @z___meme · スラウチブーツ着用ショット", "\"아 근데 사실대로 말하자면 사실 제 원픽은 이거였는데\"": "\"あ、でも正直に言うと、実は私のイチ推しはこれだったんだけど\"", "아래": "下の", "부츠 정보": "ブーツ情報", "의 설명 포인트를 부츠마다 1~2개 말한다. 부츠 3개.": "の説明ポイントを、ブーツごとに1〜2個話してください。ブーツは3足。", "키높이 소구점 · 부츠마다 1~2개 골라 멘트": "身長アップの訴求ポイント · ブーツごとに1〜2個選んでセリフに", "비율이 달라진다": "スタイルが変わる", "굽이 숨겨져 있어 티 안 나고 자연스럽다": "ヒールが隠れているのでバレずに自然", "쿠션이 푹신해서 발이 편하다": "クッションがふかふかで足がラク", "기본 구성 · 3개": "基本構成 · 3足", "페탈 커스텀 멀티웨이 롱부츠": "페탈 カスタムマルチウェイ ロングブーツ", "75,900원": "75,900ウォン", "블래티 슬라우치 부츠": "블래티 スラウチブーツ", "브라운 · 기장 숏/롱 택1": "ブラウン · 丈はショート/ロングから1つ選択", "키높이 택1": "身長アップから1つ選択", "놀킨 미들부츠 69,900원 또는 카민스 롱부츠 79,900원": "놀킨 ミドルブーツ 69,900ウォン または 카민스 ロングブーツ 79,900ウォン", "키작녀 버전 · 3개": "低身長さんバージョン · 3足", "놀킨 키높이 바이커 투웨이 미들부츠": "놀킨 身長アップ バイカー ツーウェイ ミドルブーツ", "69,900원": "69,900ウォン", "카민스 키높이 비율 보정 롱부츠": "카민스 身長アップ スタイル補正 ロングブーツ", "79,900원": "79,900ウォン", "종아리 커버 택1": "ふくらはぎカバーから1つ選択", "페탈 롱부츠 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "페탈 ロングブーツ 75,900ウォン または 블래티 スラウチ ブラウン（丈は1つ選択）", "어그 구성 · 3개": "UGGブーツ構成 · 3足", "디케인": "디케인", "풀문": "풀문", "모렌트": "모렌트", "3개": "3足", ". 전신컷은 거울 착샷 아니어도 됨.": "。全身カットは鏡での着用ショットでなくてもOK。", "1개당 2~3컷": "1足につき2〜3カット", "앉아서 · 앞에서 · 옆에서 · 전신": "座って · 前から · 横から · 全身", "구도를 섞어서 찍는다 (한 부츠에 같은 구도만 반복하지 않는다). 구도 예시는": "の構図を混ぜて撮影してください（1足で同じ構図ばかり繰り返さないこと）。構図の例は", "5. 부츠 촬영 예시구도": "5. ブーツ撮影の参考構図", "릴스 한 편 안에": "リール1本の中に", "앉아서 · 앞에서 · 옆에서 · 전신 네 구도가 모두": "座って · 前から · 横から · 全身 の4つの構図すべてが", "들어가야 한다.": "入っている必要があります。", "겨울 코디와 조합": "冬コーデと組み合わせて", "해서 신는다 (바지를 부츠 안에 넣어 신기, 코트와 함께 등).": "履いてください（パンツをブーツにインする、コートと合わせる など）。", "착장 2~3개 준비": "コーデを2〜3パターン用意", ", 스커트·바지 연출 다양하게.": "し、スカート・パンツでいろいろな見せ方を。", "참고": "参考", "종아리 커버 제품과 키높이 제품에서 섞어 고르면 소구점이 겹치지 않는다.": "ふくらはぎカバー系と身長アップ系から混ぜて選ぶと、訴求ポイントが重なりません。", "키높이 제품 2개 + 종아리 커버 1개 조합이면 체형 보정 소구점이 집중된다.": "身長アップ系2足＋ふくらはぎカバー1足の組み合わせなら、体型カバーの訴求ポイントに集中できます。", "장면 2에서 키높이 비포·애프터 소구를 안 했다면 이 장면에서 반드시 넣는다. 신기 전·후 전신 비교 컷 +": "シーン2で身長アップのビフォー・アフター訴求をしていない場合は、このシーンで必ず入れてください。履く前・後の全身比較カット＋", "자막에 수치 표기 필수": "テロップに数値表記は必須", "(예:": "（例：", "). (장면 2 ↔ 장면 5 중 하나에 반드시 포함)": "）。（シーン2 ↔ シーン5のどちらかに必ず入れる）", "@neoyse0o × @hei183.167_official · \"비율의 중요성을 다시 한 번 느끼다\" · 163cm vs 170cm 자막으로 비율 차이 비교": "@neoyse0o × @hei183.167_official · \"スタイルの大切さを改めて実感\" · 163cm vs 170cm のテロップでスタイルの差を比較", "@neoyse0o × @hei183.167_official · \"깔창이 이~~만큼인데 다 숨겨져 있어서\" · 두꺼운 키높이 깔창 클로즈업으로 숨겨진 굽 소구": "@neoyse0o × @hei183.167_official · \"インソールがこ〜んなに厚いのに全部隠れてて\" · 厚いシークレットインソールのアップで隠れたヒールを訴求", "장면 6": "シーン6", "마무리 · CTA": "締め · CTA", "15.0–17.3초": "15.0–17.3秒", "· @seoul__log · 계산 + 쇼핑백": "· @seoul__log · 会計＋ショッパー", "\"친구한테 공유하고 한번 가보세요\"": "\"友達にシェアして、ぜひ一度行ってみて\"", "3.4–5.0초": "3.4–5.0秒", "· @hey_jihye__ · 매장 입구, 간판": "· @hey_jihye__ · 店舗入口、看板", "멘트 · 자유": "セリフ · 自由", "매장 방문을 유도하는 말이면 자유. 예: \"다른 신상도 많으니 꼭 들러보세요\"": "来店を促す言葉なら自由です。例：\"他の新作もたくさんあるから、ぜひ寄ってみて\"", "매장 입구 컷 (간판이 보이게) + 계산 + 쇼핑백 들고 나가는 컷 등.": "店舗入口のカット（看板が見えるように）＋会計＋ショッパーを持って出るカット など。", "@친구 태그 등 방문 유도는 자유.": "@友達タグ付けなど、来店の促し方は自由です。", "썸네일 및 초반 3초 장면 예시": "サムネイル＆冒頭3秒のシーン例", "아래 3가지 유형 중 하나로 잡는다.": "下の3タイプのうち1つで撮ってください。", "문구 예시 1": "テキスト例1", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상부츠": "（3フロア規模）9,900ウォン、靴界の（ダイソー / Temu）新作ブーツ", "문구 예시 2": "テキスト例2", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상부츠": "（ダイソー / Temu）より安い9,900ウォン（3フロア規模）靴屋さんの新作ブーツ", "문구 예시 3": "テキスト例3", "부츠 1개 가격에 10개 · 3층규모 9,900원 신발가게": "ブーツ1足の値段で10足 · 3フロア規模の9,900ウォン靴屋さん", "후킹 소구점 · 자막 키워드": "フックの訴求ポイント · テロップのキーワード", "— 계정 무드와 소구점에 맞게 2~3개 조합": "— アカウントの雰囲気と訴求ポイントに合わせて2〜3個を組み合わせ", "매장소구": "店舗訴求", "3층규모": "3フロア規模", "가격소구": "価格訴求", "9,900원 · 1만원이하 · 테무/다이소보다 저렴한 · 1개 가격으로 10개 구매 가능한": "9,900ウォン · 1万ウォン以下 · Temu/ダイソーより安い · 1足分の値段で10足買える", "체형교정": "体型カバー", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 부츠추천": "芸能人スタイル（スタイルが良く見える） · ふくらはぎカバー（ふくらはぎの筋肉カバー） · 脚が長く見える · 下半身太めさんにおすすめブーツ", "계절소구": "季節訴求", "겨울코디 부츠추천 · 겨울(맛) 신상 부츠 · 종아리커버 부츠 · FW신상": "冬コーデにおすすめブーツ · 冬（っぽい）新作ブーツ · ふくらはぎカバーブーツ · FW新作", "무드소구": "ムード訴求", "핀터레스트맛 · 명품(직접언급)맛": "Pinterestっぽい · ハイブランド（名前を直接出す）っぽい", "키작녀소구": "低身長さん訴求", "1. 부츠 착용샷 (거울샷 포함) · 부츠가 예쁘게 잘 나온 사진": "1. ブーツ着用ショット（鏡ショット含む）· ブーツが可愛く映っている写真", "29.9만": "29.9万", "거울샷": "鏡ショット", "2. 예쁜 부츠 2~3개 모아둔 컷": "2. 可愛いブーツを2〜3足並べたカット", "62.4만": "62.4万", "119.4만": "119.4万", "3. 신상 부츠가 진열된 매대 컷": "3. 新作ブーツが並んだ陳列棚カット", "53.1만": "53.1万", "0.0–5.7초": "0.0–5.7秒", "· @seoul__log · 인테리어 컷 + 매대 컷": "· @seoul__log · インテリアカット＋陳列棚カット", "· \"명품관에서 본 것 같은 디자인 만원대\" (0~5초)": "· \"ハイブランドのお店で見たようなデザインが1万ウォン台\" （0〜5秒）", "· @banjuiya · 대사 없음 · 음악 + 화면 글자": "· @banjuiya · セリフなし · 音楽＋画面テキスト", "벽 앞 전신 → 부츠 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "壁の前で全身 → ブーツのアップ → 全身の順。情報系バージョンの基準トーン", "구도만 참고. 멘트는 정보 톤으로 바꾼다": "構図だけ参考に。セリフは情報系のトーンに変えてください", "· @hanzzi._s2 · 앞·옆·뒤 착샷": "· @hanzzi._s2 · 前・横・後ろの着用ショット", "\"성수에 안가면\" · 신발 들고있는 장면 → \"생긴 거 아세요?\"까지": "\"聖水に行かないと\" · 靴を手に持っているシーン → \"できたの知ってる？\"まで", "장면필수": "シーン必須", "① 부츠가 예쁘게 잘 나온 장면": "① ブーツが可愛く映っているシーン", "— 착용샷 · 들고있는샷 · 매대샷 등": "— 着用ショット · 手に持ったショット · 陳列棚ショット など", "② 신상 부츠가 깔려있는 매대샷": "② 新作ブーツがずらっと並んだ陳列棚ショット", "③ 내부 인테리어": "③ 店内インテリア", "— 매장이 크고 예쁘게 잘 나온 영상": "— 店舗が広く綺麗に映っている映像", "자막필수": "テロップ必須", "① 가격 9,900원 소구": "① 価格9,900ウォンの訴求", "예시 1": "例1", "9,900원 신발가게 신상 부츠 나왔어요": "9,900ウォンの靴屋さんで新作ブーツ出ました", "예시 2": "例2", "부츠 9,900원부터 구매 가능": "ブーツが9,900ウォンから買える", "예시 3": "例3", "부츠 1개 가격에 10개 구매 가능": "ブーツ1足の値段で10足買える", "인테리어 소구": "インテリア訴求", "— 백화점 같은 인테리어에 3층 규모": "— デパートのようなインテリアで3フロア規模", "9,900원 증명 · 아카이브존": "9,900ウォンの証明 · アーカイブゾーン", "\"지하로 내려가면 9,900원 존이 있는데\"": "\"地下に降りると9,900ウォンゾーンがあって\"", "멘트·자막": "セリフ・テロップ", "9,900원 아카이브존 부츠가 전부 9,900원": "9,900ウォン アーカイブゾーン ブーツが全部9,900ウォン", "(신상 부츠 저렴하고 예쁘다)": "（新作ブーツが安くて可愛い）", "신상 부츠 착용샷 빠르게 2~3개": "新作ブーツの着用ショットをテンポよく2〜3個", "부츠 촬영 예시구도": "ブーツ撮影の参考構図", "참고.": "を参考にしてください。", "레퍼런스 · 디케인 롱어그": "参考 · 디케인 ロングUGGブーツ", "레퍼런스 · 풀문 키높이 어그": "参考 · 풀문 身長アップUGGブーツ", "레퍼런스 · 모렌트 뮬어그": "参考 · 모렌트 ミュールUGGブーツ", ". 얼굴 없이 하체 위주, 전신컷은 얼굴을 폰으로 가리거나 프레임 밖.": "。顔なしで下半身中心、全身カットは顔をスマホで隠すかフレームの外に。", "장면 7": "シーン7", "마무리 · 매장 정보": "締め · 店舗情報", "장면": "シーン", "부츠 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱부츠, 블래티 슬라우치 부츠 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 부츠 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": "紹介するブーツ3足は、基本は 페탈 カスタムマルチウェイ ロングブーツ、블래티 スラウチブーツ ブラウン（丈は1つ選択）＋身長アップ系から1足を選ぶ構成です。背が低めのインフルエンサーは、身長アップ系2足＋페탈/블래티 から1足に変更してください。ブーツの説明をセリフで話し、冬コーデと組み合わせてください（パンツをブーツにイン など）。", "종아리 커버 제품 · 장면": "ふくらはぎカバー製品 · シーン", "부츠 소개": "ブーツ紹介", "1 · 페탈 커스텀 멀티웨이 롱부츠 ·": "1 · 페탈 カスタムマルチウェイ ロングブーツ ·", "접어 신는 부츠": "折り返して履くブーツ", "종아리 커버": "ふくらはぎカバー", "요즘 유행하는 접어 신는 부츠 (2가지 코디 가능)": "今流行りの折り返して履くブーツ（2通りのコーデが可能）", "종아리 커버 가능 (체형 보정)": "ふくらはぎカバーができる（体型カバー）", "2 · 블래티 슬라우치 부츠": "2 · 블래티 スラウチブーツ", "통이 넓어 다리가 얇아 보임": "筒が太めで脚が細く見える", "기장 · 숏, 롱 2개 버전": "丈 · ショート、ロングの2バージョン", "재질 · 스웨이드, 레더 2개 버전": "素材 · スエード、レザーの2バージョン", "키높이 라인 · 7.5cm UP · 장면": "身長アップライン · 7.5cm UP · シーン", "1 · 놀킨 키높이 바이커 투웨이 미들부츠 ·": "1 · 놀킨 身長アップ バイカー ツーウェイ ミドルブーツ ·", "7.5cm 키높이": "7.5cm 身長アップ", "다리 길어 보임, 비율 좋아 보임 (키 작은 분, 체형 보정)": "脚が長く見えてスタイルが良く見える（背が低めの方、体型カバーに）", "7.5cm 키높이 굽": "7.5cm 身長アップヒール", "편한 착화감": "ラクな履き心地", "버클 포인트": "バックルがポイント", "2 · 카민스 키높이 비율 보정 롱부츠 ·": "2 · 카민스 身長アップ スタイル補正 ロングブーツ ·", "장면 6 어그 소개 3개. 각 제품 설명 포인트를 1~2개 멘트로 말하고, 겨울 코디와 조합한다.": "シーン6 UGGブーツ紹介3足。各製品の説明ポイントを1〜2個セリフで話し、冬コーデと組み合わせてください。", "어그 라인 · 장면 6 제품 소개": "UGGブーツライン · シーン6 製品紹介", "1 · 디케인 롱어그": "1 · 디케인 ロングUGGブーツ", "롱어그 유행이 돌아왔다": "ロングUGGブーツのトレンドが戻ってきた", "코디매칭": "コーデの合わせ方", "트레이닝에 신어도 꾸안꾸 힙함": "ジャージに合わせてもこなれ感があっておしゃれ", "바지에 넣어 입을 수 있음": "パンツをインして履ける", "반바지나 치마 코트에 잘 어울림": "ショートパンツやスカート、コートによく合う", "접어 신을 수 있어서 1개로 숏·미디움·롱 다양한 스타일 연출 가능": "折り返して履けるので、1足でショート・ミディアム・ロングといろいろなスタイルが楽しめる", "한겨울에 정말 따듯함": "真冬でも本当に暖かい", "체형보정효과)": "体型カバー効果）", "종아리 싹 가려져서 말라보이고 다리 길어보임": "ふくらはぎがすっぽり隠れて細見え＆脚長見え", "레퍼런스 ↗": "参考 ↗", "2 · 풀문 키높이 어그": "2 · 풀문 身長アップUGGブーツ", "어그의 기본(정석)": "UGGブーツの定番（王道）", "키높이 7cm 통굽 (굽이 안쪽에 숨겨져 있어 티 안 남)": "身長アップ7cmの厚底（ヒールが内側に隠れていてバレない）", "티 안 나게 비율 좋아보임, 다리 길어보임, 다리 예뻐보임": "バレずにスタイルアップ、脚長見え、脚が綺麗に見える", "안쪽 전체가 퍼안감": "内側全体がファー裏地", "색상 4가지": "カラー4色", "어디에 신어도 잘 어울림": "何に合わせても似合う", "3 · 모렌트 뮬어그": "3 · 모렌트 ミュールUGGブーツ", "강민경 스타일 · 버켄스탁 저렴이": "カン・ミンギョン風 · ビルケンシュトックのプチプラ版", "겨울에 신고 벗기 편함": "冬でも脱ぎ履きしやすい", "안쪽 전체 털안감이라 따듯함": "内側全体がボア裏地で暖かい", "통굽 6.5cm인데 가볍고 착화감 편함": "厚底6.5cmなのに軽くて履き心地ラク", "키 작녀들 키 보완, 비율 좋아보임, 다리 길어보임": "低身長さんの身長をカバー、スタイルアップ、脚長見え", "뒤에 스트랩 사이즈 조절 가능해서 안정감 있는 착화감": "後ろのストラップでサイズ調整できるので安定した履き心地", "어디에 매치해도 귀여움": "何に合わせても可愛い", "금지 모아보기": "NGまとめ", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 부츠, 매대만 찍는다": "アーカイブゾーンの場所（空間）そのものを撮る · 値札＋ブーツ、陳列棚だけを撮ってください", "납품 전 체크리스트": "納品前チェックリスト", "후킹에 \"9,900원\"과 \"신상 부츠\"가 멘트로 들린다": "フックで \"9,900ウォン\" と \"新作ブーツ\" がセリフで聞こえる", "인테리어 내부 컷 + 부츠 2~3개 + 매대샷이 있다": "インテリアの店内カット＋ブーツ2〜3足＋陳列棚ショットがある", "부츠 착샷 2~3컷이 있다": "ブーツ着用ショットが2〜3カットある", "9,900원 가격표와 부츠가 한 화면에 잡힌 컷이 있다": "9,900ウォンの値札とブーツが同じ画面に映ったカットがある", "아카이브존 장소 전경 컷이 없다": "アーカイブゾーンの場所全体を映したカットがない", "신상 부츠가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "新作ブーツが一番可愛く映っているシーンが2〜3個ある", "부츠 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "紹介するブーツ3足がそれぞれ2〜3カット、構図を混ぜてスカート・パンツの2〜3コーデと一緒に映っている", "릴스 안에 앉아서·앞에서·옆에서·전신 네 구도가 모두 있다": "リールの中に 座って・前から・横から・全身 の4構図がすべてある", "매장 입구(간판) 컷과 계산 + 쇼핑백 컷이 있다": "店舗入口（看板）のカットと、会計＋ショッパーのカットがある", "후킹 자막에 \"9,900원\"과 \"신상 부츠\"가 크게 보인다": "フックのテロップに \"9,900ウォン\" と \"新作ブーツ\" が大きく見える", "간판/외관 → 내부 와이드 → 부츠 매대 3컷이 있다": "看板/外観 → 店内ワイド → ブーツの陳列棚 の3カットがある", "부츠 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "ブーツ着用ショット2〜3カットが、顔なしの下半身構図である", "층별 매대 컷이 있다": "フロアごとの陳列棚カットがある", "신상 부츠 전신 착샷 → 클로즈업 순으로 있다": "新作ブーツの全身着用ショット → アップ の順である", "인플루언서 얼굴이 없다": "インフルエンサーの顔が映っていない", "부츠 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "ブーツ着用ショットは下の構図を混ぜて撮影してください。写真をタップすると拡大されます。", "앉아서 찍은 컷": "座って撮ったカット", "7컷": "7カット", "링크 없음": "リンクなし", "앞에서 찍은 컷": "前から撮ったカット", "10컷": "10カット", "옆에서 찍은 컷": "横から撮ったカット", "6컷": "6カット", "전신컷": "全身カット", "4컷": "4カット", "뒤에서 찍은 컷": "後ろから撮ったカット", "2컷": "2カット", "출처 링크": "出典リンク", "내용": "内容", "링크": "リンク", "부츠 4종 착용 비교": "ブーツ4種の着用比較", "로맨틱무브 우먼 부츠": "ロマンティックムーブ ウィメンズブーツ", "29CM 직원 부츠": "29CM スタッフのブーツ", "레이스업 부츠": "レースアップブーツ", "안 흔한 겨울 신발 추천 (NEGATIVE THREE)": "珍しい冬の靴おすすめ（NEGATIVE THREE）", "올 겨울 High Boots 추천": "この冬の High Boots おすすめ", "레이스업·셔링 부츠 매장 착샷": "レースアップ・シャーリングブーツの店内着用ショット", "+7cm 비포·애프터 비교 컷": "+7cm ビフォー・アフター比較カット", "163cm→170cm 비율 비교 컷": "163cm→170cm スタイル比較カット", "깔창이 이~~만큼인데 다 숨겨져 있어서": "インソールがこ〜んなに厚いのに全部隠れてて", "khiho 애착부츠 착용샷 · 29.9만": "khiho 愛用ブーツの着用ショット · 29.9万", "안 흔한 겨울 신발 거울샷": "珍しい冬の靴の鏡ショット", "착한구두 매장 거울샷": "CHAAKAN（착한구두）店舗の鏡ショット", "9900원 신발계의 다이소 · 62.4만": "9900ウォン、靴界のダイソー · 62.4万", "공주님들 지금 당장 모여 · 119.4만": "お姫様たち今すぐ集合 · 119.4万", "직장인 겨울 부츠 · 53.1만": "会社員の冬ブーツ · 53.1万", "1 · 페탈 커스텀 멀티웨이 롱부츠": "1 · 페탈 カスタムマルチウェイ ロングブーツ", "1 · 놀킨 키높이 바이커 투웨이 미들부츠": "1 · 놀킨 身長アップ バイカー ツーウェイ ミドルブーツ", "2 · 카민스 키높이 비율 보정 롱부츠": "2 · 카민스 身長アップ スタイル補正 ロングブーツ", "1 · 디케인 폴딩 무스탕 롱부츠": "1 · 디케인 折り返しムートン ロングブーツ", "2 · 풀문 키높이 퍼안감 방한 부츠": "2 · 풀문 身長アップ ファー裏地 防寒ブーツ", "3 · 모렌트 퍼안감 플랫폼 클로그 뮬": "3 · 모렌트 ファー裏地 厚底クロッグミュール", "바닥에 앉아 손으로 스트랩 디테일 가리킴": "床に座って手でストラップのディテールを指さす", "쪼그려 앉아 스웨이드 미들 부츠 주름 강조": "しゃがんでスエードのミドルブーツのシワを強調", "소파에 다리 꼬고 앉음, 부츠 클로즈업": "ソファで脚を組んで座る、ブーツのアップ", "쪼그려 앉은 거울 셀카, 다리 얇아 보이는 효과 자막": "しゃがんだ鏡セルフィー、脚が細く見える効果のテロップ", "의자에 다리 꼬고 앉은 거울 셀카": "椅子で脚を組んで座った鏡セルフィー", "다리 꼬고 앉음, 브라운 플랫폼 부츠 측면 클로즈업": "脚を組んで座る、ブラウンの厚底ブーツの側面アップ", "무릎 모으고 앉음, 브라운·블랙 부츠 나란히": "膝をそろえて座る、ブラウン・ブラックのブーツを並べて", "청바지 넣입 정면 하체": "デニムをブーツインした正面の下半身", "베이지 롱부츠 정면 하체": "ベージュのロングブーツ 正面の下半身", "반바지 + 스트랩 부츠 정면 하체": "ショートパンツ＋ストラップブーツ 正面の下半身", "스커트 + 하네스 부츠 사선 정면": "スカート＋ハーネスブーツ 斜め正面", "한쪽 다리 들어 올린 정면 하체": "片脚を上げた正面の下半身", "야외 벽 앞, 미니스커트 + 슬라우치 부츠 정면 (머리 제외)": "屋外の壁の前、ミニスカート＋スラウチブーツ 正面（頭は映さない）", "NEGATIVE THREE 폴딩 레이스업 부츠 정면 클로즈업": "NEGATIVE THREE 折り返しレースアップブーツ 正面アップ", "레이스업 부츠, 위에서 내려다본 정면 클로즈업": "レースアップブーツ、上から見下ろした正面アップ", "블랙 원피스 + 레이스업 부츠 정면 하체": "ブラックワンピース＋レースアップブーツ 正面の下半身", "블랙 원피스 + 슬라우치 부츠 정면, 알부 숨겨주는 자막": "ブラックワンピース＋スラウチブーツ 正面、ふくらはぎの筋肉を隠してくれるというテロップ", "KHIHO 부츠, 낮은 앵글 측면 하체": "KHIHO ブーツ、ローアングルの側面の下半身", "JILL 플랫폼 롱부츠 측면 하체": "JILL 厚底ロングブーツ 側面の下半身", "레더 스커트 + 브라운 플랫폼 부츠, 측면 하체": "レザースカート＋ブラウンの厚底ブーツ、側面の下半身", "ATHE ACC 롱부츠 사선 측면": "ATHE ACC ロングブーツ 斜め側面", "한쪽 다리 들고 부츠 잡은 측면": "片脚を上げてブーツをつかんだ側面", "청바지 롤업 + 부츠 측면 하체": "デニムをロールアップ＋ブーツ 側面の下半身", "거울 전신 셀카, 정면": "鏡で全身セルフィー、正面", "서서 측면 전신, 얼굴 포함": "立って側面から全身、顔あり", "신발 매장 거울 전신 셀카, 얼굴 포함": "靴屋さんの鏡で全身セルフィー、顔あり", "거울 전신 셀카": "鏡で全身セルフィー", "폴딩 레이스업 부츠 뒷면, 뒤 레이스업 디테일": "折り返しレースアップブーツの背面、後ろのレースアップのディテール", "셔링 부츠 뒷면, 뒤 끈 디테일 자막": "シャーリングブーツの背面、後ろの紐のディテールのテロップ", "FW 신상 어그": "FW 新作UGGブーツ", "어그는 반드시": "UGGブーツは必ず", "어그 촬영 예시컷": "UGGブーツ撮影の参考カット", "· @z___meme · 어그 컷 · 기준": "· @z___meme · UGGブーツカット · 基準", "\"여러분 진짜 개 야르한 어그 맛집 알려드릴게요. 기호라는 브랜드고 얘가 제 레전드 애착 어그거든요\"": "\"みんな、めっちゃヤバいUGGブーツの名店教えるね。KHIHOってブランドで、この子が私のレジェンド級の愛用UGGブーツなの\"", "\"(테무 / 다이소)보다 저렴한 9,900원 신발가게 신상 어그 나온 거 아세요?\"": "\"（Temu / ダイソー）より安い9,900ウォンの靴屋さんで新作UGGブーツ出たの知ってる？\"", "\"(핀터 / 발렌시아가 등 명품)맛 어그 9,900원 신발가게 신상 어그\"": "\"（Pinterest / Balenciagaなどハイブランド）っぽいUGGブーツ、9,900ウォンの靴屋さんの新作UGGブーツ\"", "\"(다리가 길어 보이는 / 체형 보정) 9,900원 신발가게 신상 어그\"": "\"（脚が長く見える / 体型カバー）9,900ウォンの靴屋さんの新作UGGブーツ\"", "매장 인테리어 내부 컷 + 예쁜 어그": "店内インテリアのカット＋可愛いUGGブーツ", "(\"제 애착 어그\" 등)를 덧붙여도 된다.": "（\"私の愛用UGGブーツ\"など）を加えてもOKです。", "유행 어그": "トレンドUGGブーツ", "· @z___meme · 접어 신는 어그": "· @z___meme · 折り返して履くUGGブーツ", "· @z___meme · 신상 롱어그": "· @z___meme · 新作ロングUGGブーツ", "· @hanzzi._s2 · 어그 착샷 앞·옆·뒤": "· @hanzzi._s2 · UGGブーツ着用ショット 前・横・後ろ", "\"첫 번째는 폴딩 포인트가 너무 예쁜 어그예요. 다리 라인 너무 예뻐 보이죠? 흔하지 않은 색감과 텍스처가 완전 겨울 여자. 요 뒤에 레이스업 디테일까지 진짜 미쳤다\"": "\"1足目は折り返しポイントがめっちゃ可愛いUGGブーツ。脚のラインすごく綺麗に見えるでしょ？珍しい色味と質感で完全に冬の女。後ろのレースアップのディテールまでほんとヤバい\"", "\"요즘 유행하는 어그 다 있어요\"": "\"今流行ってるUGGブーツ、全部ここにあるよ\"", "\"예쁜데 발까지 편한 어그들이 다 있어요\"": "\"可愛いのに足までラクなUGGブーツが全部そろってる\"", "\"발 편하고 예쁜 어그 찾고 있었으면 여기 다 있어요\"": "\"足がラクで可愛いUGGブーツを探してたなら、全部ここにあるよ\"", "\"예쁜 어그들이 다 편하기까지 해서 고르다 눈 돌아갔어요\"": "\"可愛いUGGブーツがどれも履き心地いいから、選びながら目移りしちゃった\"", "\"티 안 나고 발 편한 키높이 어그 여기 다 있어요\"": "\"バレずに足もラクな厚底UGGブーツ、ここに全部あるよ\"", "\"비율 좋아 보이는 키높이 어그 여기 다 있어요\"": "\"スタイルが良く見える身長盛れUGGブーツ、ここに全部あるよ\"", "\"키높이인데 발도 편하고 예쁜 어그 다 있어요\"": "\"身長盛れるのに足もラクで可愛いUGGブーツ、全部あるよ\"", "어그 착샷": "UGGブーツ着用ショット", "9,900원 가격표 + 어그": "9,900ウォンの値札＋UGGブーツ", "가격표와 어그, 매대만 잡는다.": "値札とUGGブーツ、陳列棚だけを撮ってください。", "신상 어그": "新作UGGブーツ", "· @z___meme · 앉아서 → 어그 들고": "· @z___meme · 座って → UGGブーツを手に持つ", "화면 글자: \"쇠맛도 있긔\" → \"어그 탈부착돼서 숏으로도 신을 수 있음\"": "画面テキスト：\"メタル感もあるよ〜\" → \"UGGブーツが取り外しできてショートでも履ける\"", "· @da__chaerop · 앉아서 어그 접어 신는 컷": "· @da__chaerop · 座ってUGGブーツを折り返して履くカット", "화면 글자: \"미들 어그가 돼요!\"": "画面テキスト：\"ミドルUGGブーツになる！\"", "\"신상으로 나온 어그가 찐인데\"": "\"新作で出たUGGブーツがガチなんだけど\"", "어그가 가장 예쁘게 잘 나온 장면 2~3개": "UGGブーツが一番可愛く映っているシーン2〜3個", "어그 소개 · 3개": "UGGブーツ紹介 · 3足", "대사 없음 · 음악 + 화면 글자. 벽 앞에서 전신 → 어그 클로즈업 → 전신 순.": "セリフなし · 音楽＋画面テキスト。壁の前で全身 → UGGブーツのアップ → 全身の順。", "· @z___meme · 슬라우치 어그 착샷": "· @z___meme · スラウチUGGブーツ着用ショット", "어그 정보": "UGGブーツ情報", "의 설명 포인트를 어그마다 1~2개 말한다. 어그 3개.": "の説明ポイントを、UGGブーツごとに1〜2個話してください。UGGブーツは3足。", "키높이 소구점 · 어그마다 1~2개 골라 멘트": "身長アップの訴求ポイント · UGGブーツごとに1〜2個選んでセリフに", "페탈 커스텀 멀티웨이 롱어그": "페탈 カスタムマルチウェイ ロングUGGブーツ", "블래티 슬라우치 어그": "블래티 スラウチUGGブーツ", "놀킨 미들어그 69,900원 또는 카민스 롱어그 79,900원": "놀킨 ミドルUGGブーツ 69,900ウォン または 카민스 ロングUGGブーツ 79,900ウォン", "놀킨 키높이 바이커 투웨이 미들어그": "놀킨 身長アップ バイカー ツーウェイ ミドルUGGブーツ", "카민스 키높이 비율 보정 롱어그": "카민스 身長アップ スタイル補正 ロングUGGブーツ", "페탈 롱어그 75,900원 또는 블래티 슬라우치 브라운(기장 택1)": "페탈 ロングUGGブーツ 75,900ウォン または 블래티 スラウチ ブラウン（丈は1つ選択）", "구도를 섞어서 찍는다 (한 어그에 같은 구도만 반복하지 않는다). 구도 예시는": "の構図を混ぜて撮影してください（1足で同じ構図ばかり繰り返さないこと）。構図の例は", "5. 어그 촬영 예시구도": "5. UGGブーツ撮影の参考構図", "해서 신는다 (바지를 어그 안에 넣어 신기, 코트와 함께 등).": "履いてください（パンツをUGGブーツにインする、コートと合わせる など）。", "(3층규모) 9,900원 신발계의 (다이소 / 테무) 신상어그": "（3フロア規模）9,900ウォン、靴界の（ダイソー / Temu）新作UGGブーツ", "(다이소 / 테무)보다 저렴한 9,900원 (3층규모) 신발가게 신상어그": "（ダイソー / Temu）より安い9,900ウォン（3フロア規模）靴屋さんの新作UGGブーツ", "어그 1개 가격에 10개 · 3층규모 9,900원 신발가게": "UGGブーツ1足の値段で10足 · 3フロア規模の9,900ウォン靴屋さん", "연예인비율(비율 좋아 보이는) · 종아리커버(종아리 알커버) · 다리 길어 보이는 · 하비 어그추천": "芸能人スタイル（スタイルが良く見える） · ふくらはぎカバー（ふくらはぎの筋肉カバー） · 脚が長く見える · 下半身太めさんにおすすめUGGブーツ", "겨울코디 어그추천 · 겨울(맛) 신상 어그 · 종아리커버 어그 · 겨울신상": "冬コーデにおすすめUGGブーツ · 冬（っぽい）新作UGGブーツ · ふくらはぎカバーUGGブーツ · 冬の新作", "1. 어그 착용샷 (거울샷 포함) · 어그가 예쁘게 잘 나온 사진": "1. UGGブーツ着用ショット（鏡ショット含む）· UGGブーツが可愛く映っている写真", "2. 예쁜 어그 2~3개 모아둔 컷": "2. 可愛いUGGブーツを2〜3足並べたカット", "3. 신상 어그가 진열된 매대 컷": "3. 新作UGGブーツが並んだ陳列棚カット", "벽 앞 전신 → 어그 클로즈업 → 전신 순. 정보성 버전의 기준 톤": "壁の前で全身 → UGGブーツのアップ → 全身の順。情報系バージョンの基準トーン", "① 어그가 예쁘게 잘 나온 장면": "① UGGブーツが可愛く映っているシーン", "② 신상 어그가 깔려있는 매대샷": "② 新作UGGブーツがずらっと並んだ陳列棚ショット", "9,900원 신발가게 신상 어그 나왔어요": "9,900ウォンの靴屋さんで新作UGGブーツ出ました", "어그 9,900원부터 구매 가능": "UGGブーツが9,900ウォンから買える", "어그 1개 가격에 10개 구매 가능": "UGGブーツ1足の値段で10足買える", "9,900원 아카이브존 어그가 전부 9,900원": "9,900ウォン アーカイブゾーン UGGブーツが全部9,900ウォン", "(신상 어그 저렴하고 예쁘다)": "（新作UGGブーツが安くて可愛い）", "신상 어그 착용샷 빠르게 2~3개": "新作UGGブーツの着用ショットをテンポよく2〜3個", "어그 촬영 예시구도": "UGGブーツ撮影の参考構図", "어그 소개 3개는 기본으로 페탈 커스텀 멀티웨이 롱어그, 블래티 슬라우치 어그 브라운(기장 택1) + 키높이 1개 선택으로 간다. 키가 작은 인플루언서는 키높이 2개 + 페탈/블래티 중 택1 로 바꾼다. 어그 설명을 멘트로 말하고, 겨울 코디와 조합한다 (바지 넣어 신기 등).": "紹介するUGGブーツ3足は、基本は 페탈 カスタムマルチウェイ ロングUGGブーツ、블래티 スラウチUGGブーツ ブラウン（丈は1つ選択）＋身長アップ系から1足を選ぶ構成です。背が低めのインフルエンサーは、身長アップ系2足＋페탈/블래티 から1足に変更してください。UGGブーツの説明をセリフで話し、冬コーデと組み合わせてください（パンツをイン など）。", "어그 소개": "UGGブーツ紹介", "1 · 페탈 커스텀 멀티웨이 롱어그 ·": "1 · 페탈 カスタムマルチウェイ ロングUGGブーツ ·", "접어 신는 어그": "折り返して履くUGGブーツ", "요즘 유행하는 접어 신는 어그 (2가지 코디 가능)": "今流行りの折り返して履くUGGブーツ（2通りのコーデが可能）", "2 · 블래티 슬라우치 어그": "2 · 블래티 スラウチUGGブーツ", "1 · 놀킨 키높이 바이커 투웨이 미들어그 ·": "1 · 놀킨 身長アップ バイカー ツーウェイ ミドルUGGブーツ ·", "2 · 카민스 키높이 비율 보정 롱어그 ·": "2 · 카민스 身長アップ スタイル補正 ロングUGGブーツ ·", "아카이브존 장소(공간) 자체를 찍기 · 가격표 + 어그, 매대만 찍는다": "アーカイブゾーンの場所（空間）そのものを撮る · 値札＋UGGブーツ、陳列棚だけを撮ってください", "후킹에 \"9,900원\"과 \"신상 어그\"가 멘트로 들린다": "フックで \"9,900ウォン\" と \"新作UGGブーツ\" がセリフで聞こえる", "인테리어 내부 컷 + 어그 2~3개 + 매대샷이 있다": "インテリアの店内カット＋UGGブーツ2〜3足＋陳列棚ショットがある", "어그 착샷 2~3컷이 있다": "UGGブーツ着用ショットが2〜3カットある", "9,900원 가격표와 어그가 한 화면에 잡힌 컷이 있다": "9,900ウォンの値札とUGGブーツが同じ画面に映ったカットがある", "신상 어그가 가장 예쁘게 잘 나온 장면이 2~3개 있다": "新作UGGブーツが一番可愛く映っているシーンが2〜3個ある", "어그 소개 3개가 각각 2~3컷, 구도를 섞어서 스커트·바지 2~3 코디와 함께 나온다": "紹介するUGGブーツ3足がそれぞれ2〜3カット、構図を混ぜてスカート・パンツの2〜3コーデと一緒に映っている", "후킹 자막에 \"9,900원\"과 \"신상 어그\"가 크게 보인다": "フックのテロップに \"9,900ウォン\" と \"新作UGGブーツ\" が大きく見える", "간판/외관 → 내부 와이드 → 어그 매대 3컷이 있다": "看板/外観 → 店内ワイド → UGGブーツの陳列棚 の3カットがある", "어그 착샷 2~3컷이 얼굴 없이 하체 구도로 있다": "UGGブーツ着用ショット2〜3カットが、顔なしの下半身構図である", "신상 어그 전신 착샷 → 클로즈업 순으로 있다": "新作UGGブーツの全身着用ショット → アップ の順である", "어그 착샷은 아래 구도를 섞어서 찍는다. 사진을 누르면 크게 보인다.": "UGGブーツ着用ショットは下の構図を混ぜて撮影してください。写真をタップすると拡大されます。", "어그 4종 착용 비교": "UGGブーツ4種の着用比較", "로맨틱무브 우먼 어그": "ロマンティックムーブ ウィメンズUGGブーツ", "29CM 직원 어그": "29CM スタッフのUGGブーツ", "레이스업 어그": "レースアップUGGブーツ", "레이스업·셔링 어그 매장 착샷": "レースアップ・シャーリングUGGブーツの店内着用ショット", "khiho 애착어그 착용샷 · 29.9만": "khiho 愛用UGGブーツの着用ショット · 29.9万", "직장인 겨울 어그 · 53.1만": "会社員の冬UGGブーツ · 53.1万", "1 · 페탈 커스텀 멀티웨이 롱어그": "1 · 페탈 カスタムマルチウェイ ロングUGGブーツ", "1 · 놀킨 키높이 바이커 투웨이 미들어그": "1 · 놀킨 身長アップ バイカー ツーウェイ ミドルUGGブーツ", "2 · 카민스 키높이 비율 보정 롱어그": "2 · 카민스 身長アップ スタイル補正 ロングUGGブーツ", "1 · 디케인 폴딩 무스탕 롱어그": "1 · 디케인 折り返しムートン ロングUGGブーツ", "2 · 풀문 키높이 퍼안감 방한 어그": "2 · 풀문 身長アップ ファー裏地 防寒UGGブーツ", "쪼그려 앉아 스웨이드 미들 어그 주름 강조": "しゃがんでスエードのミドルUGGブーツのシワを強調", "소파에 다리 꼬고 앉음, 어그 클로즈업": "ソファで脚を組んで座る、UGGブーツのアップ", "다리 꼬고 앉음, 브라운 플랫폼 어그 측면 클로즈업": "脚を組んで座る、ブラウンの厚底UGGブーツの側面アップ", "무릎 모으고 앉음, 브라운·블랙 어그 나란히": "膝をそろえて座る、ブラウン・ブラックのUGGブーツを並べて", "베이지 롱어그 정면 하체": "ベージュのロングUGGブーツ 正面の下半身", "반바지 + 스트랩 어그 정면 하체": "ショートパンツ＋ストラップUGGブーツ 正面の下半身", "스커트 + 하네스 어그 사선 정면": "スカート＋ハーネスUGGブーツ 斜め正面", "야외 벽 앞, 미니스커트 + 슬라우치 어그 정면 (머리 제외)": "屋外の壁の前、ミニスカート＋スラウチUGGブーツ 正面（頭は映さない）", "NEGATIVE THREE 폴딩 레이스업 어그 정면 클로즈업": "NEGATIVE THREE 折り返しレースアップUGGブーツ 正面アップ", "레이스업 어그, 위에서 내려다본 정면 클로즈업": "レースアップUGGブーツ、上から見下ろした正面アップ", "블랙 원피스 + 레이스업 어그 정면 하체": "ブラックワンピース＋レースアップUGGブーツ 正面の下半身", "블랙 원피스 + 슬라우치 어그 정면, 알부 숨겨주는 자막": "ブラックワンピース＋スラウチUGGブーツ 正面、ふくらはぎの筋肉を隠してくれるというテロップ", "KHIHO 어그, 낮은 앵글 측면 하체": "KHIHO UGGブーツ、ローアングルの側面の下半身", "JILL 플랫폼 롱어그 측면 하체": "JILL 厚底ロングUGGブーツ 側面の下半身", "레더 스커트 + 브라운 플랫폼 어그, 측면 하체": "レザースカート＋ブラウンの厚底UGGブーツ、側面の下半身", "ATHE ACC 롱어그 사선 측면": "ATHE ACC ロングUGGブーツ 斜め側面", "한쪽 다리 들고 어그 잡은 측면": "片脚を上げてUGGブーツをつかんだ側面", "청바지 롤업 + 어그 측면 하체": "デニムをロールアップ＋UGGブーツ 側面の下半身", "폴딩 레이스업 어그 뒷면, 뒤 레이스업 디테일": "折り返しレースアップUGGブーツの背面、後ろのレースアップのディテール", "셔링 어그 뒷면, 뒤 끈 디테일 자막": "シャーリングUGGブーツの背面、後ろの紐のディテールのテロップ"}}</script>
+<script>
+(function(){
+  var b=document.body;
+  var tabCur=document.getElementById('tab-curation');
+  var tabInf=document.getElementById('tab-inf');
+  var subRow=document.querySelector('.vswitch-sub');
+  var subBtns=document.querySelectorAll('.vswitch-sub button');
+  var I18N=JSON.parse(document.getElementById('i18n').textContent);
+  var LANG='ko',UGG=false,KO_TITLE=document.title;
+  var ATTRS=['alt','title','placeholder','aria-label'];
+  function tr(ko){
+    var base=UGG?ko.replace(/부츠/g,'어그').replace(/FW신상/g,'겨울신상'):ko;
+    if(LANG==='ko')return base;
+    var dct=I18N[LANG]||{},k=base.trim(),k0=ko.trim();
+    var t=dct[k]!=null?dct[k]:(dct[k0]!=null?dct[k0]:null);
+    if(t==null)return base;
+    var lead=base.match(/^\s*/)[0],trail=base.match(/\s*$/)[0];
+    return lead+t+trail;
+  }
+  function render(){
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;return(p&&(p.tagName==='SCRIPT'||p.tagName==='STYLE'||p.closest('#langbar')))?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
+    var n;
+    while(n=walker.nextNode()){
+      if(n._ko==null){if(!/[가-힣]/.test(n.textContent))continue;n._ko=n.textContent;}
+      var v=tr(n._ko);if(n.textContent!==v)n.textContent=v;
+    }
+    document.querySelectorAll('[alt],[title],[placeholder],[aria-label]').forEach(function(el){
+      el._ko=el._ko||{};
+      ATTRS.forEach(function(a){var cur=el.getAttribute(a);if(cur==null)return;if(el._ko[a]==null){if(!/[가-힣]/.test(cur))return;el._ko[a]=cur;}el.setAttribute(a,tr(el._ko[a]));});
+    });
+    document.title=tr(KO_TITLE);
+  }
+  function swapText(toUgg){UGG=!!toUgg;render();}
+  var HTML_LANG={ko:'ko',tw:'zh-Hant',cn:'zh-Hans',jp:'ja'};
+  function setLang(l,push){
+    if(!HTML_LANG[l])l='ko';LANG=l;
+    document.documentElement.setAttribute('data-lang',l);
+    document.documentElement.setAttribute('lang',HTML_LANG[l]);
+    document.querySelectorAll('#langbar button').forEach(function(x){x.classList.toggle('on',x.dataset.lang===l)});
+    try{localStorage.setItem('ck-lang',l)}catch(e){}
+    if(push){var u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}
+    render();
+  }
+  document.querySelectorAll('#langbar button').forEach(function(x){x.addEventListener('click',function(){setLang(x.dataset.lang,true)})});
+  function updateUI(v){
+    var isInfo=v==='info'||v==='ugg-info';
+    if(tabCur)tabCur.classList.toggle('on',isInfo);
+    if(tabInf)tabInf.classList.toggle('on',!isInfo);
+    if(subRow)subRow.style.display=isInfo?'none':'flex';
+    subBtns.forEach(function(x){x.classList.toggle('on',x.dataset.ver===v)});
+  }
+  function set(v,push){
+    b.setAttribute('data-ver',v);
+    swapText(v==='ugg'||v==='ugg-info',v==='ugg-info'||v==='ugg'?[['FW신상','겨울신상']]:null);
+    updateUI(v);
+    try{localStorage.setItem('ck-ver',v)}catch(e){}
+    if(push){var u=new URL(location.href);u.searchParams.set('ver',v);history.replaceState(null,'',u)}
+  }
+  if(tabCur)tabCur.addEventListener('click',function(){set(b.getAttribute('data-ver')==='ugg-info'?'ugg-info':'info',true)});
+  if(tabInf)tabInf.addEventListener('click',function(){
+    var s=null;try{s=localStorage.getItem('ck-ver')}catch(e){}
+    set(s==='height'?'height':s==='ugg'?'ugg':'boots',true);
+  });
+  subBtns.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.ver,true)})});
+  var q=new URL(location.href).searchParams.get('ver'),s=null;try{s=localStorage.getItem('ck-ver')}catch(e){}
+  if(q==='inf')q='boots';
+  var valid=['boots','height','info','ugg','ugg-info'];
+  var ql=new URL(location.href).searchParams.get('lang'),sl=null;try{sl=localStorage.getItem('ck-lang')}catch(e){}
+  LANG=HTML_LANG[ql]?ql:(HTML_LANG[sl]?sl:'ko');
+  setLang(LANG,false);
+  set(valid.indexOf(q)>=0?q:(valid.indexOf(s)>=0?s:'boots'),false);
+})();
+</script>
+</body>
+</html>
