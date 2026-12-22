@@ -1,3 +1,5 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ping! 커넥팅 촬영 가이드</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -229,7 +231,8 @@ h2 .n { color: var(--ink-3); font-weight: 500; margin-right: 8px }
 
 /* ref cards */
 .refs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 18px }
-@media (max-width: 520px) { .refs { grid-template-columns: 1fr } }
+@media (max-width: 520px) { .refs { grid-template-columns: 1fr !important } }
+@media (max-width: 600px) { .beats { grid-template-columns: repeat(2,1fr) !important } }
 .ref-card {
   background: var(--panel); border: 1px solid var(--line);
   border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit;
@@ -262,6 +265,13 @@ li { margin-bottom: 5px }
   .scene { transition: box-shadow .2s }
 }
 :focus-visible { outline: 2px solid var(--rose); outline-offset: 2px }
+
+/* example frames */
+.exs { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:16px 20px 0 }
+.ex { display:flex; flex-direction:column; gap:6px; text-decoration:none; color:var(--ink-2); font-size:12px; line-height:1.4 }
+.ex img { width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:10px; border:1px solid var(--line); display:block }
+.ex span { text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:2px }
+@media (max-width:600px) { .exs { grid-template-columns:repeat(2,1fr); padding:14px 16px 0 } }
 </style>
 
 <div class="wrap">
@@ -298,40 +308,78 @@ li { margin-bottom: 5px }
 
 <section>
   <h2><span class="n">2</span>장면 순서</h2>
-  <p class="sub">영상은 총 6개 장면으로 구성합니다. 아래 순서와 장면별 필수 조건을 따라주세요.</p>
+  <p class="sub">영상은 총 5단계로 구성합니다. 커넥팅 매출 전환이 잘된 릴스 두 편(_khayj, ethvnchang)이 모두 이 순서였습니다. <b>2·3단계(만나게 된 경위, 통화 장면)</b>가 가장 중요합니다.</p>
+
+  <div class="beats" style="grid-template-columns:repeat(5,1fr);margin-top:18px">
+    <div class="beat"><span class="bt">1</span>후킹<br>첫 만남</div>
+    <div class="beat" style="border-width:2px"><span class="bt">2 · 중요</span>만나게 된 경위<br>커넥팅 언급</div>
+    <div class="beat" style="border-width:2px"><span class="bt">3 · 중요</span>만나기 직전<br>통화 장면</div>
+    <div class="beat"><span class="bt">4</span>데이트<br>짧게</div>
+    <div class="beat"><span class="bt">5</span>CTA<br>커넥팅에서 또</div>
+  </div>
 
   <div class="scenes">
 
-    <!-- Scene 1 -->
+    <!-- Step 1 -->
     <article class="scene" id="s1">
       <div class="scene-h">
-        <span class="num">장면 1</span>
-        <h3 style="font-size:21px">데이트 중 가장 설레는 하이라이트 2~3개</h3>
-
+        <span class="num">1단계</span>
+        <h3 style="font-size:21px">후킹 — 첫 만남, 가장 설레는 장면</h3>
       </div>
+      <div class="exs"><a class="ex" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener"><img src="img/s1_kh.jpg" alt="_khayj 0~3초 · 첫 만남 인사" loading="lazy"><span>_khayj 0~3초 · 첫 만남 인사</span></a><a class="ex" href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank" rel="noopener"><img src="img/s1_et.jpg" alt="ethvnchang 1탄 0~2초 · 만나기 직전 설렘" loading="lazy"><span>ethvnchang 1탄 0~2초 · 만나기 직전 설렘</span></a></div>
       <div class="scene-b" style="grid-template-columns:1fr;font-size:17px">
         <div class="beats" style="grid-template-columns:repeat(3,1fr)">
-          <div class="beat"><span class="bt">예시 1</span>자연스러운 스킨쉽 장면<br>(손 잡기, 어깨 닿기 등)</div>
-          <div class="beat"><span class="bt">예시 2</span>같이 사진 찍는 모습 or 인생네컷 결과물</div>
-          <div class="beat"><span class="bt">예시 3</span>서로 눈 마주치며 웃는 장면</div>
+          <div class="beat"><span class="bt">예시 1</span>처음 마주치는 순간<br>(기다리다 마주침, 공항 마중 서프라이즈 등)</div>
+          <div class="beat"><span class="bt">예시 2</span>"프사보다 실물이 훨씬 잘생겼다" 반응</div>
+          <div class="beat"><span class="bt">예시 3</span>길 건널 때 지켜주는 장면, 눈 마주치며 웃는 장면</div>
         </div>
         <div class="rows">
-          <p style="font-size:15px;font-weight:700;color:var(--ink);margin:0"><b>2–3개 골라</b> 빠르게 컷 편집. 설레는 순간만 담는다.</p>
           <div class="row">
             <span class="lab"><span class="tag must">필수</span></span>
-            <span class="val">데이트 중 <b>가장 설레는 순간 2–3개</b>를 5초 안에 보여준다. 영상의 첫 1초에 시청자 시선을 잡아야 한다.</span>
+            <span class="val">영상은 <b>처음 만나는 장면</b>으로 시작한다. 첫 1초에 시청자 시선을 잡아야 한다.</span>
           </div>
         </div>
       </div>
     </article>
 
-    <!-- Scene 2 -->
-    <article class="scene" id="s2">
+    <!-- Step 2 -->
+    <article class="scene" id="s2" style="border:2px solid var(--rose)">
       <div class="scene-h">
-        <span class="num">장면 2</span>
-        <h3 style="font-size:21px">커넥팅으로 통화, 만남 약속을 기약하는 장면</h3>
-
+        <span class="num">2단계</span>
+        <h3 style="font-size:21px">만나게 된 경위 — 커넥팅에서 알게 된 이야기</h3>
       </div>
+      <div class="exs"><a class="ex" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener"><img src="img/s2_kh.jpg" alt="_khayj 25초 · "커넥팅 어떻게 알았어?" + 앱스토어 화면" loading="lazy"><span>_khayj 25초 · "커넥팅 어떻게 알았어?" + 앱스토어 화면</span></a><a class="ex" href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank" rel="noopener"><img src="img/s2_et.jpg" alt="ethvnchang 1탄 15초 · 커넥팅으로 만난 썰 + 로고" loading="lazy"><span>ethvnchang 1탄 15초 · 커넥팅으로 만난 썰 + 로고</span></a><a class="ex" href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank" rel="noopener"><img src="img/s2_e2.jpg" alt="ethvnchang 2탄 6초 · CONNECTING 로고 크게" loading="lazy"><span>ethvnchang 2탄 6초 · CONNECTING 로고 크게</span></a></div>
+      <div class="scene-b" style="grid-template-columns:1fr;font-size:17px">
+        <div class="rows">
+          <p style="font-size:15px;font-weight:700;margin:0">첫 만남 장면 <b>바로 뒤</b>에 넣습니다.</p>
+          <div class="line" style="border-left:3px solid var(--ink-3)">
+            <span class="q">대본 예시</span>
+            <div style="margin-top:8px;font-size:15px">"커넥팅에서 이 사람을 알게 됐어요. 제가 한국 가면 꼭 만나자고 약속했어요."</div>
+          </div>
+          <div class="row">
+            <span class="lab"><span class="tag must">필수</span></span>
+            <span class="val"><b>'커넥팅'이라는 이름을 말로 직접</b> 언급한다. "이 앱", "소셜 앱"이라고만 부르지 않는다.</span>
+          </div>
+          <div class="row">
+            <span class="lab"><span class="tag must">필수</span></span>
+            <span class="val">어떻게 알게 됐는지, <b>왜 커넥팅을 썼는지</b>, 언제 만나기로 했는지를 담는다.</span>
+          </div>
+          <div class="row">
+            <span class="lab"><span class="tag must">필수</span></span>
+            <span class="val"><b>커넥팅 로고나 앱 화면</b>(앱스토어 화면, 서로 취향이 보이는 프로필 등)을 보여준다.</span>
+          </div>
+          <p class="clip-note" style="font-size:13px">참고: <a href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank">ethvnchang 1탄</a> 9~27초(썰 풀기 형식) · <a href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank">_khayj</a> 24~33초(대화 형식)</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Step 3 -->
+    <article class="scene" id="s3" style="border:2px solid var(--rose)">
+      <div class="scene-h">
+        <span class="num">3단계</span>
+        <h3 style="font-size:21px">만나기 직전 통화 장면</h3>
+      </div>
+      <div class="exs"><a class="ex" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener"><img src="img/s3_kh.jpg" alt="_khayj 38초 · "our first call" 대화창 위쪽에 크게" loading="lazy"><span>_khayj 38초 · "our first call" 대화창 위쪽에 크게</span></a><a class="ex" href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank" rel="noopener"><img src="img/s3_et.jpg" alt="ethvnchang 1탄 40초 · 만나기 전날 밤 통화, 두 언어 대화창" loading="lazy"><span>ethvnchang 1탄 40초 · 만나기 전날 밤 통화, 두 언어 대화창</span></a><a class="ex" href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank" rel="noopener"><img src="img/s3_e2.jpg" alt="ethvnchang 2탄 25초 · 운전 중 커넥팅 통화" loading="lazy"><span>ethvnchang 2탄 25초 · 운전 중 커넥팅 통화</span></a></div>
       <div class="scene-b" style="font-size:17px">
         <div class="clip">
           <video controls playsinline preload="metadata"
@@ -341,13 +389,13 @@ li { margin-bottom: 5px }
           <p class="clip-note"><b>커넥팅 공식 영상</b> @connecting_app_off · 일본어 버전 레퍼런스<br>동일한 방식으로 <b>대만어 버전</b> 촬영</p>
         </div>
         <div class="rows">
-          <div class="line" style="border-left:3px solid var(--ink-3)">
-            <span class="q">대본</span>
-            <div style="margin-top:8px;font-size:15px">"한국 가기 전에 통화만 했었는데"</div>
-          </div>
           <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">장면 — 대화 하이라이트만 보여주기</span>
+            <span class="q">대화 예시 — 만남 약속을 잡는 통화</span>
             <div style="display:grid;gap:8px;margin-top:8px">
+              <div style="display:flex;gap:10px">
+                <span style="font-weight:900;color:var(--ink-3);font-size:13px;white-space:nowrap;padding-top:2px">남</span>
+                <span>"오늘 뭐 했어? 내일 너 만날 생각 중이야."</span>
+              </div>
               <div style="display:flex;gap:10px">
                 <span style="font-weight:900;color:var(--ink-3);font-size:13px;white-space:nowrap;padding-top:2px">남</span>
                 <span>"그럼 한국 오시면 만날 수 있을까요?"</span>
@@ -360,141 +408,71 @@ li { margin-bottom: 5px }
           </div>
           <div class="row">
             <span class="lab"><span class="tag must">필수</span></span>
-            <span class="val">통화 음성 + 화면 하단 <b>커넥팅 실시간 번역 자막</b>이 동시에 보이게 담는다</span>
+            <span class="val"><b>상대방 통화 목소리가 들리게</b> 담는다. 내레이션만으로 대신하지 않는다.</span>
           </div>
           <div class="row">
             <span class="lab"><span class="tag must">필수</span></span>
-            <span class="val"><b>부끄러워하는 표정·리액션</b> 클로즈업 컷 포함</span>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Scene 3 -->
-    <article class="scene" id="s3">
-      <div class="scene-h">
-        <span class="num">장면 3</span>
-        <h3>만나러 가는 장면 — 설레고 긴장되는 이동 중</h3>
-
-      </div>
-      <div class="scene-b">
-        <div class="clip">
-          <div class="ph">
-            <div class="ph-icon">✈️</div>
-            <div class="ph-label">이동 장면</div>
-            비행기·공항<br>긴장하는 모습
-          </div>
-        </div>
-        <div class="rows">
-          <div class="line" style="border-left:3px solid var(--ink-3)">
-            <span class="q">대본</span>
-            <div style="margin-top:8px;font-size:15px">"만나러 가니 꽤 긴장되었어요"</div>
-          </div>
-          <div class="row">
-            <span class="lab"><span class="tag must">필수</span></span>
-            <span class="val"><b>비행기 좌석에 앉아서 긴장하는 모습</b> 클로즈업 컷.</span>
+            <span class="val">커넥팅 <b>번역 대화창을 화면 위쪽에 크게</b> 띄워 두 언어가 모두 읽히게 한다. 작게 스쳐 지나가지 않게 충분히 보여준다.</span>
           </div>
           <div class="row">
             <span class="lab"><span class="tag opt">선택</span></span>
-            <span class="val">비행기 창문 밖, 공항 등 이동하는 장면 추가.</span>
+            <span class="val">"our first call", "만나기 전날 밤"처럼 장면을 알려주는 자막을 넣는다. 부끄러워하는 표정 클로즈업.</span>
           </div>
+          <p class="clip-note" style="font-size:13px">참고: <a href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank">_khayj</a> 35~56초 · <a href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank">ethvnchang 1탄</a> 30~50초</p>
         </div>
       </div>
     </article>
 
-    <!-- Scene 4 -->
+    <!-- Step 4 -->
     <article class="scene" id="s4">
       <div class="scene-h">
-        <span class="num">장면 4</span>
-        <h3>만나는 장면</h3>
-
+        <span class="num">4단계</span>
+        <h3>데이트는 짧게 — 식당 → 인생네컷 → 카페</h3>
       </div>
-      <div class="scene-b">
-        <div class="clip">
-          <div class="ph">
-            <div class="ph-icon">✈️</div>
-            <div class="ph-label">처음만남</div>
-          </div>
+      <div class="exs"><a class="ex" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener"><img src="img/s4_kh.jpg" alt="_khayj 60초 · 앱 받은 이유(한국어 까먹을까 봐)" loading="lazy"><span>_khayj 60초 · 앱 받은 이유(한국어 까먹을까 봐)</span></a><a class="ex" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener"><img src="img/s4_kh2.jpg" alt="_khayj 64초 · "번역 덕분에 영어만 썼다"" loading="lazy"><span>_khayj 64초 · "번역 덕분에 영어만 썼다"</span></a></div>
+      <div class="scene-b" style="grid-template-columns:1fr">
+        <div class="beats" style="grid-template-columns:repeat(3,1fr)">
+          <div class="beat"><span class="bt">🍽️ 식당</span>의자 빼주기, 물·수저 챙겨주기 등 다정한 장면</div>
+          <div class="beat"><span class="bt">📸 인생네컷</span>결과물 화면에 보여주기</div>
+          <div class="beat"><span class="bt">☕ 카페</span>자연스럽게 대화하며 웃는 컷</div>
         </div>
+        <div class="rows" style="margin-top:4px">
+          <div class="row">
+            <span class="lab"><span class="tag must">필수</span></span>
+            <span class="val">데이트는 <b>짧게</b> 빠른 컷으로 넘긴다. 데이트가 길어지면 커넥팅 이야기가 묻힌다.</span>
+          </div>
+          <div class="row">
+            <span class="lab"><span class="tag must">필수</span></span>
+            <span class="val"><b>자동번역 덕분에 대화가 통했다</b>는 점을 한 번 말한다.</span>
+          </div>
+          <div class="line" style="border-left:3px solid var(--rose)">
+            <span class="q">대사 예시 (하나 고르기)</span>
+            "언어가 달라서 고민했는데, 실시간 번역이 되니 언어가 안 통하는지도 몰랐다"<br>
+            "처음 만나서 어색할 줄 알았는데 통화하고 만나서 그런지 전혀 어색하지 않았다"
+          </div>
+          <p class="clip-note" style="font-size:13px">참고: <a href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank">_khayj</a> 58~66초</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Step 5 -->
+    <article class="scene" id="s5">
+      <div class="scene-h">
+        <span class="num">5단계</span>
+        <h3>CTA — "커넥팅에서 또 대화하자"</h3>
+      </div>
+      <div class="exs"><a class="ex" href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank" rel="noopener"><img src="img/s5_e2b.jpg" alt="ethvnchang 2탄 60초 · "커넥팅 아니었으면"" loading="lazy"><span>ethvnchang 2탄 60초 · "커넥팅 아니었으면"</span></a><a class="ex" href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank" rel="noopener"><img src="img/s5_e2.jpg" alt="ethvnchang 2탄 67초 · 커넥팅 화면 들고 마무리" loading="lazy"><span>ethvnchang 2탄 67초 · 커넥팅 화면 들고 마무리</span></a></div>
+      <div class="scene-b" style="grid-template-columns:1fr">
         <div class="rows">
           <div class="row">
             <span class="lab"><span class="tag must">필수</span></span>
-            <span class="val"><b>처음 만나는 장면</b><br><span style="color:var(--ink);font-size:16px">예) 상대방을 기다리는 순간 / 처음 마주치는 순간 / 공항에 마중나와 서프라이즈로 마주치는 순간 등</span></span>
+            <span class="val"><b>커넥팅 이름으로 마무리</b>한다. "커넥팅에서 또 대화하자", "커넥팅 아니었으면 이렇게 잘 맞는 사람 못 만났을 거야" 등.</span>
           </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Scene 5 -->
-    <article class="scene" id="s5">
-      <div class="scene-h">
-        <span class="num">장면 5</span>
-        <h3>데이트 코스 — 식당 → 인생네컷 → 카페</h3>
-
-      </div>
-      <div class="scene-b" style="grid-template-columns:1fr">
-        <div class="beats" style="grid-template-columns:repeat(3,1fr)">
-          <div class="beat"><span class="bt">🍽️ 첫 번째</span>식당<br><br>그가 챙겨주는 다정한 장면<br>(의자 빼주기, 물·수저 챙겨주기)<br>점점 친해지는 흐름 자연스럽게
-  <div style="margin-top:10px;padding-top:8px;border-top:1px solid var(--rose);font-size:12px;color:var(--rose)">💖 설레는 포인트</div>
-  <div style="font-size:12px;color:var(--ink-2);line-height:1.5;margin-top:4px">· 가는 길 차도 안쪽 양보<br>· 한국에서 가고 싶었던 곳인데 데려가 줬다<br>· 의자 빼주고 수저·물 챙겨줬다<br><span style="font-weight:700">→ "공주님 같은 느낌, 설렜어요"</span></div></div>
-          <div class="beat"><span class="bt">📸 두 번째</span>인생네컷<br><br>결과물 화면에 보여주기<br>스킨쉽·친밀감 컷 포함</div>
-          <div class="beat"><span class="bt">☕ 세 번째</span>카페<br><br>자연스럽게 대화하며 웃는 컷<br>시간 가는 줄 몰랐다<br>해도 해도 이야기가 끝이 없었다</div>
-        </div>
-      </div>
-    </article>
-
-  </div><!-- /scenes -->
-
-  <h2 style="margin-top:32px"><span class="n">✓</span>데이트 중 자연스럽게 담아야 할 커넥팅 소구점</h2>
-  <p class="sub" style="margin-top:8px">직접 홍보 없이, 이 3가지 감정이 영상에서 자연스럽게 느껴지도록 담아주세요.</p>
-  <div class="ab" style="margin-top:14px">
-    <div class="line" style="border-left:3px solid var(--rose)">
-      <span class="q">소구점 1 — 설레는 첫 인상</span>
-      "프사보다 실물이 훨씬 잘생겼다"
-    </div>
-    <div class="line" style="border-left:3px solid var(--rose)">
-      <span class="q">소구점 2 — 빠른 친밀감</span>
-      "커넥팅으로 서로 취향이 비슷하다는 걸 알아서 빨리 친해졌다"
-      <div style="margin-top:10px;font-size:13px;color:var(--ink-2)">📱 <b>커넥팅 앱 화면</b> 취향 보여지는 프로필 삽입</div>
-    </div>
-  </div>
-
-  <div class="scenes" style="margin-top:24px">
-
-    <!-- Scene 6 -->
-    <article class="scene" id="s6">
-      <div class="scene-h">
-        <span class="num">장면 6</span>
-        <h3>데이트 · 커넥팅 리뷰</h3>
-      </div>
-      <div class="scene-b" style="grid-template-columns:1fr">
-        <div class="rows">
-          <p style="font-weight:700;font-size:15px;margin:0 0 10px;color:var(--rose)">커넥팅 필수 소구점 <span style="font-weight:400;font-size:13px;color:var(--ink-3)">(2~3개)</span></p>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">예시 1</span>
-            "언어가 달라서 고민했는데, 실시간 번역이 되니 언어가 안 통하는지도 몰랐다"
+          <div class="row">
+            <span class="lab"><span class="tag opt">선택</span></span>
+            <span class="val">휴대폰의 커넥팅 화면을 들고 마무리. 다음 편으로 이어가더라도 커넥팅 언급은 넣는다.</span>
           </div>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">예시 2</span>
-            "처음 만나서 어색할 줄 알았는데 통화하고 만나서 그런지 생각보다 어색하지 않았다"
-          </div>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">예시 3</span>
-            "이것만 있으면 외국인 여자친구(남자친구)도 사귈 수 있겠다"
-          </div>
-          <p style="font-weight:700;font-size:15px;margin:18px 0 10px;color:var(--rose)">데이트 필수 소구점 <span style="font-weight:400;font-size:13px;color:var(--ink-3)">(2~3개)</span></p>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">예시 1</span>
-            "그를 만난 게 꿈만 같다"
-          </div>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">예시 2</span>
-            "정말 다정해서 드라마에서 보던 그대로다"
-          </div>
-          <div class="line" style="border-left:3px solid var(--rose)">
-            <span class="q">마무리</span>
-            "다시 만날 수 있을까?"
-          </div>
+          <p class="clip-note" style="font-size:13px">참고: <a href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank">ethvnchang 2탄</a> 58~69초</p>
         </div>
       </div>
     </article>
@@ -505,13 +483,41 @@ li { margin-bottom: 5px }
 
 <section>
   <h2><span class="n">3</span>레퍼런스 영상</h2>
-  <p class="sub">아래 두 영상은 커넥팅과 유사한 서비스인 Ping!(대만) 캠페인 영상입니다. 구성 방식, 자막 형식, 스팟 전환 템포, 후킹 장면 배치를 참고하세요.</p>
+  <p class="sub">위 장면 순서는 아래 커넥팅 릴스 중 매출 전환이 잘된 두 편(_khayj, ethvnchang 1탄)의 공통 구조입니다. 장면 옆에 적힌 초 구간을 찾아 보세요.</p>
+
+  <div class="refs" style="grid-template-columns:repeat(3,1fr)">
+    <a class="ref-card" href="https://www.instagram.com/reel/DghzPhkIqxo/" target="_blank" rel="noopener">
+      <div class="ref-info">
+        <span class="rf-tag">커넥팅 · 대화 형식</span>
+        <div class="rf-title">_khayj</div>
+        <div class="rf-sub">경위 24~33초 · 첫 통화 35~56초 · 번역 소구와 "커넥팅에서 마저 이야기하자" 58~77초</div>
+        <span class="rf-link">instagram.com/reel/DghzPhkIqxo/</span>
+      </div>
+    </a>
+    <a class="ref-card" href="https://www.instagram.com/reel/DerWefyOB0P/" target="_blank" rel="noopener">
+      <div class="ref-info">
+        <span class="rf-tag">커넥팅 · 썰 풀기 형식</span>
+        <div class="rf-title">ethvnchang 1탄</div>
+        <div class="rf-sub">경위 9~27초 · 만나기 전날 밤 통화 30~50초</div>
+        <span class="rf-link">instagram.com/reel/DerWefyOB0P/</span>
+      </div>
+    </a>
+    <a class="ref-card" href="https://www.instagram.com/reel/Dfz0lHxPiYe/" target="_blank" rel="noopener">
+      <div class="ref-info">
+        <span class="rf-tag">커넥팅 · 브랜드 마무리</span>
+        <div class="rf-title">ethvnchang 2탄</div>
+        <div class="rf-sub">운전 중 통화 15~37초 · "shoutout Connecting" 마무리 58~69초</div>
+        <span class="rf-link">instagram.com/reel/Dfz0lHxPiYe/</span>
+      </div>
+    </a>
+  </div>
+  <p class="sub" style="margin-top:18px">아래 두 영상은 커넥팅과 유사한 서비스인 Ping!(대만) 캠페인 영상입니다. 자막 형식과 스팟 전환 템포를 참고하세요.</p>
 
   <div class="refs">
     <a class="ref-card" href="https://www.instagram.com/reel/DaSbIfqSync/" target="_blank" rel="noopener">
       <div class="ref-thumb">🎬</div>
       <div class="ref-info">
-        <span class="rf-tag">레퍼런스 1편</span>
+        <span class="rf-tag">Ping! 참고 1</span>
         <div class="rf-title">타오위안 하루여행</div>
         <div class="rf-sub">@ffyxic · 낯선 사람 3명과 타오위안 3개 스팟<br>홍콩식 식당 → 그림/퀴즈 체험 → 망고빙수</div>
         <span class="rf-link">instagram.com/reel/DaSbIfqSync/</span>
@@ -520,7 +526,7 @@ li { margin-bottom: 5px }
     <a class="ref-card" href="https://www.instagram.com/reel/DcQjQgrSTv-/" target="_blank" rel="noopener">
       <div class="ref-thumb">🎬</div>
       <div class="ref-info">
-        <span class="rf-tag">레퍼런스 2편</span>
+        <span class="rf-tag">Ping! 참고 2</span>
         <div class="rf-title">칠석 동취 데이트</div>
         <div class="rf-sub">@ffyxic · Ping! 앱(유사 서비스)으로 만났던 사람과 동취 데이트<br>식당 → 사진관(fotolab) → 카페(costumice)</div>
         <span class="rf-link">instagram.com/reel/DcQjQgrSTv-/</span>
