@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커넥팅 레퍼런스 구조 비교</title>
+<meta name="claude:search" content="커넥팅 앱 인플루언서 릴스 네 편의 구조를 단계별 장면 캡처로 비교한 메모입니다. 후킹, 만나게 된 경위, 만나기 직전 통화 장면, 결말을 영상마다 나란히 보여주고 재구성안 다섯 단계를 제시합니다. 흰 바탕에 짙은 청록 강조색을 쓴 보고서 형식입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5b6168,#9aa6a8);--line:light-dark(#dfe3e6,#243033);--teal:light-dark(#0b5d63,#5cc3ca);--soft:light-dark(#eef5f5,#132124);--warn:light-dark(#9a3412,#f0a27a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}
+main{max-width:1240px;margin:0 auto;padding:0 20px 80px}
+header{border-top:6px solid var(--teal);padding:36px 0 24px}
+h1{font:700 clamp(30px,4.6vw,46px)/1.15 "Noto Serif KR",serif;margin:0 0 14px}
+h2{font:700 clamp(22px,2.8vw,28px)/1.25 "Noto Serif KR",serif;margin:56px 0 12px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:28px 0 8px}
+p{max-width:70ch;margin:0 0 12px}
+.lede{font-size:18px;max-width:62ch}
+.meta{color:var(--mute);font-size:14px}
+nav{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav a{color:var(--teal);text-decoration:none;white-space:nowrap;flex:none}
+@media(min-width:900px){nav{position:sticky;top:0;background:var(--bg);z-index:2}}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:22px 0 6px}
+.step{background:var(--soft);border-top:3px solid var(--teal);padding:12px 12px 14px}
+.step b{display:block;color:var(--teal);font-size:13px}
+.step span{display:block;font-weight:700;margin:2px 0 4px}
+.step small{color:var(--mute);font-size:13px;line-height:1.45;display:block}
+.step.key{background:var(--teal);color:#fff}.step.key b,.step.key small{color:#e3f3f3}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:96px repeat(4,minmax(150px,1fr));gap:10px;min-width:760px}
+.grid .hd{font-weight:700;font-size:14px;align-self:end}
+.grid .hd small{display:block;font-weight:400;color:var(--mute)}
+.grid .rl{font-weight:700;font-size:14px;color:var(--teal);padding-top:6px;border-top:2px solid var(--teal)}
+.cell figure{margin:0}
+.cell img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#111}
+.cell figcaption{font-size:13px;line-height:1.45;margin-top:6px}
+.cell figcaption b{color:var(--teal)}
+.cell.bad img{outline:3px solid var(--warn);outline-offset:-3px}
+.cell.bad figcaption b{color:var(--warn)}
+.cell .none{aspect-ratio:9/16;border:1px dashed var(--line);display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px}
+.card{border-top:1px solid var(--line);padding-top:6px}
+ul,ol{padding-left:20px;margin:6px 0 12px;max-width:72ch}
+li{margin:4px 0}
+.miss{color:var(--warn);font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td:first-child{white-space:nowrap;font-weight:700}
+.note{background:var(--soft);padding:14px 16px;margin:18px 0;max-width:78ch;font-size:15px}
+@media(max-width:600px){table{font-size:13px}td:first-child{white-space:normal}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header>
+<p class="meta">커넥팅 · 레퍼런스 구조 비교 · 2026-12-22</p>
+<h1>@hl_yuan은 첫 만남은 가장 설레지만, 앱으로 만난 이야기와 통화 장면이 묻혀 있다</h1>
+<p class="lede">비교한 두 편(_khayj, ethvnchang)은 첫 만남 → 앱으로 만난 경위 → 만나기 직전 통화 장면 순서로 갑니다. @hl_yuan은 통화 장면에서 상대방 목소리가 들리지 않고, 대화창은 작아서 읽히지 않습니다. 아래 다섯 단계로 다시 구성하는 안을 제안합니다.</p>
+<div class="steps">
+<div class="step"><b>1</b><span>후킹 그대로</span><small>첫 만남, 설레는 장면</small></div>
+<div class="step key"><b>2</b><span>만나게 된 경위</span><small>첫 만남 직후, 커넥팅에서 알게 돼 한국 가면 만나기로 한 이야기</small></div>
+<div class="step key"><b>3</b><span>만나기 직전 통화 장면</span><small>통화 목소리가 들리고 대화 내용이 크게 읽히게</small></div>
+<div class="step"><b>4</b><span>데이트는 짧게</span><small>자동번역 덕분에 대화가 통했다는 점 한 번 소구</small></div>
+<div class="step"><b>5</b><span>CTA</span><small>"커넥팅에서 또 대화하자"</small></div>
+</div>
+<p class="meta">진하게 칠한 2·3단계가 @hl_yuan에서 가장 약한 부분입니다.</p>
+</header>
+
+<nav class="scroll"><a href="#compare">장면 비교</a><a href="#common">전환 잘된 두 편의 공통 구조</a><a href="#hl">@hl_yuan 진단</a><a href="#plan">재구성안</a></nav>
+
+<h2 id="compare">단계별 장면 비교</h2>
+<div class="scroll"><div class="grid" id="grid"></div></div>
+
+<h2 id="common">매출 전환이 잘된 사례 두 편의 공통 구조</h2>
+<p class="meta">_khayj (DghzPhkIqxo) · ethvnchang 1탄 (DerWefyOB0P)</p>
+<p>두 편 모두 같은 순서로 갑니다. 두 편에서 나온 구조라 확정이 아니라 가설로 봅니다.</p>
+<ol>
+<li><b>후킹: 첫 만남, 설레는 장면.</b></li>
+<li><b>어떻게 만났는지, 왜 앱을 썼는지 설명.</b> 두 편 모두 커넥팅을 직접 말하고 로고나 앱 화면을 보여줍니다.</li>
+<li><b>만나기 직전 통화 장면.</b> "오늘 뭐 했어? / 내일 널 만날 생각 중이야 / 오늘 무슨 계획 있어?"로 만남 약속을 잡습니다.</li>
+<li><b>결말은 두 편이 다름.</b> 아래 카드에 정리했습니다.</li>
+</ol>
+<div class="cards">
+<div class="card">
+<h3>_khayj (DghzPhkIqxo) · 대화 형식 · 78초</h3>
+<ul>
+<li>경위(24~33초): 남자가 "커넥팅 어떻게 알았어?"라고 묻고, 앱스토어 화면(Connecting: Fun &amp; Easy Calls)이 뜹니다. 여자는 앱스토어에서 받았는데 좋은 사람을 만나 기쁘다고 답합니다.</li>
+<li>통화 장면(35~56초): "our first call"(우리의 첫 통화). 대화창을 화면 위쪽에 크게 띄우고 한국어와 영어를 함께 보여줘서 내용이 읽힙니다.</li>
+<li>결말(58~77초): 소구점을 한 번 더 말합니다. "한국어를 까먹을까 봐 받았는데 번역이 잘 돼서 영어만 쓰게 됐다." 그다음 "커넥팅에서 마저 이야기하자"로 마무리합니다.</li>
+</ul>
+</div>
+<div class="card">
+<h3>ethvnchang 1탄 (DerWefyOB0P) · 스토리텔링 · 69초</h3>
+<ul>
+<li>경위(9~27초): "Storytime"(썰 풀기). 여름 전에 커넥팅으로 한국 여자와 이야기를 시작했고, 밴쿠버에 보러 오면 자기가 한국에 가겠다고 했는데 정말 왔다. 프로필 사진만 봐서 남자일까 봐 걱정했다는 농담까지 합니다.</li>
+<li>통화 장면(30~50초): "night before we meet"(만나기 전날 밤). 대화창에 "What did you do today? / 오늘 뭐 했어?"가 두 언어로 뜹니다.</li>
+<li>결말(53초~): "fast forward to today"(그리고 오늘). 만나서 반기는 장면으로 끝나고, 앱 소구는 다시 하지 않습니다. 2탄으로 이어집니다.</li>
+</ul>
+</div>
+<div class="card">
+<h3>ethvnchang 2탄 (Dfz0lHxPiYe) · 69초</h3>
+<ul>
+<li>경위(0~12초): "한 달 전에 커넥팅에서 이 한국 여자와 채팅을 시작했다"로 다시 엽니다. 6초에 "CONNECTING" 글자와 로고가 크게 뜹니다.</li>
+<li>통화 장면(15~37초): "we called on Connecting on my drive home"(집에 운전해 가는 길에 커넥팅으로 통화했어). 운전하며 통화하고, 번역 대화창이 두 언어로 보입니다.</li>
+<li>여행 장면(44~52초)</li>
+<li>결말(58~69초): "커넥팅이 아니었으면 이렇게 잘 맞는 사람을 못 만났을 것". 휴대폰의 커넥팅 화면을 들고 "shoutout Connecting"(커넥팅 고마워). 1탄에 없던 브랜드 마무리가 2탄에 있습니다.</li>
+</ul>
+</div>
+</div>
+
+<h2 id="hl">@hl_yuan (DgM5q-XtfzO) 진단 · 57초</h2>
+<table class="stack">
+<thead><tr><th>단계</th><th>있나</th><th>무엇이 문제인가</th></tr></thead>
+<tbody>
+<tr><td>1. 첫 만남</td><td>있음</td><td>네 편 중 가장 설렙니다. 실물이 앱 사진보다 잘생겼다는 반응(18초), 길 건너며 지켜주는 장면(23초)</td></tr>
+<tr><td>2. 만나게 된 경위</td><td><span class="miss">짧음</span></td><td>0.8~10초 내레이션뿐입니다. "만나기 전부터 온라인으로 대화했고, 이 앱은 통화하면 자동 번역돼서 한국어를 못 해도 대화했다." 왜 앱을 받았는지, 어떤 사람을 어떻게 알게 됐는지, 언제 만나기로 했는지가 없습니다.</td></tr>
+<tr><td>3. 커넥팅 노출</td><td>일부</td><td>내레이션에서 '커넥팅'이라는 이름을 한 번도 말하지 않고 "이 소셜 앱(社交APP)"이라고만 부릅니다. 화면에는 6초에 로고와 앱 통화 화면이 나오고, 캡션에 @connecting__global 태그가 있습니다.</td></tr>
+<tr><td>4. 통화 장면</td><td><span class="miss">가장 약함</span></td><td>상대방 통화 음성 없이 내레이션만 나옵니다. 대화창은 화면 아래에 작게 2초쯤 지나가서 내용이 안 읽힙니다. 같은 단계에서 _khayj는 대화창을 화면 위쪽에 크게 띄웁니다.</td></tr>
+<tr><td>5. 결말</td><td>CTA 없음</td><td>"정말 타이베이로 날 보러 올까?"와 캡션 "1월에 대만에서 만나기로 했다, 다음 편?"으로 끝납니다. ethvnchang 1탄처럼 다음 편으로 잇는 결말입니다.</td></tr>
+<tr><td>시간 배분</td><td></td><td>데이트 코스(24~50초)가 57초 중 절반 가까이인데 경위는 약 9초뿐이라, 앱 소구가 작습니다.</td></tr>
+</tbody>
+</table>
+
+<h2 id="plan">재구성안</h2>
+<table class="stack">
+<thead><tr><th>순서</th><th>할 것</th><th>참고 장면</th></tr></thead>
+<tbody>
+<tr><td>1. 후킹</td><td>지금 그대로 둡니다(첫 만남, 설레는 장면).</td><td>@hl_yuan 0~2초</td></tr>
+<tr><td>2. 경위</td><td>첫 만남 직후(16초 인사 장면 뒤)에 넣습니다. 커넥팅에서 이 남자를 알게 됐고 "내가 한국 가면 만나자"고 약속했다는 이야기. 커넥팅을 말로 직접 언급합니다.</td><td>ethvnchang 1탄 9~27초(스토리텔링), _khayj 24~33초(대화)</td></tr>
+<tr><td>3. 통화 장면</td><td>통화 목소리가 들리게 하고, 대화창을 화면 위쪽에 크게 띄워 두 언어가 읽히게 합니다.</td><td>_khayj 35~56초, ethvnchang 1탄 30~50초</td></tr>
+<tr><td>4. 데이트</td><td>짧게 줄이고, 자동번역 덕분에 대화가 통했다는 점을 한 번 말합니다.</td><td>_khayj 58~66초</td></tr>
+<tr><td>5. CTA</td><td>"커넥팅에서 또 대화하자"로 마무리합니다.</td><td>ethvnchang 2탄 58~69초</td></tr>
+</tbody>
+</table>
+
+</main>
+
+<script>
+{
+const cols=[
+ {id:'kh',name:'_khayj',sub:'DghzPhkIqxo · 대화형'},
+ {id:'et',name:'ethvnchang 1탄',sub:'DerWefyOB0P · 스토리텔링'},
+ {id:'e2',name:'ethvnchang 2탄',sub:'Dfz0lHxPiYe'},
+ {id:'hl',name:'@hl_yuan',sub:'DgM5q-XtfzO · 재구성 대상'}
+];
+const rows=[
+ ['후킹: 첫 만남, 설레는 장면',{
+  kh:['0.8','<b>0초</b> "I met my Korean online friend for the first time"(한국 온라인 친구를 처음 만났어)'],
+  et:['1.5','<b>0초</b> "진짜로 왔다니 믿을 수 없어, 떨려"'],
+  e2:null,
+  hl:['1.5','<b>0초</b> "POV: Dating my Korean online friend IRL"(한국 온라인 친구와 실제로 데이트하기)']}],
+ ['경위',{
+  kh:['25','<b>25초</b> "커넥팅 어떻게 알았어?" 앱스토어 화면'],
+  et:['11','<b>11초</b> "여름 전에 커넥팅으로 한국 여자애랑 얘기하기 시작했어"'],
+  e2:['6','<b>6초</b> "CONNECTING" 글자와 로고'],
+  hl:['6.5','<b>1~10초</b> 내레이션뿐, 커넥팅 이름 없이 \"이 소셜 앱\"이라고만 말함','bad']}],
+ ['통화 장면',{
+  kh:['47','<b>47초</b> 대화창을 위쪽에 크게, 두 언어로 읽힘'],
+  et:['36','<b>36초</b> "night before we meet"(만나기 전날 밤) 대화창 두 언어'],
+  e2:['22','<b>22초</b> 운전 중 커넥팅 통화, 번역 대화창'],
+  hl:['6.5','<b>6~8초</b> 대화창이 작고 2초쯤 지나감, 상대방 통화 음성 없음','bad']}],
+ ['결말',{
+  kh:['60','<b>60초</b> "한국어 까먹을까 봐 받았는데 영어만 쓰게 됐어" 소구 → "커넥팅에서 마저 이야기하자"'],
+  et:['54','<b>54초</b> "fast forward to today"(그리고 오늘) 만남으로 끝, 앱 소구 없음 → 대신 2탄 있음'],
+  e2:['66','<b>66초</b> 커넥팅 화면 들고 "shoutout Connecting"(커넥팅 고마워) → 2탄은 커넥팅으로 끝남'],
+  hl:['55','<b>55초</b> "타이베이로 날 보러 올까?" CTA 없음','bad']}]
+];
+const g=document.getElementById('grid');
+let h='<div></div>'+cols.map(c=>`<div class="hd">${c.name}<small>${c.sub}</small></div>`).join('');
+for(const [label,m] of rows){
+ h+=`<div class="rl">${label}</div>`;
+ h+=cols.map(c=>{const v=m[c.id];
+  if(!v) return `<div class="cell"><div class="none">2탄은 1탄 이야기로 바로 시작</div></div>`;
+  return `<div class="cell ${v[2]||''}"><figure><img loading="lazy" src="img/${c.id}_${v[0]}.jpg" alt="${c.name} ${v[0]}초"><figcaption>${v[1]}</figcaption></figure></div>`;}).join('');
+}
+g.innerHTML=h;
+}
+</script>
+</body>
+</html>
