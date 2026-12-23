@@ -213,14 +213,14 @@
 
 <div class="page-header">
   <h1>Connecting<span class="dot"> · </span>대만 싱글 인플루언서 후보</h1>
-  <span class="sub">평균조회수 5만↑ · 2026-12-23</span>
+  <span class="sub">가이드 핏 · 평균조회수 5만↑ · 2026-12-23</span>
 </div>
 
 <div class="legend" style="padding-top:14px;line-height:1.7">
-  <span>기준: 앱으로 처음 만나는 콘셉트라 연인·배우자가 영상에 나오는 계정은 제외 (j_an0808, k__ning, takocouple, ivywithjumong, sherryluerr, totoyuna)</span>
+  <span>가이드 기준: ① 후킹(첫 만남·설레는 데이트) ② 커넥팅으로 만난 경위 — A 둘이 대화 / B 혼자 썰 풀기 ③ 만나기 직전 통화(두 사람 음성·번역 채팅창) ④ 데이트 2~3컷 ⑤ 커넥팅 CTA</span>
 </div>
-<div class="legend">
-  <span>평균조회수: 릴스탭 고정 3편 제외, 최근 9편, 평균의 6배 넘는 값 제외 · 연애 상태는 캡션·소개 기준 추정, 섭외 시 본인 확인 필요 · 견적 미확인</span>
+<div class="legend" style="line-height:1.7">
+  <span>제외 기준: 앱으로 처음 만나는 콘셉트라 연인·배우자가 영상에 나오는 계정 제외 · 평균조회수 = 릴스탭 고정 3편 제외, 최근 9편, 평균의 6배 넘는 값 제외 · 연애 상태는 캡션·소개 기준 추정, 섭외 시 본인 확인 · 견적 미확인</span>
 </div>
 
 <div class="table-wrap">
@@ -228,7 +228,7 @@
     <thead>
       <tr>
         <th>계정</th>
-        <th>콘텐츠 설명</th>
+        <th>가이드 핏 근거</th>
         <th class="right">팔로워</th>
         <th class="right">평균조회수</th>
         <th class="right">중간값</th>
@@ -237,56 +237,68 @@
     <tbody id="tbody"></tbody>
   </table>
 </div>
-<div class="updated">※ 조회수는 2026-12-23 인스타그램 릴스탭에서 읽은 값</div>
+<div class="updated">※ 조회수·캡션은 2026-12-23 인스타그램에서 읽은 값 · 영상 소리는 듣지 않음</div>
 
 <script>
-const data = [
-  {
-    handle: 'dollydollye',
-    desc: '대만 여성, 혼자 말하는 토크형. 최근 이별 썰 영상 있음, 소개에 "정우영과 연애하고 싶다". 혼자 썰 푸는 B방식에 맞음',
-    refs: [{label:'이별 썰', url:'https://www.instagram.com/reel/DhC6T-sSMYx/'}],
-    tags: ['토크', '연애 썰', '싱글 추정', '핏 우수'],
-    followers: '17.7만', avg: 209000, med: 189000,
-  },
-  {
-    handle: 'yilunnnnn_',
-    desc: '한국 거주 대만 여성. 한국 쇼핑·뷰티·맛집 정보, 협찬 영상 비중 높음. 연인 노출 없음',
-    refs: [{label:'한국 디저트 카페', url:'https://www.instagram.com/reel/Dg927pPSPyh/'}],
-    tags: ['한국거주', '협찬 많음', '싱글 추정'],
-    followers: '15.8만', avg: 327000, med: 57000,
-  },
-  {
-    handle: '_seas11',
-    desc: '한국에서 일하는 대만 여성 직장인. 한국 일상·덕질·정보, 얼굴 보고 말하는 영상 있음. 연인 노출 없음 (기존 명단 컨펌 인원)',
-    refs: [{label:'토크 영상', url:'https://www.instagram.com/reel/DhFmNU1BfgN/'}],
-    tags: ['한국거주', '한국어소통', '싱글 추정'],
-    followers: '5.7만', avg: 118000, med: 52000,
-  },
-  {
-    handle: 'callmewoogi',
-    desc: '대만 워홀 다녀온 한국 남성. 대만 사람과 대화·서로 나라 인상 같은 한대만 교류 콘텐츠. 남자 쪽 역할로 쓸 수 있음',
-    refs: [
-      {label:'서로 나라 인상', url:'https://www.instagram.com/reel/Detp_ZZzFjW/'},
-      {label:'대만 사람과 대화', url:'https://www.instagram.com/reel/DeocVcPTvWI/'},
-    ],
-    tags: ['한국 남성', '한대만 교류', '싱글 추정', '핏 우수'],
-    followers: '3.3만', avg: 113000, med: 69000,
-  },
+const groups = [
+ {label:'핏 높음 · 평균 5만↑', rows:[
+  {handle:'sandytsai3636', followers:'2,743', avg:196000, med:76000,
+   fit:'"모태솔로 30년" 캐릭터로 데이팅앱 첫 메시지·월하노인 찾아가기 같은 연애 썰을 실제 경험 연출로 찍음. ② B방식(혼자 어쩌다 만났는지 썰 풀기)에 그대로 맞고, ① 후킹도 "모솔 30년이 처음 데이트"로 강하게 잡힘. 팔로워는 작지만 조회수가 꾸준히 나옴',
+   refs:[{label:'모솔 30년 연말',url:'https://www.instagram.com/reel/DgM2OKXzrlB/'},{label:'데이팅앱 첫 메시지',url:'https://www.instagram.com/reel/Dg9x4NVztw_/'},{label:'월하노인 조건',url:'https://www.instagram.com/reel/DeMUfIdz1Wl/'}],
+   tags:['모태솔로','연애 썰','데이팅앱','핏 우수']},
+  {handle:'dollydollye', followers:'17.7만', avg:209000, med:189000,
+   fit:'혼자 카메라 보고 말하는 토크형. 최근 이별 썰 영상이 있고 소개에 한국 연예인과 연애하고 싶다고 적음. ② B방식 썰 풀기에 맞고, 조회수가 가장 고르게 나옴. 다만 최근 영상은 뷰티 협찬이 많음',
+   refs:[{label:'이별 썰',url:'https://www.instagram.com/reel/DhC6T-sSMYx/'}],
+   tags:['토크','연애 썰','핏 우수']},
+  {handle:'callmewoogi', followers:'3.3만', avg:113000, med:69000,
+   fit:'대만 워홀을 다녀온 한국 남성. 대만 사람과 서로 나라 인상을 묻는 대화형 영상이 있어 ② A방식(둘이 묻고 답하기)과 ③ 통화 장면의 한국 남자 쪽 역할로 쓸 수 있음',
+   refs:[{label:'서로 나라 인상',url:'https://www.instagram.com/reel/Detp_ZZzFjW/'},{label:'대만 사람과 대화',url:'https://www.instagram.com/reel/DeocVcPTvWI/'}],
+   tags:['한국 남성','대화형','핏 우수']},
+ ]},
+ {label:'핏 보통 · 평균 5만↑', rows:[
+  {handle:'_wu.930703_', followers:'8,370', avg:84000, med:13000,
+   fit:'Ping! 데이팅앱 광고(채팅 → 실제 첫 데이트)와 "낯선 사람과 카페 가기 챌린지" 시리즈를 이미 찍음. 구조는 ②~⑤와 거의 같음. 다만 조회수 편차가 커서 중간값이 1.3만',
+   refs:[{label:'Ping! 첫 데이트',url:'https://www.instagram.com/reel/Dfn55qfTIDp/'},{label:'낯선 사람과 카페 2',url:'https://www.instagram.com/reel/Dgw4b6CTzxE/'}],
+   tags:['데이팅앱 광고 경험','첫 만남','편차 큼']},
+  {handle:'_seas11', followers:'5.7만', avg:118000, med:52000,
+   fit:'한국에서 일하는 대만 여성, 얼굴 보고 말하는 영상 있음. 한국 배경이라 ④ 데이트 장면은 자연스럽지만 연애 콘텐츠는 없어 ② 썰 풀기는 새로 해야 함 (기존 명단 컨펌 인원)',
+   refs:[{label:'토크 영상',url:'https://www.instagram.com/reel/DhFmNU1BfgN/'}],
+   tags:['한국거주','한국어소통']},
+  {handle:'yilunnnnn_', followers:'15.8만', avg:327000, med:57000,
+   fit:'한국 거주, 연인 노출 없음. 협찬·정보 영상 위주라 연애 썰·대화형 경험은 없음',
+   refs:[{label:'한국 카페',url:'https://www.instagram.com/reel/Dg927pPSPyh/'}],
+   tags:['한국거주','협찬 많음']},
+ ]},
+ {label:'콘셉트 최적 · 평균 5만 미달', rows:[
+  {handle:'hxlen.psd', followers:'3.5만', avg:34000, med:24000,
+   fit:'"한국 연하남과 데이트 하루", "한국 남자 헌팅 실패 → 언어교환 앱으로 한국 남자 만나기" 영상이 있음. 한국 남자를 앱으로 만나는 흐름이 가이드와 가장 비슷함',
+   refs:[{label:'한국 연하남 데이트',url:'https://www.instagram.com/reel/DcinJRcvI9i/'},{label:'앱으로 한국 남자',url:'https://www.instagram.com/reel/Df6z4QfPMGf/'}],
+   tags:['한국 남자 데이트','앱 광고 경험']},
+  {handle:'little_snail_688', followers:'1.5만', avg:10000, med:5000,
+   fit:'"네티즌 100명 만나기 챌린지" 진행 중, Ping! 광고 경험. 콘셉트는 맞지만 조회수가 낮음',
+   refs:[{label:'Ping! 광고',url:'https://www.instagram.com/reel/DYWugzkR6nK/'}],
+   tags:['온라인 친구 만나기','앱 광고 경험']},
+ ]},
 ];
 
-const fmt = n => (n/10000).toFixed(1).replace(/\.0$/,'') + '만';
-
-document.getElementById('tbody').innerHTML = data.map(d => `<tr>
+const fmt = n => n>=10000 ? (n/10000).toFixed(1).replace(/\.0$/,'')+'만' : n.toLocaleString();
+document.getElementById('tbody').innerHTML = groups.map(g =>
+  `<tr><td colspan="5" style="padding:7px 10px;background:var(--badge-bg);color:var(--badge-fg);font-size:11px;font-weight:700;border-top:2px solid var(--border);">${g.label} · ${g.rows.length}명</td></tr>` +
+  g.rows.map(d => `<tr>
   <td><div class="acct-wrap"><div class="acct-name"><a href="https://www.instagram.com/${d.handle}/reels/" target="_blank" rel="noopener">@${d.handle}</a></div></div></td>
   <td>
-    <div class="desc">${d.desc}</div>
+    <div class="desc" style="max-width:420px">${d.fit}</div>
     ${d.refs.map(r=>`<div class="cpv-sub" style="margin-top:4px">${r.label}: <a href="${r.url}" target="_blank" rel="noopener" style="color:var(--accent)">링크</a></div>`).join('')}
     <div class="tags">${d.tags.map(t=>`<span class="tag${t==='핏 우수'?' fit':''}">${t}</span>`).join('')}</div>
   </td>
   <td class="right"><div class="scpv">${d.followers}</div></td>
-  <td class="right"><div class="cpv-val cpv-low">${fmt(d.avg)}</div><div class="cpv-sub">/ 최근 9편</div></td>
+  <td class="right"><div class="cpv-val ${d.avg>=50000?'cpv-low':'cpv-high'}">${fmt(d.avg)}</div><div class="cpv-sub">/ 최근 9편</div></td>
   <td class="right"><div class="scpv">${fmt(d.med)}</div></td>
-</tr>`).join('');
+</tr>`).join('')).join('');
 </script>
+
+<div class="legend" style="line-height:1.7;padding-bottom:24px">
+  <span>확인 후 제외 — 연인 있음: j_an0808, k__ning, takocouple, ivywithjumong, sherryluerr, totoyuna, nicolelune505, sunnyrainy0707, zoeybearc, _yee_0723_ · 홍콩(광둥어): chuamberr, ja_onct · 연애 콘텐츠 없음: jiun.922 · 평균 5만 미달: awei_chen_, rumi___1104 외</span>
+</div>
 </body>
 </html>
