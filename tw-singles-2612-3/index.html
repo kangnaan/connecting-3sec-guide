@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Connecting 대만 인플루언서 후보 20명</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap');
+
+  /* Layout: compact sortable table dashboard with CPV color scale */
+  :root {
+    --bg: #f7f6f4;
+    --bg2: #ffffff;
+    --fg: #1a1a1a;
+    --fg2: #5a5a5a;
+    --fg3: #999;
+    --border: #e4e2de;
+    --accent: #e05a6e;
+    --accent-soft: #fdf0f2;
+    --cpv-low: #2dab72;
+    --cpv-mid: #f0a030;
+    --cpv-high: #e05a6e;
+    --badge-bg: #edf0f5;
+    --badge-fg: #4a5568;
+    --nego-bg: #fff4e5;
+    --nego-fg: #c17b00;
+    --header-bg: #1c1c22;
+    --header-fg: #f0ece4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17171c;
+      --bg2: #22222a;
+      --fg: #f0ece4;
+      --fg2: #aaa8a0;
+      --fg3: #666;
+      --border: #2e2e38;
+      --accent: #f07080;
+      --accent-soft: #2a1820;
+      --cpv-low: #3dd88a;
+      --cpv-mid: #f5b84a;
+      --cpv-high: #f07080;
+      --badge-bg: #2a2a35;
+      --badge-fg: #b0b8cc;
+      --nego-bg: #2a2010;
+      --nego-fg: #e8a030;
+      --header-bg: #111115;
+      --header-fg: #f0ece4;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17171c;
+    --bg2: #22222a;
+    --fg: #f0ece4;
+    --fg2: #aaa8a0;
+    --fg3: #666;
+    --border: #2e2e38;
+    --accent: #f07080;
+    --accent-soft: #2a1820;
+    --cpv-low: #3dd88a;
+    --cpv-mid: #f5b84a;
+    --cpv-high: #f07080;
+    --badge-bg: #2a2a35;
+    --badge-fg: #b0b8cc;
+    --nego-bg: #2a2010;
+    --nego-fg: #e8a030;
+    --header-bg: #111115;
+    --header-fg: #f0ece4;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 14px;
+    line-height: 1.5;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+
+  /* Header */
+  .page-header {
+    background: var(--header-bg);
+    color: var(--header-fg);
+    padding: 20px max(24px, env(safe-area-inset-left, 0px)) 18px;
+    margin: 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .page-header h1 { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+  .page-header .sub { font-size: 12px; color: #888; }
+  .page-header .dot { color: var(--accent); font-weight: 700; }
+
+  /* Controls */
+  .controls {
+    padding: 14px 0 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .sort-btn {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    color: var(--fg2);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+  .sort-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .sort-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .count { font-size: 12px; color: var(--fg3); margin-left: auto; }
+
+  /* Table wrapper */
+  .table-wrap { overflow-x: auto; margin: 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 0 max(16px, env(safe-area-inset-left, 0px)) 32px; }
+
+  table { width: 100%; border-collapse: collapse; min-width: 0; }
+  thead th {
+    background: var(--bg2);
+    border-bottom: 2px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--fg3);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  thead th.right { text-align: right; }
+  tbody tr { border-bottom: 1px solid var(--border); transition: background 0.1s; }
+  tbody tr:hover { background: var(--bg2); }
+  tbody td { padding: 12px 12px; vertical-align: top; }
+  tbody td.right { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* Account cell */
+  .acct-wrap { display: flex; flex-direction: column; gap: 3px; }
+  .acct-name a {
+    font-weight: 600;
+    color: var(--fg);
+    text-decoration: none;
+    font-size: 13px;
+  }
+  .acct-name a:hover { color: var(--accent); }
+  .price-tag { font-size: 11px; color: var(--fg3); font-variant-numeric: tabular-nums; }
+
+  /* Description */
+  .desc { font-size: 12px; color: var(--fg2); max-width: 260px; line-height: 1.4; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+  .tag {
+    background: var(--badge-bg);
+    color: var(--badge-fg);
+    padding: 2px 7px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 500;
+  }
+  .tag.fit { background: var(--accent-soft); color: var(--accent); }
+
+  /* CPV cell */
+  .cpv-val {
+    font-size: 15px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .cpv-low { color: var(--cpv-low); }
+  .cpv-mid { color: var(--cpv-mid); }
+  .cpv-high { color: var(--cpv-high); }
+  .cpv-sub { font-size: 11px; color: var(--fg3); margin-top: 1px; }
+
+  /* Save/share CPV */
+  .scpv { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--fg2); }
+
+  /* Status */
+  .status-nego {
+    display: inline-block;
+    background: var(--nego-bg);
+    color: var(--nego-fg);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  /* Legend */
+  .legend {
+    display: flex;
+    gap: 16px;
+    font-size: 11px;
+    color: var(--fg3);
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .legend-dot {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .updated { font-size: 11px; color: var(--fg3); padding-bottom: 24px; }
+  @media (max-width: 600px) {
+    tbody td, thead th { padding: 10px 6px; }
+    .acct-name a { font-size: 12px; overflow-wrap: anywhere; }
+    td:first-child { width: 24%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Connecting<span class="dot"> · </span>대만 인플루언서 후보 20명</h1>
+  <span class="sub">가이드 핏 순 · 2026-12-30</span>
+</div>
+
+<div class="legend" style="padding-top:14px;line-height:1.7">
+  <span>가이드 기준: ① 후킹(첫 만남·설레는 데이트) ② 커넥팅으로 만난 경위 — A 둘이 대화 / B 혼자 썰 풀기 ③ 만나기 직전 통화(두 사람 음성·번역 채팅창) ④ 데이트 2~3컷 ⑤ 커넥팅 CTA</span>
+</div>
+<div class="legend" style="line-height:1.7">
+  <span>평균조회수: <b>실측</b> = 릴스탭 고정 3편 제외 최근 9편(12/23) · <b>추정</b> = 최근 2~6편 공개 임베드 조회수 평균 ÷ 0.40(실제 조회수 23편과 비교한 중앙값), 나머지 평균의 6배 넘는 영상 제외. 추정은 오차가 크고 실제보다 낮게 나오는 경향이 있어 섭외 전 앱에서 확인 필요</span>
+</div>
+<div class="legend" style="line-height:1.7">
+  <span>연애 상태·국적은 확정 정보가 아니므로 섭외 시 본인 확인 · 견적 미확인</span>
+</div>
+
+<div class="table-wrap">
+  <table id="tbl">
+    <thead>
+      <tr>
+        <th>계정</th>
+        <th>가이드 핏 근거</th>
+        <th class="right">팔로워</th>
+        <th class="right">평균조회수</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+<div class="updated">※ 적합 근거는 캡션·수치 기준이며 신규 후보 영상은 직접 재생하지 않음</div>
+
+<script>
+const groups = [
+ {
+  "label": "A. 가이드 핏 좋음 · 12/23 제안 후보 (앱 실측 평균)",
+  "est": false,
+  "rows": [
+   {
+    "handle": "jammmiek",
+    "followers": "31.1만",
+    "avg": 1357000,
+    "n": 9,
+    "fit": "파리에 사는 대만 여성. 해외 배경이라 외국인과 만나는 설정과 ③ 번역 통화 장면에 자연스럽게 이어짐",
+    "refs": [
+     {
+      "label": "파리에서 친구와",
+      "url": "https://www.instagram.com/reel/DgkJNOLzGZB/"
+     },
+     {
+      "label": "파리 벼룩시장",
+      "url": "https://www.instagram.com/reel/DgfHShLMYmx/"
+     }
+    ],
+    "tags": [
+     "해외 생활",
+     "번역 소구"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "joannelin__",
+    "followers": "63.8만",
+    "avg": 797000,
+    "n": 9,
+    "fit": "프랑스 어학당에 다니는 대만 여성. 언어 장벽이 실제 콘텐츠 소재라 \"번역 덕분에 언어로 막힌 적 없다\" 소구와 맞고, 혼자 말하는 형식이라 ② B방식에 맞음",
+    "refs": [
+     {
+      "label": "어학당 ep.1",
+      "url": "https://www.instagram.com/reel/Dfma332s8CE/"
+     },
+     {
+      "label": "프랑스 생활",
+      "url": "https://www.instagram.com/reel/DgxDjsRtzff/"
+     }
+    ],
+    "tags": [
+     "해외 생활",
+     "토크·코미디",
+     "번역 소구"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "jefferyjuniorr",
+    "followers": "50.2만",
+    "avg": 751000,
+    "n": 9,
+    "fit": "대만 남성, 일상 코미디. 나이·키를 말하는 자기소개 형식은 소개팅 느낌의 ① 후킹으로 바꾸기 쉬움",
+    "refs": [
+     {
+      "label": "자기소개 영상",
+      "url": "https://www.instagram.com/reel/Dhc-u5nhXBe/"
+     },
+     {
+      "label": "일상 코미디",
+      "url": "https://www.instagram.com/reel/DhQG8zyhWGl/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "코미디"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "e.chiiii",
+    "followers": "44.7만",
+    "avg": 520000,
+    "n": 9,
+    "fit": "캐릭터 코미디. 친구와 함께 나오는 콘텐츠가 있어 둘이 대화하는 ② A방식에 맞음",
+    "refs": [
+     {
+      "label": "친구와의 일상 유머",
+      "url": "https://www.instagram.com/reel/DhVJ3jyurgm/"
+     },
+     {
+      "label": "친구들과 해외여행",
+      "url": "https://www.instagram.com/reel/DhDIRRyOIoh/"
+     }
+    ],
+    "tags": [
+     "코미디",
+     "캐릭터"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "niniwuwan",
+    "followers": "5.5만",
+    "avg": 311000,
+    "n": 9,
+    "fit": "타이베이 여성, 패션·여행·짧은 상황극. ④ 데이트 컷 감성이 좋고 팔로워 대비 조회수가 약 5.7배",
+    "refs": [
+     {
+      "label": "여행 영상",
+      "url": "https://www.instagram.com/reel/DQ33f_ajd3U/"
+     }
+    ],
+    "tags": [
+     "패션·여행",
+     "감성 컷"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "__amanda.614",
+    "followers": "12.6만",
+    "avg": 209000,
+    "n": 9,
+    "fit": "연애관·심리 이야기를 카메라 보고 말하는 토크형. ② B방식 혼자 썰 풀기에 맞음",
+    "refs": [
+     {
+      "label": "#戀愛(연애) 태그 영상",
+      "url": "https://www.instagram.com/reel/DfjrWBthPeW/"
+     },
+     {
+      "label": "토크 영상",
+      "url": "https://www.instagram.com/reel/DXGLJbjjc4R/"
+     }
+    ],
+    "tags": [
+     "토크",
+     "연애 소재"
+    ],
+    "chk": ""
+   }
+  ]
+ },
+ {
+  "label": "A. 가이드 핏 좋음 · 신규 (추정 평균)",
+  "est": true,
+  "rows": [
+   {
+    "handle": "hanhanpovideo",
+    "followers": "73.7만",
+    "avg": 1162000,
+    "n": 5,
+    "fit": "대만 모사 코미디언. 베트남어 배우기 영상처럼 외국어 소재를 이미 다루고, 상황극 연기로 ③ 통화 장면을 살릴 수 있음",
+    "refs": [
+     {
+      "label": "베트남어 2개월 배우기",
+      "url": "https://www.instagram.com/reel/Dhh8BPNtMqh/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "외국어 소재",
+     "연기"
+    ],
+    "chk": ""
+   },
+   {
+    "handle": "mike850822",
+    "followers": "30.4만",
+    "avg": 272000,
+    "n": 5,
+    "fit": "연애 유머를 하는 남성 계정. \"요즘 여자 꼬시기 어렵다\" 소재가 ① 후킹과 ② 만난 경위로 바로 이어짐",
+    "refs": [
+     {
+      "label": "요즘 여자 꼬시기 어렵다",
+      "url": "https://www.instagram.com/reel/Dg92RudRV2F/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "연애 유머"
+    ],
+    "chk": "국적, 최근 다른 음성 앱 광고 이력"
+   },
+   {
+    "handle": "anjouclever",
+    "followers": "37만",
+    "avg": 68000,
+    "n": 3,
+    "fit": "한국에서 촬영한 콘텐츠가 있어 한국인을 만나는 설정에 자연스러움",
+    "refs": [
+     {
+      "label": "한국 포도 농장 체험",
+      "url": "https://www.instagram.com/reel/DfCVdJQhAfG/"
+     }
+    ],
+    "tags": [
+     "한국 콘텐츠"
+    ],
+    "chk": "표본 3편"
+   },
+   {
+    "handle": "squareroot_ftl",
+    "followers": "9.7만",
+    "avg": 39000,
+    "n": 4,
+    "fit": "친구의 연애 고민을 이야기하는 토크와 대만·홍콩·말레이시아 문화 차이 콘텐츠. 둘이 대화하는 ② A방식에 맞음",
+    "refs": [
+     {
+      "label": "친구 연애 토크",
+      "url": "https://www.instagram.com/reel/DhdEP1SknqJ/"
+     }
+    ],
+    "tags": [
+     "토크",
+     "문화 차이"
+    ],
+    "chk": "5만 미달, 팀 계정"
+   },
+   {
+    "handle": "hellohorlung",
+    "followers": "12만",
+    "avg": 25000,
+    "n": 4,
+    "fit": "스탠드업 코미디언. 영어 이름 때문에 생긴 해프닝처럼 언어에서 나온 썰을 풀어 ② B방식과 번역 소구에 맞음",
+    "refs": [
+     {
+      "label": "영어 이름 에피소드 (#seoul)",
+      "url": "https://www.instagram.com/reel/Dg5AlSLyxkj/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "썰 풀기",
+     "언어 소재"
+    ],
+    "chk": "5만 미달"
+   }
+  ]
+ },
+ {
+  "label": "B. 각색하면 가능 · 신규 (추정 평균)",
+  "est": true,
+  "rows": [
+   {
+    "handle": "oneone.jest",
+    "followers": "26.8만",
+    "avg": 170000,
+    "n": 6,
+    "fit": "캐릭터 상황극 계정. ③ 통화 장면 연기에 유리",
+    "refs": [
+     {
+      "label": "상황극",
+      "url": "https://www.instagram.com/reel/DhfLWk6vM5t/"
+     }
+    ],
+    "tags": [
+     "상황극",
+     "코미디"
+    ],
+    "chk": "부부 캐릭터 설정이 있어 싱글 설정으로 각색 필요"
+   },
+   {
+    "handle": "strongstrong",
+    "followers": "17.2만",
+    "avg": 110000,
+    "n": 3,
+    "fit": "배우 겸 스탠드업 코미디언. 혼자 썰 푸는 ② B방식에 맞음",
+    "refs": [
+     {
+      "label": "스탠드업 영상",
+      "url": "https://www.instagram.com/reel/DhBAh8OhERn/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "썰 풀기"
+    ],
+    "chk": "독설 톤 조절, 표본 3편"
+   },
+   {
+    "handle": "made.with.gold",
+    "followers": "11.3만",
+    "avg": 108000,
+    "n": 6,
+    "fit": "\"큰 소리로 비밀 말하기\"처럼 말로 웃기는 형식이라 ① 후킹을 만들기 좋음",
+    "refs": [
+     {
+      "label": "큰 소리로 비밀 말하기",
+      "url": "https://www.instagram.com/reel/Dgka06aO0qZ/"
+     }
+    ],
+    "tags": [
+     "토크·코미디"
+    ],
+    "chk": "상대역 설정 협의"
+   },
+   {
+    "handle": "christina_k0829",
+    "followers": "8.5만",
+    "avg": 91000,
+    "n": 6,
+    "fit": "해외여행·아웃도어 크리에이터. 여행 중 만남 설정으로 ④ 데이트 컷을 만들 수 있음",
+    "refs": [
+     {
+      "label": "이집트 사막 체험",
+      "url": "https://www.instagram.com/reel/DhMkdV4jltS/"
+     }
+    ],
+    "tags": [
+     "해외여행"
+    ],
+    "chk": "말로 푸는 영상이 적음"
+   },
+   {
+    "handle": "cmh1016",
+    "followers": "21.8만",
+    "avg": 50000,
+    "n": 4,
+    "fit": "감성 스토리텔링에 강해 만난 경위를 서사로 풀기 좋음",
+    "refs": [
+     {
+      "label": "일상 스토리텔링",
+      "url": "https://www.instagram.com/reel/DhQGKofTToD/"
+     }
+    ],
+    "tags": [
+     "스토리텔링",
+     "감성"
+    ],
+    "chk": "커넥팅의 가벼운 톤에 맞출 수 있는지"
+   },
+   {
+    "handle": "linlindazo_0915",
+    "followers": "6.2만",
+    "avg": 27000,
+    "n": 2,
+    "fit": "중국어와 일본어를 함께 쓰는 여성 크리에이터. \"놀라면 모국어가 나온다\"처럼 언어 자체가 소재라 번역 소구에 맞음",
+    "refs": [
+     {
+      "label": "놀라면 모국어가 나온다",
+      "url": "https://www.instagram.com/reel/DdvrcF1KTLS/"
+     }
+    ],
+    "tags": [
+     "중국어·일본어",
+     "언어 소재"
+    ],
+    "chk": "5만 미달, 국적, 표본 2편"
+   }
+  ]
+ },
+ {
+  "label": "C. 각색이 많이 필요함 · 신규 (추정 평균)",
+  "est": true,
+  "rows": [
+   {
+    "handle": "kudream",
+    "followers": "40.6만",
+    "avg": 932000,
+    "n": 5,
+    "fit": "조회수는 높지만 운동·도전 콘텐츠 위주. 도전형 후킹으로 각색 필요",
+    "refs": [
+     {
+      "label": "철인3종 도전",
+      "url": "https://www.instagram.com/reel/DgXZyqEN4qn/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "도전"
+    ],
+    "chk": "국적"
+   },
+   {
+    "handle": "dubseddy",
+    "followers": "53만",
+    "avg": 193000,
+    "n": 6,
+    "fit": "먹방 위주. ④ 데이트 식사 장면으로 연결 가능",
+    "refs": [
+     {
+      "label": "오리구이 먹방",
+      "url": "https://www.instagram.com/reel/Dhft4OJTvWn/"
+     }
+    ],
+    "tags": [
+     "남성",
+     "먹방"
+    ],
+    "chk": "만남 서사를 다룬 영상 없음"
+   },
+   {
+    "handle": "funnynoproblem",
+    "followers": "20.9만",
+    "avg": 51000,
+    "n": 5,
+    "fit": "콩트 팀. 연기는 되지만 1:1 만남 서사로 각색 필요",
+    "refs": [
+     {
+      "label": "콩트",
+      "url": "https://www.instagram.com/reel/Dhei-X-z41C/"
+     }
+    ],
+    "tags": [
+     "콩트"
+    ],
+    "chk": "팀 계정"
+   }
+  ]
+ }
+];
+
+const fmt = n => n>=10000 ? (n/10000).toFixed(1).replace(/\.0$/,'')+'만' : n.toLocaleString();
+document.getElementById('tbody').innerHTML = groups.map(g =>
+  `<tr><td colspan="4" style="padding:7px 10px;background:var(--badge-bg);color:var(--badge-fg);font-size:11px;font-weight:700;border-top:2px solid var(--border);">${g.label} · ${g.rows.length}명</td></tr>` +
+  g.rows.map(d => `<tr>
+  <td><div class="acct-wrap"><div class="acct-name"><a href="https://www.instagram.com/${d.handle}/reels/" target="_blank" rel="noopener">@${d.handle}</a></div></div></td>
+  <td>
+    <div class="desc" style="max-width:420px">${d.fit}</div>
+    ${d.refs.map(r=>`<div class="cpv-sub" style="margin-top:4px">${r.label}: <a href="${r.url}" target="_blank" rel="noopener" style="color:var(--accent)">링크</a></div>`).join('')}
+    <div class="tags">${d.tags.map(t=>`<span class="tag${t==='핏 우수'?' fit':''}">${t}</span>`).join('')}</div>
+    ${d.chk?`<div class="cpv-sub" style="margin-top:5px">확인할 점: ${d.chk}</div>`:''}
+  </td>
+  <td class="right"><div class="scpv">${d.followers}</div></td>
+  <td class="right"><div class="cpv-val ${d.avg>=50000?'cpv-low':'cpv-high'}">${fmt(d.avg)}</div><div class="cpv-sub">${g.est?'추정':'실측'} · ${d.n}편</div></td>
+</tr>`).join('')).join('');
+</script>
+
+</body>
+</html>
